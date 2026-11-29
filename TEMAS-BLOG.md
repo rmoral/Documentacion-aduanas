@@ -101,13 +101,23 @@ agota (o cuando detecta una oportunidad clara), con una línea de
 justificación. **No se publican hasta que el propietario las mueva a la tabla
 de aprobados.**
 
-*(sin propuestas pendientes ahora mismo)*
+Propuestas añadidas el 2026-11-29 (backlog agotado tras publicar el tema 84):
+
+| # | Título propuesto | Slug propuesto | Justificación |
+|---|------------------|----------------|---------------|
+| P1 | El certificado de cambio de residencia: el papel que sostiene toda la franquicia | certificado-cambio-residencia-mudanza | Núcleo del negocio y hueco real del corpus: la baja andorrana (comú/censo), la baja consular y cómo encajan con el padrón español — síntesis sobre verificados, en cualitativo lo administrativo andorrano |
+| P2 | La despensa y la nevera: qué comida puede cruzar en la mudanza | comida-despensa-mudanza-frontera | Hueco real: franquicia de alimentación (300 €/150 € menores, folleto AEAT ya verificado), restricciones de origen animal y el fitosanitario ya tratado — verificar solo los límites por producto que se citen |
+| P3 | La moto que baja contigo: matricular dos ruedas al mudarse | llevar-moto-andorra-espana | Variante natural de la guía del coche (IEDMT, 60 días): verificar qué cambia para motos/ciclomotores antes de redactar |
+| P4 | Bicicletas eléctricas y patinetes: baterías, homologación y frontera | bicicleta-electrica-patinete-mudanza | Síntesis sobre baterías de litio ya verificadas + ajuar deportivo; homologación/edad en cualitativo sin inventar normas |
+| P5 | La vida digital también se muda: teléfono, banco y suscripciones | vida-digital-mudanza-andorra-espana | Dolor real del exandorrano (Andorra fuera del roaming UE, IBAN, regiones de suscripciones) — cualitativo, verificar solo el punto del roaming |
+| P6 | Mudarse en enero: la cuenta fiscal del año completo | mudarse-enero-ano-fiscal | Síntesis sobre residencia fiscal y renta ya publicadas: por qué el cambio de año simplifica los 183 días y el expediente — sin asesorar |
+| P7 | Cambiar o devolver los regalos que cruzaron la frontera | cambiar-regalos-navidad-frontera | Estacional post-Navidad que remata el clúster (paquetes, devoluciones, garantías): síntesis sobre verificados, publicar hacia mediados de diciembre |
+| P8 | Las rebajas de enero a los dos lados de la frontera | rebajas-enero-compras-espana-andorra | Estacional espejo del Black Friday para enero: franquicias de viajero y paquetería ya verificadas, con el ángulo compra presencial vs online |
 
 *(tandas anteriores: 31–40 y 41–60 aprobadas el 2026-09-26; 61–68 aprobadas el
 2026-10-28; 69–76 aprobadas el 2026-11-05 por indicación del propietario y
 publicadas hasta el 2026-11-13; 77–84 —las P1–P8 del 2026-11-14— aprobadas por
-el propietario el 2026-11-20, con P1 recolocada como tema 84 para dar margen a
-la actualidad del referéndum)*
+el propietario el 2026-11-20 y publicadas hasta el 2026-11-28)*
 
 ## Notas de redacción para los temas 77–84 (aprobados el 2026-11-20)
 
