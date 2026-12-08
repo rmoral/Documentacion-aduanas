@@ -93,6 +93,36 @@ buscan los clientes, después la cola larga.
 | 82 | El seguro de hogar en la mudanza: dos casas, un camión y los huecos entre pólizas | seguro-hogar-mudanza-andorra-espana | seguro hogar mudanza Andorra España | publicado (2026-11-26) |
 | 83 | Comprar muebles de segunda mano en España viviendo en Andorra | comprar-muebles-espana-desde-andorra | comprar muebles España llevar Andorra | publicado (2026-11-27) |
 | 84 | El referéndum del acuerdo UE–Andorra: qué votará el país y qué cambia para ti | referendum-acuerdo-ue-andorra | referéndum acuerdo asociación UE Andorra | publicado (2026-11-28) |
+| 85 | Cambiar o devolver los regalos que cruzaron la frontera | cambiar-regalos-navidad-frontera | devolver regalo Navidad Andorra España | pendiente |
+| 86 | El certificado de cambio de residencia: el papel que sostiene toda la franquicia | certificado-cambio-residencia-mudanza | certificado cambio residencia mudanza aduana | pendiente |
+| 87 | La despensa y la nevera: qué comida puede cruzar en la mudanza | comida-despensa-mudanza-frontera | pasar comida frontera Andorra España | pendiente |
+| 88 | La moto que baja contigo: matricular dos ruedas al mudarse | llevar-moto-andorra-espana | matricular moto andorrana en España | pendiente |
+| 89 | Bicicletas eléctricas y patinetes: baterías, homologación y frontera | bicicleta-electrica-patinete-mudanza | llevar bicicleta eléctrica patinete Andorra España | pendiente |
+| 90 | La vida digital también se muda: teléfono, banco y suscripciones | vida-digital-mudanza-andorra-espana | cambiar teléfono banco mudanza Andorra España | pendiente |
+| 91 | Mudarse en enero: la cuenta fiscal del año completo | mudarse-enero-ano-fiscal | mudarse enero año fiscal completo | pendiente |
+| 92 | Las rebajas de enero a los dos lados de la frontera | rebajas-enero-compras-espana-andorra | rebajas enero Andorra España aduana | pendiente |
+| 93 | La frontera en fiestas: viajar entre Andorra y España por Navidad y Fin de Año | frontera-fiestas-navidad-ano-nuevo | cruzar frontera Andorra Navidad Fin de Año | pendiente |
+| 94 | La lista negra del camión: todo lo que no puede subir a la mudanza | lista-negra-camion-mudanza | qué no se puede llevar mudanza Andorra España | pendiente |
+| 95 | El día D: la checklist de la jornada de carga | dia-de-carga-checklist-mudanza | día de carga mudanza checklist | pendiente |
+| 96 | ¿Embalas tú o embala el transportista? Lo que cambia en seguro y aduana | embalaje-propio-vs-transportista | embalaje propio o transportista mudanza | pendiente |
+| 97 | La lista del 31 de diciembre: cerrar el año entre dos países | cierre-ano-administrativo-mudanza | cierre de año mudanza Andorra España trámites | pendiente |
+| 98 | El carné de conducir andorrano en España: el canje, paso a paso | carnet-conducir-andorra-espana | canjear carnet conducir andorrano España | pendiente |
+| 99 | La sanidad al mudarse: de la CASS a la tarjeta sanitaria española | sanidad-cass-tarjeta-sanitaria-espana | tarjeta sanitaria mudanza Andorra España | pendiente |
+| 100 | Mudar a los padres: la mudanza de personas mayores | mudanza-personas-mayores-andorra-espana | mudanza personas mayores Andorra España | pendiente |
+| 101 | ¿Vender el coche en Andorra o matricularlo en España? La cuenta | vender-coche-o-matricular-espana | vender coche andorrano o matricular España | pendiente |
+| 102 | El coche de renting o de empresa al mudarse: ni tuyo ni de la franquicia | coche-renting-empresa-mudanza | renting coche empresa mudanza Andorra | pendiente |
+| 103 | El autónomo que cruza: de la CASS al RETA sin perder el hilo | autonomo-cass-reta-mudanza | autónomo CASS RETA mudanza España | pendiente |
+| 104 | Vender tus cosas por Wallapop o Vinted desde Andorra: envíos y aduana | vender-wallapop-vinted-desde-andorra | vender Wallapop desde Andorra envíos | pendiente |
+| 105 | La mudanza exprés: de Andorra a España en una semana | mudanza-expres-una-semana | mudanza urgente Andorra España una semana | pendiente |
+| 106 | La casa de Andorra que no vendes: mantenerla desde España | casa-andorra-no-vendida-mantener | mantener casa Andorra viviendo España | pendiente |
+| 107 | El buzón que se queda: el correo postal después de la mudanza | redireccion-correo-postal-mudanza | redirección correo postal mudanza Andorra | pendiente |
+| 108 | Cuando la aduana pide cambios: el ciclo de subsanación del expediente | subsanacion-expediente-aduana | aduana pide cambios expediente mudanza | pendiente |
+| 109 | Escopetas y armas de caza en la mudanza: permisos y pasos | armas-caza-mudanza-andorra-espana | llevar escopeta caza Andorra España | pendiente |
+| 110 | Cruzar en bus: la aduana cuando no conduces tú | cruzar-en-bus-equipaje-aduana | aduana autobús Andorra España equipaje | pendiente |
+| 111 | El remolque y la caravana: matricular lo que rueda detrás del coche | remolque-caravana-mudanza-espana | matricular remolque caravana Andorra España | pendiente |
+| 112 | El archivo de la mudanza: originales, copias y nube | archivo-documentos-mudanza-copias | documentos mudanza originales copias | pendiente |
+| 113 | Sin el certificado perfecto: el plan B cuando no puedes acreditarlo todo | mudanza-sin-papeles-perfectos | mudanza sin certificado residencia plan B | pendiente |
+| 114 | Lo que no cabe por la escalera: pianos, sofás XXL y la grúa | objetos-xxl-grua-mudanza | mudanza piano grúa sofá grande | pendiente |
 
 ## Propuestas pendientes de aprobación
 
@@ -101,23 +131,46 @@ agota (o cuando detecta una oportunidad clara), con una línea de
 justificación. **No se publican hasta que el propietario las mueva a la tabla
 de aprobados.**
 
-Propuestas añadidas el 2026-11-29 (backlog agotado tras publicar el tema 84):
-
-| # | Título propuesto | Slug propuesto | Justificación |
-|---|------------------|----------------|---------------|
-| P1 | El certificado de cambio de residencia: el papel que sostiene toda la franquicia | certificado-cambio-residencia-mudanza | Núcleo del negocio y hueco real del corpus: la baja andorrana (comú/censo), la baja consular y cómo encajan con el padrón español — síntesis sobre verificados, en cualitativo lo administrativo andorrano |
-| P2 | La despensa y la nevera: qué comida puede cruzar en la mudanza | comida-despensa-mudanza-frontera | Hueco real: franquicia de alimentación (300 €/150 € menores, folleto AEAT ya verificado), restricciones de origen animal y el fitosanitario ya tratado — verificar solo los límites por producto que se citen |
-| P3 | La moto que baja contigo: matricular dos ruedas al mudarse | llevar-moto-andorra-espana | Variante natural de la guía del coche (IEDMT, 60 días): verificar qué cambia para motos/ciclomotores antes de redactar |
-| P4 | Bicicletas eléctricas y patinetes: baterías, homologación y frontera | bicicleta-electrica-patinete-mudanza | Síntesis sobre baterías de litio ya verificadas + ajuar deportivo; homologación/edad en cualitativo sin inventar normas |
-| P5 | La vida digital también se muda: teléfono, banco y suscripciones | vida-digital-mudanza-andorra-espana | Dolor real del exandorrano (Andorra fuera del roaming UE, IBAN, regiones de suscripciones) — cualitativo, verificar solo el punto del roaming |
-| P6 | Mudarse en enero: la cuenta fiscal del año completo | mudarse-enero-ano-fiscal | Síntesis sobre residencia fiscal y renta ya publicadas: por qué el cambio de año simplifica los 183 días y el expediente — sin asesorar |
-| P7 | Cambiar o devolver los regalos que cruzaron la frontera | cambiar-regalos-navidad-frontera | Estacional post-Navidad que remata el clúster (paquetes, devoluciones, garantías): síntesis sobre verificados, publicar hacia mediados de diciembre |
-| P8 | Las rebajas de enero a los dos lados de la frontera | rebajas-enero-compras-espana-andorra | Estacional espejo del Black Friday para enero: franquicias de viajero y paquetería ya verificadas, con el ángulo compra presencial vs online |
+*(sin propuestas pendientes ahora mismo)*
 
 *(tandas anteriores: 31–40 y 41–60 aprobadas el 2026-09-26; 61–68 aprobadas el
 2026-10-28; 69–76 aprobadas el 2026-11-05 por indicación del propietario y
 publicadas hasta el 2026-11-13; 77–84 —las P1–P8 del 2026-11-14— aprobadas por
-el propietario el 2026-11-20 y publicadas hasta el 2026-11-28)*
+el propietario el 2026-11-20 y publicadas hasta el 2026-11-28; 85–92 —las P1–P8 del
+2026-11-29— aprobadas por el propietario el 2026-12-08, que además pidió
+rellenar el backlog con un mes completo: los temas 93–114 se añadieron y
+aprobaron ese mismo día por esa indicación, con las estacionales recolocadas
+para llegar a su momento)*
+
+## Notas de redacción para los temas 85–114 (aprobados el 2026-12-08, tanda «un mes»)
+
+- **Orden y calendario:** #85 (regalos de Navidad) primero para publicarse a
+  mediados de diciembre; #91–#93 (enero fiscal, rebajas, frontera en fiestas)
+  caen en la tercera semana de diciembre, con antelación al pico como el
+  precedente del Black Friday; el resto es evergreen sin fecha crítica.
+- **Requieren verificación previa (WebSearch) al redactar:** #88 (moto:
+  IEDMT/matriculación — qué cambia respecto al coche), #98 (canje del carné
+  andorrano en la DGT: convenio, plazos y procedimiento vigentes), #99
+  (sanidad: convenio de asistencia sanitaria España–Andorra y alta en el
+  sistema español — solo el marco verificable, detalle a INSS/CASS), #109
+  (armas de caza: guía de armas, intervención de armas de la Guardia Civil y
+  permisos de paso — sin inventar plazos ni tasas), #111 (remolques y
+  caravanas: matriculación/ITV en lo esencial).
+- **Síntesis sobre el marco ya verificado:** #85 (devoluciones + garantías +
+  paquetería), #87 (franquicia de alimentación 300 €/150 € del folleto AEAT +
+  fitosanitario ya tratado), #92–#93 (franquicias de viajero 900/450 y cargos
+  de paquetería), #94 (hub de enlaces a mercancías peligrosas, plantas, CITES,
+  alcohol/tabaco, baterías), #101 (decisión vender coche vs matricular sobre
+  IEDMT/60 días ya verificados), #104 (cargos 2 €/3 € de paquetería), #113
+  (declaración jurada + importación ordinaria con IVA sobre valor residual).
+- **Cualitativos, sin cifras nuevas:** #86 (lo administrativo andorrano del
+  certificado en cualitativo), #89–#90 (homologación/roaming sin normas
+  inventadas), #95–#97, #100 (sanidad/pensión solo por remisión a guías),
+  #102 (renting: manda el contrato), #103 (CASS→RETA por remisión al convenio
+  ya verificado y a asesor), #105–#108, #110, #112, #114 (grúa y ocupación de
+  vía pública: remitir al ayuntamiento y al transportista).
+- **Regla transversal:** ningún precio de transporte, tasa municipal, plazo
+  administrativo andorrano ni cuota concreta sin verificar o sin «confírmalo».
 
 ## Notas de redacción para los temas 77–84 (aprobados el 2026-11-20)
 
