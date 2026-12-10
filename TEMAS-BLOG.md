@@ -94,7 +94,7 @@ buscan los clientes, después la cola larga.
 | 83 | Comprar muebles de segunda mano en España viviendo en Andorra | comprar-muebles-espana-desde-andorra | comprar muebles España llevar Andorra | publicado (2026-11-27) |
 | 84 | El referéndum del acuerdo UE–Andorra: qué votará el país y qué cambia para ti | referendum-acuerdo-ue-andorra | referéndum acuerdo asociación UE Andorra | publicado (2026-11-28) |
 | 85 | Cambiar o devolver los regalos que cruzaron la frontera | cambiar-regalos-navidad-frontera | devolver regalo Navidad Andorra España | publicado (2026-12-09) |
-| 86 | El certificado de cambio de residencia: el papel que sostiene toda la franquicia | certificado-cambio-residencia-mudanza | certificado cambio residencia mudanza aduana | pendiente |
+| 86 | El certificado de cambio de residencia: el papel que sostiene toda la franquicia | certificado-cambio-residencia-mudanza | certificado cambio residencia mudanza aduana | publicado (2026-12-10) |
 | 87 | La despensa y la nevera: qué comida puede cruzar en la mudanza | comida-despensa-mudanza-frontera | pasar comida frontera Andorra España | pendiente |
 | 88 | La moto que baja contigo: matricular dos ruedas al mudarse | llevar-moto-andorra-espana | matricular moto andorrana en España | pendiente |
 | 89 | Bicicletas eléctricas y patinetes: baterías, homologación y frontera | bicicleta-electrica-patinete-mudanza | llevar bicicleta eléctrica patinete Andorra España | pendiente |
