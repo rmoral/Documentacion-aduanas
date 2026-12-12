@@ -96,7 +96,7 @@ buscan los clientes, después la cola larga.
 | 85 | Cambiar o devolver los regalos que cruzaron la frontera | cambiar-regalos-navidad-frontera | devolver regalo Navidad Andorra España | publicado (2026-12-09) |
 | 86 | El certificado de cambio de residencia: el papel que sostiene toda la franquicia | certificado-cambio-residencia-mudanza | certificado cambio residencia mudanza aduana | publicado (2026-12-10) |
 | 87 | La despensa y la nevera: qué comida puede cruzar en la mudanza | comida-despensa-mudanza-frontera | pasar comida frontera Andorra España | publicado (2026-12-11) |
-| 88 | La moto que baja contigo: matricular dos ruedas al mudarse | llevar-moto-andorra-espana | matricular moto andorrana en España | pendiente |
+| 88 | La moto que baja contigo: matricular dos ruedas al mudarse | llevar-moto-andorra-espana | matricular moto andorrana en España | publicado (2026-12-12) |
 | 89 | Bicicletas eléctricas y patinetes: baterías, homologación y frontera | bicicleta-electrica-patinete-mudanza | llevar bicicleta eléctrica patinete Andorra España | pendiente |
 | 90 | La vida digital también se muda: teléfono, banco y suscripciones | vida-digital-mudanza-andorra-espana | cambiar teléfono banco mudanza Andorra España | pendiente |
 | 91 | Mudarse en enero: la cuenta fiscal del año completo | mudarse-enero-ano-fiscal | mudarse enero año fiscal completo | pendiente |
