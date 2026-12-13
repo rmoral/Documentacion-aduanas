@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bicicletas eléctricas y patinetes: baterías, homologación y frontera</title>
+<meta name="description" content="La bici eléctrica cruza como ajuar sin drama — su batería va integrada y el pedaleo asistido no se matricula —, pero el patinete tiene letra pequeña española: certificado de circulación para los comercializados desde el 22-1-2024, régimen transitorio con registro hasta el 22-1-2027 y seguro obligatorio en camino. Si tu patinete andorrano no figura en el listado de la DGT, su futuro legal en España es dudoso — compruébalo antes de subirlo al camión.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet"></noscript>
+<style data-inline="styles.css">
+/* ============================================================
+   AduanaFácil Andorra · Hoja de estilos del site
+   Basada en la estructura de landingaduanamuebles.html (raíz)
+   ============================================================ */
+:root{
+  --paper:#F7F5F0;
+  --paper-dark:#EFECE4;
+  --ink:#1B2A4A;
+  --ink-soft:#3D4A66;
+  --stamp:#C1352B;
+  --line:#D8D4CB;
+  --muted:#62697B;
+  --ok:#2E7D4F;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Libre Franklin',sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;font-size:17px}
+.mono{font-family:'IBM Plex Mono',monospace}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* ===== Top bar ===== */
+.topbar{border-bottom:2px solid var(--ink);background:var(--paper)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.brand{font-weight:900;font-size:1.05rem;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.brand span{color:var(--stamp)}
+.topbar .mono{font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.topbar .right{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.lang{display:flex;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.lang a{color:var(--muted);text-decoration:none}
+.lang a:hover{color:var(--ink);text-decoration:underline}
+.lang .current{color:var(--stamp);font-weight:600}
+.navlink{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--stamp);padding-bottom:2px}
+.navlink:hover{color:var(--stamp)}
+
+/* ===== Hero ===== */
+.hero{padding:64px 0 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stamp);font-weight:600;margin-bottom:18px}
+h1{font-weight:900;font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.08;letter-spacing:-.015em;max-width:15ch}
+.hero p.sub{margin:22px 0 30px;font-size:1.15rem;color:var(--ink-soft);max-width:52ch}
+.hero p.sub strong{color:var(--ink)}
+.cta-row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--stamp);color:#fff;font-weight:700;font-size:1.05rem;padding:16px 34px;border:none;border-radius:4px;cursor:pointer;text-decoration:none;transition:transform .12s ease, box-shadow .12s ease;box-shadow:0 3px 0 #8E241C}
+.btn:hover{transform:translateY(-2px);box-shadow:0 5px 0 #8E241C}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn:disabled{opacity:.7;cursor:wait;transform:none}
+.btn.secondary{background:transparent;color:var(--ink);box-shadow:none;border:2px solid var(--ink);padding:14px 28px}
+.btn.secondary:hover{background:var(--ink);color:var(--paper)}
+.price-tag{font-family:'IBM Plex Mono',monospace;font-size:.85rem;color:var(--ink-soft)}
+.price-tag b{font-size:1.15rem;color:var(--ink)}
+
+/* stamp */
+.stamp{position:absolute;top:8px;right:0;transform:rotate(8deg);border:3px solid var(--stamp);color:var(--stamp);font-family:'IBM Plex Mono',monospace;font-weight:600;text-transform:uppercase;letter-spacing:.1em;text-align:center;padding:12px 18px;border-radius:6px;font-size:.8rem;line-height:1.5;opacity:.9;user-select:none}
+.stamp b{font-size:1.05rem;display:block}
+@media(max-width:760px){.stamp{position:static;display:inline-block;margin-top:28px;transform:rotate(-3deg)}}
+
+.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.trust div{font-size:.9rem;color:var(--ink-soft);display:flex;align-items:center;gap:8px}
+.tick{color:var(--ok);font-weight:900}
+
+/* ===== Sections ===== */
+section{padding:56px 0}
+section.alt{background:var(--paper-dark);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-weight:900;font-size:clamp(1.5rem,3.4vw,2.1rem);letter-spacing:-.01em;margin-bottom:10px}
+.section-lead{color:var(--ink-soft);max-width:56ch;margin-bottom:34px}
+
+/* documents grid */
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.doc{background:#fff;border:1px solid var(--line);border-top:4px solid var(--ink);padding:24px 22px;position:relative}
+.doc .mono{font-size:.7rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:10px}
+.doc h3{font-size:1.05rem;font-weight:700;margin-bottom:8px}
+.doc p{font-size:.92rem;color:var(--ink-soft)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px}
+.step .num{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--stamp);font-size:.85rem;letter-spacing:.1em;display:block;margin-bottom:8px}
+.step h3{font-size:1.05rem;margin-bottom:6px}
+.step p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== Form ===== */
+#pedido{padding:64px 0 80px}
+.form-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark)}
+.form-head{border-bottom:2px solid var(--ink);padding:18px 26px;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px}
+.form-head .mono{font-size:.72rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.form-head h2{font-size:1.2rem;margin:0}
+.progress{display:flex;border-bottom:1px solid var(--line)}
+.progress span{flex:1;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;padding:10px 4px;color:var(--muted);border-right:1px solid var(--line)}
+.progress span:last-child{border-right:none}
+.progress span.active{background:var(--ink);color:var(--paper);font-weight:600}
+.progress span.done{color:var(--ok)}
+.fstep{display:none;padding:28px 26px}
+.fstep.visible{display:block;animation:fadein .25s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.fstep.visible{animation:none}.btn:hover{transform:none}}
+.casilla{margin-bottom:20px}
+.casilla label{display:block;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px}
+.casilla label b{color:var(--stamp)}
+.casilla input,.casilla select,.casilla textarea{width:100%;padding:12px 14px;font-family:'Libre Franklin',sans-serif;font-size:1rem;border:1px solid var(--ink);border-radius:2px;background:var(--paper);color:var(--ink)}
+.casilla input:focus,.casilla select:focus,.casilla textarea:focus{outline:3px solid rgba(27,42,74,.25);outline-offset:1px}
+.casilla .hint{font-size:.8rem;color:var(--muted);margin-top:5px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+/* Las dos casillas de la fila comparten las pistas de label / campo / ayuda:
+   si un label salta de línea, los campos siguen alineados */
+.row2 .casilla{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-items:end}
+.row2 .casilla input,.row2 .casilla select{align-self:start}
+@media(max-width:560px){.row2{grid-template-columns:1fr}.row2 .casilla{display:block;grid-row:auto}}
+.fnav{display:flex;justify-content:space-between;gap:12px;padding:0 26px 28px}
+.err{color:var(--stamp);font-size:.85rem;margin:0 26px 14px;display:none}
+.err.show{display:block}
+
+/* summary + pay */
+.summary{background:var(--paper);border:1px dashed var(--ink);padding:18px 20px;margin-bottom:22px;font-size:.92rem}
+.summary dt{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.summary dt:first-child{margin-top:0}
+.summary dd{margin:0;color:var(--ink)}
+.total-line{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);margin-top:16px;padding-top:12px}
+.total-line .amt{font-weight:900;font-size:1.5rem}
+.guarantee{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:var(--ink-soft);margin:18px 0}
+.pay-note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:12px}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:'+';font-weight:400;color:var(--stamp)}
+details[open] summary::after{content:'–'}
+details p{margin-top:10px;color:var(--ink-soft);font-size:.95rem;max-width:60ch}
+
+/* ===== Footer ===== */
+footer{border-top:2px solid var(--ink);padding:26px 0;font-size:.8rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--muted)}
+
+/* ===== Páginas interiores (legal, gracias) ===== */
+.page{padding:56px 0 72px}
+.page .wrap{max-width:720px}
+.page h1{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:8px;max-width:none}
+.page .updated{font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:34px}
+.page h2{font-size:1.2rem;margin:32px 0 10px}
+.page p, .page li{color:var(--ink-soft);font-size:.97rem;margin-bottom:12px}
+.page ul{padding-left:22px;margin-bottom:12px}
+.page .back{margin-top:40px}
+
+/* ===== Guías (blog/cluster de contenidos) ===== */
+.guide .wrap{max-width:760px}
+.breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--ink)}
+.guide h1{max-width:24ch}
+.byline{font-size:.85rem;color:var(--muted);margin-bottom:34px}
+.answer-box{background:#fff;border:1px solid var(--ink);border-left:6px solid var(--stamp);padding:20px 24px;margin:0 0 34px;box-shadow:4px 4px 0 var(--paper-dark)}
+.answer-box p{color:var(--ink);font-size:1.02rem;margin:0}
+.answer-box .mono{display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--stamp);margin-bottom:8px}
+.guide h2{font-size:1.35rem;margin:40px 0 12px}
+.guide h3{font-size:1.05rem;margin:26px 0 8px;color:var(--ink)}
+.guide table{width:100%;border-collapse:collapse;margin:16px 0 20px;font-size:.92rem;background:#fff}
+.guide th,.guide td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;color:var(--ink-soft)}
+.guide th{background:var(--paper-dark);color:var(--ink);font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.guide .table-scroll{overflow-x:auto}
+.guide ol{padding-left:22px;margin-bottom:12px}
+.guide ol li{color:var(--ink-soft);font-size:.97rem;margin-bottom:10px}
+.checklist{list-style:none;padding-left:0!important}
+.checklist li{padding-left:28px;position:relative}
+.checklist li::before{content:'✓';position:absolute;left:0;color:var(--ok);font-weight:900}
+.note-box{background:var(--paper-dark);border:1px dashed var(--ink);padding:16px 20px;margin:20px 0;font-size:.92rem;color:var(--ink-soft)}
+.note-box strong{color:var(--ink)}
+.cta-guide{background:#fff;border:1px solid var(--ink);box-shadow:6px 6px 0 var(--paper-dark);padding:28px 26px;margin:44px 0 10px;text-align:center}
+.cta-guide h2{margin:0 0 8px;font-size:1.25rem}
+.cta-guide p{max-width:48ch;margin:0 auto 18px}
+.cta-guide .mono{display:block;font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:12px}
+.related{margin-top:44px;padding-top:24px;border-top:2px solid var(--ink)}
+.related h2{font-size:1.05rem;margin:0 0 14px}
+.related ul{list-style:none;padding-left:0}
+.related li{margin-bottom:8px}
+.related a{color:var(--ink);font-weight:600}
+
+/* ===== Página de confirmación ===== */
+.confirm-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark);padding:36px 30px;position:relative}
+.confirm-doc .stamp{position:static;display:inline-block;transform:rotate(-3deg);border-color:var(--ok);color:var(--ok);margin-bottom:24px}
+.confirm-doc h1{font-size:1.6rem;margin-bottom:12px;max-width:none}
+.confirm-doc p{color:var(--ink-soft);margin-bottom:14px}
+.confirm-doc .refbox{font-family:'IBM Plex Mono',monospace;background:var(--paper);border:1px dashed var(--ink);padding:12px 16px;margin:18px 0;font-size:.95rem}
+.confirm-doc .actions{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+
+/* ===== Modo del site: valoración (por defecto) vs pago online ===== */
+html.pago-online .solo-valoracion{display:none !important}
+html:not(.pago-online) .solo-pago{display:none !important}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='12' fill='%23C1352B'/%3E%3Ctext x='50' y='68' font-size='52' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3EAF%3C/text%3E%3C/svg%3E">
+
+<!-- SEO: canonical, social y datos estructurados -->
+<link rel="canonical" href="https://www.aduanafacilandorra.com/guias/bicicleta-electrica-patinete-mudanza/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AduanaFácil Andorra">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://www.aduanafacilandorra.com/guias/bicicleta-electrica-patinete-mudanza/">
+<meta property="og:title" content="Bicicletas eléctricas y patinetes: baterías, homologación y frontera">
+<meta property="og:description" content="La e-bike cruza como ajuar; el patinete tiene letra pequeña: certificado DGT, transitorio hasta el 22-1-2027 y seguro en camino. Si tu modelo no está en el listado, compruébalo antes de mudarlo.">
+<meta property="og:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-13">
+<meta property="article:modified_time" content="2026-12-13">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bicicletas eléctricas y patinetes: baterías, homologación y frontera">
+<meta name="twitter:description" content="La e-bike cruza como ajuar; el patinete tiene letra pequeña: certificado DGT, transitorio hasta el 22-1-2027 y seguro en camino. Si tu modelo no está en el listado, compruébalo antes de mudarlo.">
+<meta name="twitter:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://www.aduanafacilandorra.com/guias/bicicleta-electrica-patinete-mudanza/#article",
+   "headline": "Bicicletas eléctricas y patinetes: baterías, homologación y frontera",
+   "description": "Guía de las dos ruedas ligeras en la mudanza Andorra → España: la bicicleta — convencional o eléctrica de pedaleo asistido — cruza como ajuar dentro del expediente de mudanza, con su línea en el inventario y sin matriculación, porque la EPAC estándar es legalmente una bicicleta; su batería integrada viaja con el vehículo sin el drama de las baterías sueltas, aunque la de repuesto sigue las reglas del litio — supera de largo la exención del equipaje y la mensajería ordinaria la rechaza, así que viaja contigo en el coche o declarada al transportista, y dañada o hinchada no viaja —; el patinete eléctrico, en cambio, llega a una España con letra pequeña propia: desde el 22 de enero de 2024 los VMP que se comercializan deben contar con certificado de circulación conforme al manual técnico de la DGT, los anteriores disfrutan de un régimen transitorio que les permite circular hasta el 22 de enero de 2027 — ligado a su inscripción en el nuevo Registro de Vehículos Personales Ligeros —, y la Ley 5/2025 añade el seguro obligatorio, de modo que un patinete comprado en Andorra cuyo modelo no figure en el listado de certificados de la DGT tiene un futuro legal dudoso en España y conviene comprobarlo antes de subirlo al camión; quedan fuera del carril ligero las bicis y patinetes con acelerador o potencias que los convierten en ciclomotores (categoría L1e), que se matriculan como la moto; y el uso diario — casco, edades, carril — lo fijan la normativa estatal y cada ordenanza municipal: confírmalo en tu ciudad de destino.",
+   "inLanguage": "es",
+   "datePublished": "2026-12-13",
+   "dateModified": "2026-12-13",
+   "image": "https://www.aduanafacilandorra.com/assets/img/og-cover.png",
+   "mainEntityOfPage": "https://www.aduanafacilandorra.com/guias/bicicleta-electrica-patinete-mudanza/",
+   "author": {"@id": "https://www.aduanafacilandorra.com/#organization"},
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.aduanafacilandorra.com/#organization",
+    "name": "AduanaFácil Andorra",
+    "url": "https://www.aduanafacilandorra.com/",
+    "logo": {"@type": "ImageObject", "url": "https://www.aduanafacilandorra.com/assets/img/og-cover.png"}
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.aduanafacilandorra.com/guias/bicicleta-electrica-patinete-mudanza/#breadcrumb",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.aduanafacilandorra.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.aduanafacilandorra.com/guias/"},
+    {"@type": "ListItem", "position": 3, "name": "Bicis eléctricas y patinetes"}
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.aduanafacilandorra.com/guias/bicicleta-electrica-patinete-mudanza/#faq",
+   "inLanguage": "es",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿La bicicleta eléctrica se matricula al llevarla a España?",
+     "acceptedAnswer": {"@type": "Answer", "text": "La bicicleta eléctrica estándar, no: la EPAC de pedaleo asistido — el motor solo ayuda mientras pedaleas y se corta a 25 km/h, con la potencia limitada de la categoría — es legalmente una bicicleta, y como tal ni se matricula ni paga impuesto de matriculación: cruza como parte del ajuar de tu mudanza, con su línea en el inventario (marca, modelo y número de cuadro, que para algo lo tiene) y su valor residual realista. La excepción está en los bordes de la categoría: las bicis con acelerador que funcionan sin pedalear, o con potencias y velocidades por encima del estándar, pueden caer en la categoría de ciclomotor (L1e) — y entonces el régimen es el de la guía de la moto: homologación, matriculación y sus impuestos. Si tu e-bike es de tienda y de las normales, respira; si es un montaje potente o «desbloqueado», consúltalo antes, porque el papel que no tiene en Andorra tampoco lo tendrá en España."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Mi patinete eléctrico comprado en Andorra podrá circular en España?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Esa es exactamente la pregunta que hay que hacerse antes de subirlo al camión, porque España tiene letra pequeña propia: desde el 22 de enero de 2024, los VMP que se comercializan deben contar con un certificado de circulación conforme al manual técnico de la DGT, y los anteriores disfrutan de un régimen transitorio que les permite circular hasta el 22 de enero de 2027 — ligado a su inscripción en el Registro de Vehículos Personales Ligeros que la DGT ha puesto en marcha —, a lo que la Ley 5/2025 añade el seguro obligatorio. La comprobación práctica: busca tu modelo en el listado de VMP certificados que publica la DGT. Si figura, bien; si no figura — cosa probable en un patinete comprado fuera de España —, su horizonte legal aquí es dudoso más allá del transitorio, y la cuenta honesta de mudarlo cambia por completo. Comprueba modelo, fechas y registro en la sede de la DGT antes de decidir: es la media hora mejor invertida de esta mudanza."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo viaja la batería de la e-bike o del patinete?",
+     "acceptedAnswer": {"@type": "Answer", "text": "La regla de oro es la de nuestra guía del litio: integrada en el vehículo, la batería viaja con él — la bici o el patinete suben al camión de la mudanza como un bulto más, bien amarrados y con la batería instalada o, mejor aún, desmontada y contigo —; el problema son las baterías sueltas. Una batería de e-bike ronda varios cientos de vatios-hora: supera de largo la exención pensada para los aparatos pequeños del equipaje, la paquetería ordinaria la rechaza, y su transporte formal exige el régimen de mercancías peligrosas. La solución doméstica que recomendamos siempre: la batería principal y la de repuesto viajan contigo en el coche, cargadas a medias, con los bornes protegidos — el transporte privado de tus propios enseres no es un envío —, y al transportista se le declara lo que queda en el camión. Y la línea roja sin excepciones: una batería dañada, hinchada o que ha sufrido un golpe serio no viaja de ninguna manera — se entrega en un punto de reciclaje en origen."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Dónde y cómo podré usar el patinete o la bici en mi ciudad española?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Las reglas de uso diario tienen dos pisos y conviene mirarlos al llegar, no el día de la primera multa. El piso estatal lo pone la normativa de tráfico: los VMP son vehículos — nada de aceras, con las reglas generales de circulación, edades y condiciones que fija la DGT, además del certificado, registro y seguro de los que hablamos arriba. El piso local lo ponen las ordenanzas municipales, y ahí está la variedad de verdad: cada ciudad decide carriles permitidos, velocidades por zona, aparcamiento, casco más allá del mínimo estatal y hasta el acceso al transporte público con el patinete — las restricciones de llevarlos en metro y autobús han ido a más. La bicicleta, eléctrica o no, vive el mismo esquema con más tradición: normativa general más ordenanza local. La tarea del recién llegado es sencilla: la web de movilidad de tu ayuntamiento de destino, quince minutos, antes de la primera salida."}
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script defer src="/assets/js/analytics.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/">Aduana<span>Fácil</span> Andorra</a>
+    <div class="right">
+      <div class="mono">Guías · Aduana Andorra–España</div>
+      <a class="navlink" href="/">Inicio</a>
+    </div>
+  </div>
+</div>
+
+<section class="page guide">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Ruta"><a href="/">Inicio</a> › <a href="/guias/">Guías</a> › Bicis eléctricas y patinetes</nav>
+    <h1>Bicicletas eléctricas y patinetes: baterías, homologación y frontera</h1>
+    <div class="updated">Actualizado · Diciembre 2026</div>
+    <p class="byline">Escrito por el equipo de AduanaFácil Andorra, que prepara expedientes aduaneros Andorra → España para particulares cada semana.</p>
+
+    <div class="answer-box">
+      <span class="mono">Respuesta rápida</span>
+      <p>La <strong>e-bike de pedaleo asistido</strong> cruza como <strong>ajuar</strong>: ni se matricula ni paga matriculación, y su <strong>batería integrada</strong> viaja con ella (la suelta, contigo en el coche — nunca dañada). El <strong>patinete</strong> tiene letra pequeña española: <strong>certificado de circulación</strong> para los comercializados desde el <strong>22-1-2024</strong>, transitorio con registro hasta el <strong>22-1-2027</strong> y <strong>seguro obligatorio</strong> en camino — si tu modelo <strong>no está en el listado DGT</strong>, compruébalo antes de subirlo al camión.</p>
+    </div>
+
+    <h2>Dos vehículos, dos suertes</h2>
+    <p>En el garaje de salida esperan dos primos que la frontera trata de forma muy distinta. La <strong>bicicleta</strong> — eléctrica incluida — es el caso fácil: ajuar deportivo de toda la vida, como el de la guía de <a href="/guias/enviar-material-deportivo-andorra-espana/">material deportivo</a>. El <strong>patinete eléctrico</strong> es el caso con sorpresa: no por la aduana, que lo trata igual, sino por lo que le espera <strong>después</strong> — una normativa española de VMP con fechas, certificados y registro que puede dejar fuera de juego al patinete comprado fuera.</p>
+
+    <h2>La e-bike: una bicicleta a todos los efectos</h2>
+    <p>La eléctrica estándar — <strong>pedaleo asistido</strong>, el motor se corta a 25 km/h — es legalmente una bicicleta: <strong>ni matriculación, ni IEDMT, ni ITV</strong>. En la mudanza viaja como un bulto más del expediente, con tres buenas prácticas:</p>
+    <ul class="checklist">
+      <li><strong>Línea propia en el <a href="/guias/inventario-movil-plantilla-mudanza/">inventario</a>:</strong> marca, modelo y <strong>número de cuadro</strong> — una e-bike es de los objetos más valiosos y robables del camión.</li>
+      <li><strong>Batería desmontada y contigo</strong> si el transportista prefiere no llevarla — detalle abajo.</li>
+      <li><strong>Frontera de categoría:</strong> si tu bici lleva <strong>acelerador</strong> o potencias «desbloqueadas», puede ser legalmente un ciclomotor (L1e) — y entonces el régimen es el de la <a href="/guias/llevar-moto-andorra-espana/">guía de la moto</a>: homologación y matriculación. Consúltalo antes.</li>
+    </ul>
+
+    <h2>El patinete: la letra pequeña española</h2>
+    <p>La aduana no es su problema — cruza como ajuar igual que la bici. Su problema es el <strong>día después</strong>, porque España ha ordenado los VMP con calendario:</p>
+    <div class="table-scroll">
+    <table>
+      <tr><th>Hito</th><th>Qué significa</th></tr>
+      <tr><td><strong>22-1-2024</strong></td><td>Los VMP que se comercializan deben tener <strong>certificado de circulación</strong> conforme al manual técnico de la DGT</td></tr>
+      <tr><td><strong>Transitorio</strong></td><td>Los anteriores pueden circular <strong>hasta el 22-1-2027</strong>, ligado a su inscripción en el <strong>Registro de Vehículos Personales Ligeros</strong> de la DGT</td></tr>
+      <tr><td><strong>Seguro</strong></td><td>La <strong>Ley 5/2025</strong> introduce el seguro obligatorio para estos vehículos</td></tr>
+    </table>
+    </div>
+    <p>La consecuencia para el que se muda es directa: un patinete comprado en Andorra <strong>probablemente no se comercializó en España</strong>, así que la pregunta es si <strong>su modelo figura en el listado de VMP certificados</strong> que publica la DGT. Si figura, adelante — registro y seguro al llegar, y a rodar. Si no figura, su horizonte legal más allá del transitorio es <strong>dudoso</strong>, y la cuenta de mudarlo cambia: quizá su sitio es venderse en origen. <strong>Compruébalo en la sede de la DGT antes de cargar</strong> — fechas, modelo y registro: es la media hora mejor invertida de esta mudanza.</p>
+
+    <h2>Las baterías: la regla de siempre</h2>
+    <p>Lo esencial ya lo cuenta la <a href="/guias/enviar-baterias-litio-andorra-espana/">guía del litio</a>, aplicado a estas ruedas:</p>
+    <ul class="checklist">
+      <li><strong>Integrada en el vehículo</strong>: viaja con él en el camión sin drama — bien amarrado el conjunto.</li>
+      <li><strong>Suelta o de repuesto</strong>: una batería de e-bike ronda varios cientos de Wh — <strong>muy por encima</strong> de la exención de los aparatos pequeños; la paquetería ordinaria la rechaza. La solución doméstica: <strong>contigo en el coche</strong>, a media carga, bornes protegidos.</li>
+      <li><strong>Dañada, hinchada o golpeada</strong>: no viaja de ninguna manera — punto de reciclaje en origen, como manda la guía de <a href="/guias/mercancias-peligrosas-hogar-mudanza/">mercancías peligrosas</a>.</li>
+    </ul>
+
+    <h2>El uso diario: estatal + municipal</h2>
+    <p>Certificado, registro y seguro abren la puerta; el día a día lo gobiernan <strong>dos pisos de normas</strong>: el estatal de la DGT (los VMP son vehículos — nada de aceras — con sus reglas y edades) y el municipal de cada ordenanza — carriles, velocidades por zona, casco más allá del mínimo, aparcamiento y hasta el acceso con patinete al transporte público. La tarea del recién llegado: <strong>la web de movilidad de tu ayuntamiento</strong>, quince minutos, antes de la primera salida. Para los niños de la casa, el ángulo familiar ya lo tratamos en la <a href="/guias/mudanza-bebes-ninos-andorra-espana/">guía de la mudanza con niños</a>.</p>
+
+    <div class="note-box">
+      <strong>La cuenta, una vez más.</strong> Con la bici eléctrica, casi siempre compensa mudarla: valor alto, cero trámites. Con el patinete, manda el listado DGT: certificado y registrable, viaja; sin certificado y con el transitorio agotándose en enero de 2027, el mercado de segunda mano andorrano es probablemente su mejor destino — la misma <a href="/guias/merece-la-pena-mudar-electrodomesticos/">cuenta honesta</a> de siempre.
+    </div>
+
+    <div class="cta-guide">
+      <h2>Tu mudanza, con cada rueda en su casilla</h2>
+      <p>Preparamos tu expediente aduanero — inventario con bicis y patinetes bien identificados, declaración jurada y dosier del transportista — por 49 € cerrados, en 24 horas.</p>
+      <a class="btn" href="/#pedido">Preparar mi expediente · 49 €</a>
+      <span class="mono">Correcciones incluidas si la aduana pide cambios</span>
+    </div>
+
+    <h2>Preguntas frecuentes</h2>
+    <details>
+      <summary>¿La bicicleta eléctrica se matricula al llevarla a España?</summary>
+      <p>La bicicleta eléctrica estándar, no: la EPAC de pedaleo asistido — el motor solo ayuda mientras pedaleas y se corta a 25 km/h, con la potencia limitada de la categoría — es legalmente una bicicleta, y como tal ni se matricula ni paga impuesto de matriculación: cruza como parte del ajuar de tu mudanza, con su línea en el inventario (marca, modelo y número de cuadro, que para algo lo tiene) y su valor residual realista. La excepción está en los bordes de la categoría: las bicis con acelerador que funcionan sin pedalear, o con potencias y velocidades por encima del estándar, pueden caer en la categoría de ciclomotor (L1e) — y entonces el régimen es el de la <a href="/guias/llevar-moto-andorra-espana/">guía de la moto</a>: homologación, matriculación y sus impuestos. Si tu e-bike es de tienda y de las normales, respira; si es un montaje potente o «desbloqueado», consúltalo antes, porque el papel que no tiene en Andorra tampoco lo tendrá en España.</p>
+    </details>
+    <details>
+      <summary>¿Mi patinete eléctrico comprado en Andorra podrá circular en España?</summary>
+      <p>Esa es exactamente la pregunta que hay que hacerse antes de subirlo al camión, porque España tiene letra pequeña propia: desde el 22 de enero de 2024, los VMP que se comercializan deben contar con un certificado de circulación conforme al manual técnico de la DGT, y los anteriores disfrutan de un régimen transitorio que les permite circular hasta el 22 de enero de 2027 — ligado a su inscripción en el Registro de Vehículos Personales Ligeros que la DGT ha puesto en marcha —, a lo que la Ley 5/2025 añade el seguro obligatorio. La comprobación práctica: busca tu modelo en el listado de VMP certificados que publica la DGT. Si figura, bien; si no figura — cosa probable en un patinete comprado fuera de España —, su horizonte legal aquí es dudoso más allá del transitorio, y la cuenta honesta de mudarlo cambia por completo. Comprueba modelo, fechas y registro en la sede de la DGT antes de decidir: es la media hora mejor invertida de esta mudanza.</p>
+    </details>
+    <details>
+      <summary>¿Cómo viaja la batería de la e-bike o del patinete?</summary>
+      <p>La regla de oro es la de nuestra <a href="/guias/enviar-baterias-litio-andorra-espana/">guía del litio</a>: integrada en el vehículo, la batería viaja con él — la bici o el patinete suben al camión de la mudanza como un bulto más, bien amarrados y con la batería instalada o, mejor aún, desmontada y contigo —; el problema son las baterías sueltas. Una batería de e-bike ronda varios cientos de vatios-hora: supera de largo la exención pensada para los aparatos pequeños del equipaje, la paquetería ordinaria la rechaza, y su transporte formal exige el régimen de mercancías peligrosas. La solución doméstica que recomendamos siempre: la batería principal y la de repuesto viajan contigo en el coche, cargadas a medias, con los bornes protegidos — el transporte privado de tus propios enseres no es un envío —, y al transportista se le declara lo que queda en el camión. Y la línea roja sin excepciones: una batería dañada, hinchada o que ha sufrido un golpe serio no viaja de ninguna manera — se entrega en un punto de reciclaje en origen.</p>
+    </details>
+    <details>
+      <summary>¿Dónde y cómo podré usar el patinete o la bici en mi ciudad española?</summary>
+      <p>Las reglas de uso diario tienen dos pisos y conviene mirarlos al llegar, no el día de la primera multa. El piso estatal lo pone la normativa de tráfico: los VMP son vehículos — nada de aceras, con las reglas generales de circulación, edades y condiciones que fija la DGT, además del certificado, registro y seguro de los que hablamos arriba. El piso local lo ponen las ordenanzas municipales, y ahí está la variedad de verdad: cada ciudad decide carriles permitidos, velocidades por zona, aparcamiento, casco más allá del mínimo estatal y hasta el acceso al transporte público con el patinete — las restricciones de llevarlos en metro y autobús han ido a más. La bicicleta, eléctrica o no, vive el mismo esquema con más tradición: normativa general más ordenanza local. La tarea del recién llegado es sencilla: la web de movilidad de tu ayuntamiento de destino, quince minutos, antes de la primera salida.</p>
+    </details>
+
+    <div class="related">
+      <h2>Sigue leyendo</h2>
+      <ul>
+        <li><a href="/guias/enviar-baterias-litio-andorra-espana/">Baterías de litio: las reglas del envío</a></li>
+        <li><a href="/guias/enviar-material-deportivo-andorra-espana/">Material deportivo en la mudanza</a></li>
+        <li><a href="/guias/llevar-moto-andorra-espana/">La moto: cuando las dos ruedas sí se matriculan</a></li>
+      </ul>
+    </div>
+
+    <p class="back"><a class="btn secondary" href="/">← Volver al inicio</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 AduanaFácil Andorra · Servicio de preparación documental aduanera. Esta guía es divulgación general: el certificado de circulación de los VMP, su registro, el régimen transitorio y el seguro obligatorio los fijan la DGT y la normativa vigente (manual técnico, Ley 5/2025), y el uso diario, cada ordenanza municipal — comprueba tu modelo, las fechas y los requisitos en la sede de la DGT y en tu ayuntamiento de destino antes de decidir y de circular.</div>
+    <div><a href="/aviso-legal.html">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
