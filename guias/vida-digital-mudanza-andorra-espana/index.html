@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La vida digital también se muda: teléfono, banco y suscripciones</title>
+<meta name="description" content="El camión es lo de menos: tu número andorrano no se porta a España, Andorra queda fuera del roaming europeo, tu IBAN AD funciona en SEPA pero habrá quien solo acepte cuenta española, y las suscripciones viven atadas a un país. El plan de transición digital de la mudanza — doble SIM, cuenta española pronto, la andorrana abierta un tiempo y el cambio de región con calma — para que nada deje de funcionar el primer lunes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet"></noscript>
+<style data-inline="styles.css">
+/* ============================================================
+   AduanaFácil Andorra · Hoja de estilos del site
+   Basada en la estructura de landingaduanamuebles.html (raíz)
+   ============================================================ */
+:root{
+  --paper:#F7F5F0;
+  --paper-dark:#EFECE4;
+  --ink:#1B2A4A;
+  --ink-soft:#3D4A66;
+  --stamp:#C1352B;
+  --line:#D8D4CB;
+  --muted:#62697B;
+  --ok:#2E7D4F;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Libre Franklin',sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;font-size:17px}
+.mono{font-family:'IBM Plex Mono',monospace}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* ===== Top bar ===== */
+.topbar{border-bottom:2px solid var(--ink);background:var(--paper)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.brand{font-weight:900;font-size:1.05rem;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.brand span{color:var(--stamp)}
+.topbar .mono{font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.topbar .right{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.lang{display:flex;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.lang a{color:var(--muted);text-decoration:none}
+.lang a:hover{color:var(--ink);text-decoration:underline}
+.lang .current{color:var(--stamp);font-weight:600}
+.navlink{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--stamp);padding-bottom:2px}
+.navlink:hover{color:var(--stamp)}
+
+/* ===== Hero ===== */
+.hero{padding:64px 0 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stamp);font-weight:600;margin-bottom:18px}
+h1{font-weight:900;font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.08;letter-spacing:-.015em;max-width:15ch}
+.hero p.sub{margin:22px 0 30px;font-size:1.15rem;color:var(--ink-soft);max-width:52ch}
+.hero p.sub strong{color:var(--ink)}
+.cta-row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--stamp);color:#fff;font-weight:700;font-size:1.05rem;padding:16px 34px;border:none;border-radius:4px;cursor:pointer;text-decoration:none;transition:transform .12s ease, box-shadow .12s ease;box-shadow:0 3px 0 #8E241C}
+.btn:hover{transform:translateY(-2px);box-shadow:0 5px 0 #8E241C}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn:disabled{opacity:.7;cursor:wait;transform:none}
+.btn.secondary{background:transparent;color:var(--ink);box-shadow:none;border:2px solid var(--ink);padding:14px 28px}
+.btn.secondary:hover{background:var(--ink);color:var(--paper)}
+.price-tag{font-family:'IBM Plex Mono',monospace;font-size:.85rem;color:var(--ink-soft)}
+.price-tag b{font-size:1.15rem;color:var(--ink)}
+
+/* stamp */
+.stamp{position:absolute;top:8px;right:0;transform:rotate(8deg);border:3px solid var(--stamp);color:var(--stamp);font-family:'IBM Plex Mono',monospace;font-weight:600;text-transform:uppercase;letter-spacing:.1em;text-align:center;padding:12px 18px;border-radius:6px;font-size:.8rem;line-height:1.5;opacity:.9;user-select:none}
+.stamp b{font-size:1.05rem;display:block}
+@media(max-width:760px){.stamp{position:static;display:inline-block;margin-top:28px;transform:rotate(-3deg)}}
+
+.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.trust div{font-size:.9rem;color:var(--ink-soft);display:flex;align-items:center;gap:8px}
+.tick{color:var(--ok);font-weight:900}
+
+/* ===== Sections ===== */
+section{padding:56px 0}
+section.alt{background:var(--paper-dark);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-weight:900;font-size:clamp(1.5rem,3.4vw,2.1rem);letter-spacing:-.01em;margin-bottom:10px}
+.section-lead{color:var(--ink-soft);max-width:56ch;margin-bottom:34px}
+
+/* documents grid */
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.doc{background:#fff;border:1px solid var(--line);border-top:4px solid var(--ink);padding:24px 22px;position:relative}
+.doc .mono{font-size:.7rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:10px}
+.doc h3{font-size:1.05rem;font-weight:700;margin-bottom:8px}
+.doc p{font-size:.92rem;color:var(--ink-soft)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px}
+.step .num{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--stamp);font-size:.85rem;letter-spacing:.1em;display:block;margin-bottom:8px}
+.step h3{font-size:1.05rem;margin-bottom:6px}
+.step p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== Form ===== */
+#pedido{padding:64px 0 80px}
+.form-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark)}
+.form-head{border-bottom:2px solid var(--ink);padding:18px 26px;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px}
+.form-head .mono{font-size:.72rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.form-head h2{font-size:1.2rem;margin:0}
+.progress{display:flex;border-bottom:1px solid var(--line)}
+.progress span{flex:1;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;padding:10px 4px;color:var(--muted);border-right:1px solid var(--line)}
+.progress span:last-child{border-right:none}
+.progress span.active{background:var(--ink);color:var(--paper);font-weight:600}
+.progress span.done{color:var(--ok)}
+.fstep{display:none;padding:28px 26px}
+.fstep.visible{display:block;animation:fadein .25s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.fstep.visible{animation:none}.btn:hover{transform:none}}
+.casilla{margin-bottom:20px}
+.casilla label{display:block;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px}
+.casilla label b{color:var(--stamp)}
+.casilla input,.casilla select,.casilla textarea{width:100%;padding:12px 14px;font-family:'Libre Franklin',sans-serif;font-size:1rem;border:1px solid var(--ink);border-radius:2px;background:var(--paper);color:var(--ink)}
+.casilla input:focus,.casilla select:focus,.casilla textarea:focus{outline:3px solid rgba(27,42,74,.25);outline-offset:1px}
+.casilla .hint{font-size:.8rem;color:var(--muted);margin-top:5px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+/* Las dos casillas de la fila comparten las pistas de label / campo / ayuda:
+   si un label salta de línea, los campos siguen alineados */
+.row2 .casilla{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-items:end}
+.row2 .casilla input,.row2 .casilla select{align-self:start}
+@media(max-width:560px){.row2{grid-template-columns:1fr}.row2 .casilla{display:block;grid-row:auto}}
+.fnav{display:flex;justify-content:space-between;gap:12px;padding:0 26px 28px}
+.err{color:var(--stamp);font-size:.85rem;margin:0 26px 14px;display:none}
+.err.show{display:block}
+
+/* summary + pay */
+.summary{background:var(--paper);border:1px dashed var(--ink);padding:18px 20px;margin-bottom:22px;font-size:.92rem}
+.summary dt{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.summary dt:first-child{margin-top:0}
+.summary dd{margin:0;color:var(--ink)}
+.total-line{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);margin-top:16px;padding-top:12px}
+.total-line .amt{font-weight:900;font-size:1.5rem}
+.guarantee{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:var(--ink-soft);margin:18px 0}
+.pay-note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:12px}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:'+';font-weight:400;color:var(--stamp)}
+details[open] summary::after{content:'–'}
+details p{margin-top:10px;color:var(--ink-soft);font-size:.95rem;max-width:60ch}
+
+/* ===== Footer ===== */
+footer{border-top:2px solid var(--ink);padding:26px 0;font-size:.8rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--muted)}
+
+/* ===== Páginas interiores (legal, gracias) ===== */
+.page{padding:56px 0 72px}
+.page .wrap{max-width:720px}
+.page h1{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:8px;max-width:none}
+.page .updated{font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:34px}
+.page h2{font-size:1.2rem;margin:32px 0 10px}
+.page p, .page li{color:var(--ink-soft);font-size:.97rem;margin-bottom:12px}
+.page ul{padding-left:22px;margin-bottom:12px}
+.page .back{margin-top:40px}
+
+/* ===== Guías (blog/cluster de contenidos) ===== */
+.guide .wrap{max-width:760px}
+.breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--ink)}
+.guide h1{max-width:24ch}
+.byline{font-size:.85rem;color:var(--muted);margin-bottom:34px}
+.answer-box{background:#fff;border:1px solid var(--ink);border-left:6px solid var(--stamp);padding:20px 24px;margin:0 0 34px;box-shadow:4px 4px 0 var(--paper-dark)}
+.answer-box p{color:var(--ink);font-size:1.02rem;margin:0}
+.answer-box .mono{display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--stamp);margin-bottom:8px}
+.guide h2{font-size:1.35rem;margin:40px 0 12px}
+.guide h3{font-size:1.05rem;margin:26px 0 8px;color:var(--ink)}
+.guide table{width:100%;border-collapse:collapse;margin:16px 0 20px;font-size:.92rem;background:#fff}
+.guide th,.guide td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;color:var(--ink-soft)}
+.guide th{background:var(--paper-dark);color:var(--ink);font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.guide .table-scroll{overflow-x:auto}
+.guide ol{padding-left:22px;margin-bottom:12px}
+.guide ol li{color:var(--ink-soft);font-size:.97rem;margin-bottom:10px}
+.checklist{list-style:none;padding-left:0!important}
+.checklist li{padding-left:28px;position:relative}
+.checklist li::before{content:'✓';position:absolute;left:0;color:var(--ok);font-weight:900}
+.note-box{background:var(--paper-dark);border:1px dashed var(--ink);padding:16px 20px;margin:20px 0;font-size:.92rem;color:var(--ink-soft)}
+.note-box strong{color:var(--ink)}
+.cta-guide{background:#fff;border:1px solid var(--ink);box-shadow:6px 6px 0 var(--paper-dark);padding:28px 26px;margin:44px 0 10px;text-align:center}
+.cta-guide h2{margin:0 0 8px;font-size:1.25rem}
+.cta-guide p{max-width:48ch;margin:0 auto 18px}
+.cta-guide .mono{display:block;font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:12px}
+.related{margin-top:44px;padding-top:24px;border-top:2px solid var(--ink)}
+.related h2{font-size:1.05rem;margin:0 0 14px}
+.related ul{list-style:none;padding-left:0}
+.related li{margin-bottom:8px}
+.related a{color:var(--ink);font-weight:600}
+
+/* ===== Página de confirmación ===== */
+.confirm-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark);padding:36px 30px;position:relative}
+.confirm-doc .stamp{position:static;display:inline-block;transform:rotate(-3deg);border-color:var(--ok);color:var(--ok);margin-bottom:24px}
+.confirm-doc h1{font-size:1.6rem;margin-bottom:12px;max-width:none}
+.confirm-doc p{color:var(--ink-soft);margin-bottom:14px}
+.confirm-doc .refbox{font-family:'IBM Plex Mono',monospace;background:var(--paper);border:1px dashed var(--ink);padding:12px 16px;margin:18px 0;font-size:.95rem}
+.confirm-doc .actions{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+
+/* ===== Modo del site: valoración (por defecto) vs pago online ===== */
+html.pago-online .solo-valoracion{display:none !important}
+html:not(.pago-online) .solo-pago{display:none !important}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='12' fill='%23C1352B'/%3E%3Ctext x='50' y='68' font-size='52' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3EAF%3C/text%3E%3C/svg%3E">
+
+<!-- SEO: canonical, social y datos estructurados -->
+<link rel="canonical" href="https://www.aduanafacilandorra.com/guias/vida-digital-mudanza-andorra-espana/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AduanaFácil Andorra">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://www.aduanafacilandorra.com/guias/vida-digital-mudanza-andorra-espana/">
+<meta property="og:title" content="La vida digital también se muda: teléfono, banco y suscripciones">
+<meta property="og:description" content="El número andorrano no se porta, Andorra queda fuera del roaming UE y las suscripciones viven atadas a un país. El plan de transición digital — doble SIM, cuenta española pronto, cambio de región con calma.">
+<meta property="og:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-14">
+<meta property="article:modified_time" content="2026-12-14">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="La vida digital también se muda: teléfono, banco y suscripciones">
+<meta name="twitter:description" content="El número andorrano no se porta, Andorra queda fuera del roaming UE y las suscripciones viven atadas a un país. El plan de transición digital — doble SIM, cuenta española pronto, cambio de región con calma.">
+<meta name="twitter:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://www.aduanafacilandorra.com/guias/vida-digital-mudanza-andorra-espana/#article",
+   "headline": "La vida digital también se muda: teléfono, banco y suscripciones",
+   "description": "Guía de la transición digital en la mudanza Andorra → España, el capítulo que ningún camión transporta: el teléfono — el número andorrano (+376) no puede portarse a un operador español porque la portabilidad no cruza países, Andorra queda fuera del reglamento europeo de roaming en ambos sentidos y los operadores la tratan como zona especial con tarifas propias, así que el plan sensato es línea española pronto y una temporada de doble SIM, con la andorrana en uso mínimo para los SMS de verificación y los contactos rezagados, y un aviso fronterizo: cerca de la frontera el móvil puede engancharse a la red del otro país sin que cruces —; el banco — Andorra forma parte de la zona SEPA y las transferencias en euros funcionan con normalidad, pero en la práctica española hay cobradores y nóminas que solo aceptan IBAN español, de modo que la cuenta española se abre cuanto antes y la andorrana se mantiene abierta una temporada para recibos pendientes, recordando que los saldos que conserves entran en el radar fiscal del nuevo residente (modelo 720 y compañía, como cuenta la guía de la renta) —; las suscripciones y cuentas digitales — tiendas de aplicaciones, streaming y servicios viven atados a un país, el cambio de región suele exigir método de pago español y conviene hacerlo con calma y por orden, tras tener banco y dirección españoles —; y la administración digital española — certificado digital o Cl@ve con tu documentación, la llave que ahorra colas al recién llegado —; todo en cualitativo: tarifas, condiciones y procedimientos los fija cada operador, banco o plataforma.",
+   "inLanguage": "es",
+   "datePublished": "2026-12-14",
+   "dateModified": "2026-12-14",
+   "image": "https://www.aduanafacilandorra.com/assets/img/og-cover.png",
+   "mainEntityOfPage": "https://www.aduanafacilandorra.com/guias/vida-digital-mudanza-andorra-espana/",
+   "author": {"@id": "https://www.aduanafacilandorra.com/#organization"},
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.aduanafacilandorra.com/#organization",
+    "name": "AduanaFácil Andorra",
+    "url": "https://www.aduanafacilandorra.com/",
+    "logo": {"@type": "ImageObject", "url": "https://www.aduanafacilandorra.com/assets/img/og-cover.png"}
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.aduanafacilandorra.com/guias/vida-digital-mudanza-andorra-espana/#breadcrumb",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.aduanafacilandorra.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.aduanafacilandorra.com/guias/"},
+    {"@type": "ListItem", "position": 3, "name": "La vida digital en la mudanza"}
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.aduanafacilandorra.com/guias/vida-digital-mudanza-andorra-espana/#faq",
+   "inLanguage": "es",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Puedo quedarme mi número de teléfono andorrano al mudarme a España?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Portarlo a un operador español, no: la portabilidad numérica funciona dentro de cada país, y un número andorrano (+376) no puede convertirse en una línea española — son redes, prefijos y regulaciones distintas. Lo que sí puedes es mantener la línea andorrana activa con su operador una temporada, y es a menudo la jugada correcta: una época de doble SIM — la española nueva como línea principal, la andorrana en uso mínimo — te garantiza seguir recibiendo los SMS de verificación de bancos y servicios andorranos mientras migras cada cuenta, y da margen a los contactos rezagados. El matiz de coste: usada desde España, la línea andorrana vive en itinerancia — con las tarifas que fije su operador —, así que su papel en la transición es recibir, no ser tu línea de diario. En cuanto el último servicio deje de enviarte códigos al +376, se cierra y listo."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Hay roaming gratis entre Andorra y España?",
+     "acceptedAnswer": {"@type": "Answer", "text": "No: Andorra queda fuera del reglamento europeo de itinerancia — el «roam like at home» cubre la UE y el EEE, y el Principat no está en esa lista —, así que los operadores españoles la tratan como destino especial con tarifas propias, y lo mismo ocurre a la inversa con las líneas andorranas usadas en España. Las cifras concretas cambian por operador y por época (bonos específicos para Andorra incluidos): confírmalas con el tuyo antes de depender del móvil en el otro lado. Dos consecuencias prácticas para la mudanza: la línea española se contrata pronto porque tu SIM andorrana no es sostenible como línea de diario en España; y ojo a la trampa fronteriza — cerca de la frontera, el móvil puede engancharse a una antena del otro país sin que lo cruces, con su itinerancia correspondiente: en la zona, desactivar la selección automática de red evita sustos en la factura. Si el acuerdo UE–Andorra llega a cambiar este mapa, será con su entrada en vigor — hoy, esto es lo que hay."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Me sirve la cuenta bancaria andorrana para vivir en España?",
+     "acceptedAnswer": {"@type": "Answer", "text": "A medias, y por poco tiempo. La parte buena: Andorra forma parte de la zona SEPA, así que las transferencias en euros entre tu cuenta andorrana y las españolas funcionan con normalidad. La parte práctica: en España hay nóminas, arrendadores y servicios que, contra la teoría, solo trabajan con IBAN español — la clásica fricción con los IBAN de fuera —, y pelear cada caso cansa más que abrir cuenta. El plan que recomendamos: cuenta española cuanto antes (muchos bancos abren con pasaporte o NIE en trámite, y el NIE definitivo la normaliza), nómina y recibos domiciliados en ella desde el primer mes, y la cuenta andorrana abierta una temporada para los recibos pendientes del cierre — suministros finales, devoluciones de fianza. Y el recordatorio fiscal de siempre: los saldos y productos que conserves en Andorra siendo ya residente español entran en el radar informativo del modelo 720 y de tu renta — repásalo en la guía de la renta del año del cambio."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa con mis suscripciones, apps y cuentas digitales al cambiar de país?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Que casi todas viven atadas a un país y conviene migrarlas con orden, no a la vez ni con prisa. Las tiendas de aplicaciones (App Store, Google Play) tienen tu cuenta asignada a una región, y cambiarla suele exigir un método de pago del país nuevo — además de afectar a saldos, suscripciones activas y hasta a qué apps ves; hazlo cuando ya tengas tarjeta española y las suscripciones del país viejo cerradas o renovadas. El streaming y los servicios digitales ajustan catálogo y precio al país, y las plataformas detectan dónde vives de forma estable. Los servicios andorranos — banca online incluida — seguirán enviando códigos a tu +376 mientras no cambies el teléfono de contacto: por eso la doble SIM de la transición. El orden sensato: primero banco y dirección españoles, después teléfono español en cada cuenta importante (banca, correo, administración), y al final el cambio de región de las tiendas — que es el paso con más letra pequeña. Un cuaderno con la lista de cuentas y su estado convierte un mes de sorpresas en dos tardes de método."}
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script defer src="/assets/js/analytics.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/">Aduana<span>Fácil</span> Andorra</a>
+    <div class="right">
+      <div class="mono">Guías · Aduana Andorra–España</div>
+      <a class="navlink" href="/">Inicio</a>
+    </div>
+  </div>
+</div>
+
+<section class="page guide">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Ruta"><a href="/">Inicio</a> › <a href="/guias/">Guías</a> › La vida digital en la mudanza</nav>
+    <h1>La vida digital también se muda: teléfono, banco y suscripciones</h1>
+    <div class="updated">Actualizado · Diciembre 2026</div>
+    <p class="byline">Escrito por el equipo de AduanaFácil Andorra, que prepara expedientes aduaneros Andorra → España para particulares cada semana.</p>
+
+    <div class="answer-box">
+      <span class="mono">Respuesta rápida</span>
+      <p>Tu número <strong>+376 no se porta</strong> a España y <strong>Andorra queda fuera del roaming UE</strong> — plan: línea española pronto y una temporada de <strong>doble SIM</strong>. Tu IBAN andorrano <strong>funciona en SEPA</strong>, pero habrá quien solo acepte cuenta española: ábrela cuanto antes y mantén la andorrana un tiempo. Las <strong>suscripciones</strong> se migran con orden — banco primero, región de las tiendas al final.</p>
+    </div>
+
+    <h2>Lo que el camión no transporta</h2>
+    <p>El <a href="/guias/checklist-llegada-espana/">checklist de llegada</a> resuelve los papeles y el <a href="/guias/calendario-mudanza-andorra-espana/">calendario</a> ordena las semanas — pero hay una mudanza paralela que no pesa y da más guerra que el piano: la del número de teléfono, el banco y la nube de cuentas que dan por hecho que vives donde vivías. La particularidad de la ruta Andorra–España: <strong>el Principat está fuera de la UE</strong> también en lo digital — sin portabilidad entre países, sin roaming europeo —, así que la transición necesita plan, no inercia.</p>
+
+    <h2>El teléfono: doble SIM y sin roaming europeo</h2>
+    <ul class="checklist">
+      <li><strong>El +376 no se porta</strong> a un operador español: la portabilidad no cruza países. La línea española se contrata <strong>pronto</strong> — con pasaporte o NIE.</li>
+      <li><strong>Doble SIM de transición:</strong> la española como línea de diario; la andorrana en uso mínimo, para los <strong>SMS de verificación</strong> de bancos y servicios andorranos y los contactos rezagados. Se cierra cuando el último servicio deje de escribir al +376.</li>
+      <li><strong>Andorra está fuera del roaming UE</strong> en ambos sentidos: los operadores la tratan como zona especial con tarifas propias — y bonos específicos que cambian: <strong>confírmalo con tu operador</strong>, no con la costumbre.</li>
+      <li><strong>La trampa fronteriza:</strong> cerca de la frontera el móvil puede engancharse a la red del otro país <strong>sin que cruces</strong> — en la zona, selección manual de red.</li>
+    </ul>
+
+    <h2>El banco: SEPA sí, pero cuenta española ya</h2>
+    <p>Andorra forma parte de la <strong>zona SEPA</strong>: las transferencias en euros con tu cuenta andorrana funcionan con normalidad. El problema es la práctica: en España sigue habiendo nóminas, arrendadores y cobradores que <strong>solo trabajan con IBAN español</strong> — y pelear cada caso cansa más que abrir cuenta. El plan:</p>
+    <div class="table-scroll">
+    <table>
+      <tr><th>Cuándo</th><th>Movimiento</th></tr>
+      <tr><td><strong>Primeras semanas</strong></td><td>Cuenta española abierta (pasaporte/NIE en trámite la abren en muchos bancos; el <a href="/guias/nie-nif-padron-mudanza-espana/">NIE</a> la normaliza) — nómina, alquiler y suministros domiciliados en ella</td></tr>
+      <tr><td><strong>La transición</strong></td><td>La cuenta andorrana, <strong>abierta una temporada</strong>: recibos finales, devolución de fianza, ventas pendientes</td></tr>
+      <tr><td><strong>El cierre</strong></td><td>Transferir el grueso con calma — mejor banco que <a href="/guias/cruzar-efectivo-10000-euros/">frontera con efectivo</a> — y recordar que los saldos que conserves entran en el radar del <strong>modelo 720</strong> y tu renta (<a href="/guias/renta-ano-mudanza-andorra-espana/">guía del año del cambio</a>)</td></tr>
+    </table>
+    </div>
+
+    <h2>Las suscripciones: migrar con orden</h2>
+    <p>Casi todo lo digital vive atado a un país: las <strong>tiendas de apps</strong> asignan tu cuenta a una región y cambiarla suele exigir <strong>método de pago español</strong> — además de tocar saldos y suscripciones activas —; el <strong>streaming</strong> ajusta catálogo y precio al país donde detecta que vives; y los servicios andorranos seguirán enviando códigos al +376 mientras no actualices el teléfono. El orden que funciona:</p>
+    <ul class="checklist">
+      <li><strong>1 · Banco y dirección españoles</strong> — la base de todo lo demás.</li>
+      <li><strong>2 · Teléfono español en las cuentas importantes</strong> — banca, correo electrónico, administración: una por una, con la doble SIM aún viva.</li>
+      <li><strong>3 · Región de las tiendas de apps al final</strong> — es el paso con más letra pequeña: suscripciones del país viejo cerradas y saldo gastado antes de cambiar.</li>
+      <li><strong>El cuaderno:</strong> la lista de cuentas con su estado (migrada / pendiente / a cerrar) convierte un mes de sorpresas en dos tardes de método — el mismo espíritu del <a href="/guias/inventario-movil-plantilla-mudanza/">inventario</a>, aplicado a lo intangible.</li>
+    </ul>
+
+    <h2>El regalo del recién llegado: la administración digital</h2>
+    <p>En cuanto tengas tu documentación española, dedica una tarde al <strong>certificado digital o Cl@ve</strong>: es la llave de la administración española online — padrón, AEAT, Seguridad Social, DGT — y le ahorra al recién llegado más colas que ningún otro trámite. Los requisitos y pasos concretos los fijan la FNMT y cada administración: media hora de su web oficial, bien invertida.</p>
+
+    <div class="note-box">
+      <strong>Lo que no cambia (de momento).</strong> El acuerdo UE–Andorra podría algún día mover este mapa — roaming incluido —, pero como contamos en la <a href="/guias/referendum-acuerdo-ue-andorra/">guía del referéndum</a>, hasta su entrada en vigor no cambia nada: planifica tu transición digital con las reglas de hoy.
+    </div>
+
+    <div class="cta-guide">
+      <h2>La mudanza física, resuelta en 24 horas</h2>
+      <p>Mientras migras tu vida digital, nosotros preparamos tu expediente aduanero — inventario valorado, declaración jurada y dosier del transportista — por 49 € cerrados.</p>
+      <a class="btn" href="/#pedido">Preparar mi expediente · 49 €</a>
+      <span class="mono">Correcciones incluidas si la aduana pide cambios</span>
+    </div>
+
+    <h2>Preguntas frecuentes</h2>
+    <details>
+      <summary>¿Puedo quedarme mi número de teléfono andorrano al mudarme a España?</summary>
+      <p>Portarlo a un operador español, no: la portabilidad numérica funciona dentro de cada país, y un número andorrano (+376) no puede convertirse en una línea española — son redes, prefijos y regulaciones distintas. Lo que sí puedes es mantener la línea andorrana activa con su operador una temporada, y es a menudo la jugada correcta: una época de doble SIM — la española nueva como línea principal, la andorrana en uso mínimo — te garantiza seguir recibiendo los SMS de verificación de bancos y servicios andorranos mientras migras cada cuenta, y da margen a los contactos rezagados. El matiz de coste: usada desde España, la línea andorrana vive en itinerancia — con las tarifas que fije su operador —, así que su papel en la transición es recibir, no ser tu línea de diario. En cuanto el último servicio deje de enviarte códigos al +376, se cierra y listo.</p>
+    </details>
+    <details>
+      <summary>¿Hay roaming gratis entre Andorra y España?</summary>
+      <p>No: Andorra queda fuera del reglamento europeo de itinerancia — el «roam like at home» cubre la UE y el EEE, y el Principat no está en esa lista —, así que los operadores españoles la tratan como destino especial con tarifas propias, y lo mismo ocurre a la inversa con las líneas andorranas usadas en España. Las cifras concretas cambian por operador y por época (bonos específicos para Andorra incluidos): confírmalas con el tuyo antes de depender del móvil en el otro lado. Dos consecuencias prácticas para la mudanza: la línea española se contrata pronto porque tu SIM andorrana no es sostenible como línea de diario en España; y ojo a la trampa fronteriza — cerca de la frontera, el móvil puede engancharse a una antena del otro país sin que lo cruces, con su itinerancia correspondiente: en la zona, desactivar la selección automática de red evita sustos en la factura. Si el acuerdo UE–Andorra llega a cambiar este mapa, será con su entrada en vigor — hoy, esto es lo que hay.</p>
+    </details>
+    <details>
+      <summary>¿Me sirve la cuenta bancaria andorrana para vivir en España?</summary>
+      <p>A medias, y por poco tiempo. La parte buena: Andorra forma parte de la zona SEPA, así que las transferencias en euros entre tu cuenta andorrana y las españolas funcionan con normalidad. La parte práctica: en España hay nóminas, arrendadores y servicios que, contra la teoría, solo trabajan con IBAN español — la clásica fricción con los IBAN de fuera —, y pelear cada caso cansa más que abrir cuenta. El plan que recomendamos: cuenta española cuanto antes (muchos bancos abren con pasaporte o NIE en trámite, y el NIE definitivo la normaliza), nómina y recibos domiciliados en ella desde el primer mes, y la cuenta andorrana abierta una temporada para los recibos pendientes del cierre — suministros finales, devoluciones de fianza. Y el recordatorio fiscal de siempre: los saldos y productos que conserves en Andorra siendo ya residente español entran en el radar informativo del modelo 720 y de tu renta — repásalo en la <a href="/guias/renta-ano-mudanza-andorra-espana/">guía de la renta del año del cambio</a>.</p>
+    </details>
+    <details>
+      <summary>¿Qué pasa con mis suscripciones, apps y cuentas digitales al cambiar de país?</summary>
+      <p>Que casi todas viven atadas a un país y conviene migrarlas con orden, no a la vez ni con prisa. Las tiendas de aplicaciones (App Store, Google Play) tienen tu cuenta asignada a una región, y cambiarla suele exigir un método de pago del país nuevo — además de afectar a saldos, suscripciones activas y hasta a qué apps ves; hazlo cuando ya tengas tarjeta española y las suscripciones del país viejo cerradas o renovadas. El streaming y los servicios digitales ajustan catálogo y precio al país, y las plataformas detectan dónde vives de forma estable. Los servicios andorranos — banca online incluida — seguirán enviando códigos a tu +376 mientras no cambies el teléfono de contacto: por eso la doble SIM de la transición. El orden sensato: primero banco y dirección españoles, después teléfono español en cada cuenta importante (banca, correo, administración), y al final el cambio de región de las tiendas — que es el paso con más letra pequeña. Un cuaderno con la lista de cuentas y su estado convierte un mes de sorpresas en dos tardes de método.</p>
+    </details>
+
+    <div class="related">
+      <h2>Sigue leyendo</h2>
+      <ul>
+        <li><a href="/guias/checklist-llegada-espana/">Checklist de llegada: la primera semana en España</a></li>
+        <li><a href="/guias/nie-nif-padron-mudanza-espana/">NIE, NIF y padrón: los números del papeleo</a></li>
+        <li><a href="/guias/renta-ano-mudanza-andorra-espana/">La renta del año de la mudanza y el modelo 720</a></li>
+      </ul>
+    </div>
+
+    <p class="back"><a class="btn secondary" href="/">← Volver al inicio</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 AduanaFácil Andorra · Servicio de preparación documental aduanera. Esta guía es divulgación general: las tarifas de itinerancia, las condiciones de apertura de cuentas y los procedimientos de cambio de región los fijan cada operador, banco y plataforma — confirma los tuyos antes de depender de ellos; el tratamiento fiscal de las cuentas que conserves lo marca la normativa vigente y tu asesor.</div>
+    <div><a href="/aviso-legal.html">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a></div>
+  </div>
+</footer>
+
+</body>
+</html>

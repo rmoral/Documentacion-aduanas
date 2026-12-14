@@ -98,7 +98,7 @@ buscan los clientes, después la cola larga.
 | 87 | La despensa y la nevera: qué comida puede cruzar en la mudanza | comida-despensa-mudanza-frontera | pasar comida frontera Andorra España | publicado (2026-12-11) |
 | 88 | La moto que baja contigo: matricular dos ruedas al mudarse | llevar-moto-andorra-espana | matricular moto andorrana en España | publicado (2026-12-12) |
 | 89 | Bicicletas eléctricas y patinetes: baterías, homologación y frontera | bicicleta-electrica-patinete-mudanza | llevar bicicleta eléctrica patinete Andorra España | publicado (2026-12-13) |
-| 90 | La vida digital también se muda: teléfono, banco y suscripciones | vida-digital-mudanza-andorra-espana | cambiar teléfono banco mudanza Andorra España | pendiente |
+| 90 | La vida digital también se muda: teléfono, banco y suscripciones | vida-digital-mudanza-andorra-espana | cambiar teléfono banco mudanza Andorra España | publicado (2026-12-14) |
 | 91 | Mudarse en enero: la cuenta fiscal del año completo | mudarse-enero-ano-fiscal | mudarse enero año fiscal completo | pendiente |
 | 92 | Las rebajas de enero a los dos lados de la frontera | rebajas-enero-compras-espana-andorra | rebajas enero Andorra España aduana | pendiente |
 | 93 | La frontera en fiestas: viajar entre Andorra y España por Navidad y Fin de Año | frontera-fiestas-navidad-ano-nuevo | cruzar frontera Andorra Navidad Fin de Año | pendiente |
