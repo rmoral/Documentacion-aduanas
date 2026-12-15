@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mudarse en enero: la cuenta fiscal del año completo</title>
+<meta name="description" content="El IRPF no conoce el año partido: eres residente fiscal del ejercicio entero o no lo eres. Por eso los meses limpios para mudarse son los extremos del calendario — enero deja el año nuevo claramente español, diciembre deja el año viejo claramente andorrano — y el lío fiscal vive en los traslados de media temporada. Qué simplifica de verdad mudarse en enero, qué no cambia en nada (la aduana), y la cara B logística del mes más frío.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet"></noscript>
+<style data-inline="styles.css">
+/* ============================================================
+   AduanaFácil Andorra · Hoja de estilos del site
+   Basada en la estructura de landingaduanamuebles.html (raíz)
+   ============================================================ */
+:root{
+  --paper:#F7F5F0;
+  --paper-dark:#EFECE4;
+  --ink:#1B2A4A;
+  --ink-soft:#3D4A66;
+  --stamp:#C1352B;
+  --line:#D8D4CB;
+  --muted:#62697B;
+  --ok:#2E7D4F;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Libre Franklin',sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;font-size:17px}
+.mono{font-family:'IBM Plex Mono',monospace}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* ===== Top bar ===== */
+.topbar{border-bottom:2px solid var(--ink);background:var(--paper)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.brand{font-weight:900;font-size:1.05rem;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.brand span{color:var(--stamp)}
+.topbar .mono{font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.topbar .right{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.lang{display:flex;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.lang a{color:var(--muted);text-decoration:none}
+.lang a:hover{color:var(--ink);text-decoration:underline}
+.lang .current{color:var(--stamp);font-weight:600}
+.navlink{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--stamp);padding-bottom:2px}
+.navlink:hover{color:var(--stamp)}
+
+/* ===== Hero ===== */
+.hero{padding:64px 0 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stamp);font-weight:600;margin-bottom:18px}
+h1{font-weight:900;font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.08;letter-spacing:-.015em;max-width:15ch}
+.hero p.sub{margin:22px 0 30px;font-size:1.15rem;color:var(--ink-soft);max-width:52ch}
+.hero p.sub strong{color:var(--ink)}
+.cta-row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--stamp);color:#fff;font-weight:700;font-size:1.05rem;padding:16px 34px;border:none;border-radius:4px;cursor:pointer;text-decoration:none;transition:transform .12s ease, box-shadow .12s ease;box-shadow:0 3px 0 #8E241C}
+.btn:hover{transform:translateY(-2px);box-shadow:0 5px 0 #8E241C}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn:disabled{opacity:.7;cursor:wait;transform:none}
+.btn.secondary{background:transparent;color:var(--ink);box-shadow:none;border:2px solid var(--ink);padding:14px 28px}
+.btn.secondary:hover{background:var(--ink);color:var(--paper)}
+.price-tag{font-family:'IBM Plex Mono',monospace;font-size:.85rem;color:var(--ink-soft)}
+.price-tag b{font-size:1.15rem;color:var(--ink)}
+
+/* stamp */
+.stamp{position:absolute;top:8px;right:0;transform:rotate(8deg);border:3px solid var(--stamp);color:var(--stamp);font-family:'IBM Plex Mono',monospace;font-weight:600;text-transform:uppercase;letter-spacing:.1em;text-align:center;padding:12px 18px;border-radius:6px;font-size:.8rem;line-height:1.5;opacity:.9;user-select:none}
+.stamp b{font-size:1.05rem;display:block}
+@media(max-width:760px){.stamp{position:static;display:inline-block;margin-top:28px;transform:rotate(-3deg)}}
+
+.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.trust div{font-size:.9rem;color:var(--ink-soft);display:flex;align-items:center;gap:8px}
+.tick{color:var(--ok);font-weight:900}
+
+/* ===== Sections ===== */
+section{padding:56px 0}
+section.alt{background:var(--paper-dark);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-weight:900;font-size:clamp(1.5rem,3.4vw,2.1rem);letter-spacing:-.01em;margin-bottom:10px}
+.section-lead{color:var(--ink-soft);max-width:56ch;margin-bottom:34px}
+
+/* documents grid */
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.doc{background:#fff;border:1px solid var(--line);border-top:4px solid var(--ink);padding:24px 22px;position:relative}
+.doc .mono{font-size:.7rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:10px}
+.doc h3{font-size:1.05rem;font-weight:700;margin-bottom:8px}
+.doc p{font-size:.92rem;color:var(--ink-soft)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px}
+.step .num{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--stamp);font-size:.85rem;letter-spacing:.1em;display:block;margin-bottom:8px}
+.step h3{font-size:1.05rem;margin-bottom:6px}
+.step p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== Form ===== */
+#pedido{padding:64px 0 80px}
+.form-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark)}
+.form-head{border-bottom:2px solid var(--ink);padding:18px 26px;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px}
+.form-head .mono{font-size:.72rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.form-head h2{font-size:1.2rem;margin:0}
+.progress{display:flex;border-bottom:1px solid var(--line)}
+.progress span{flex:1;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;padding:10px 4px;color:var(--muted);border-right:1px solid var(--line)}
+.progress span:last-child{border-right:none}
+.progress span.active{background:var(--ink);color:var(--paper);font-weight:600}
+.progress span.done{color:var(--ok)}
+.fstep{display:none;padding:28px 26px}
+.fstep.visible{display:block;animation:fadein .25s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.fstep.visible{animation:none}.btn:hover{transform:none}}
+.casilla{margin-bottom:20px}
+.casilla label{display:block;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px}
+.casilla label b{color:var(--stamp)}
+.casilla input,.casilla select,.casilla textarea{width:100%;padding:12px 14px;font-family:'Libre Franklin',sans-serif;font-size:1rem;border:1px solid var(--ink);border-radius:2px;background:var(--paper);color:var(--ink)}
+.casilla input:focus,.casilla select:focus,.casilla textarea:focus{outline:3px solid rgba(27,42,74,.25);outline-offset:1px}
+.casilla .hint{font-size:.8rem;color:var(--muted);margin-top:5px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+/* Las dos casillas de la fila comparten las pistas de label / campo / ayuda:
+   si un label salta de línea, los campos siguen alineados */
+.row2 .casilla{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-items:end}
+.row2 .casilla input,.row2 .casilla select{align-self:start}
+@media(max-width:560px){.row2{grid-template-columns:1fr}.row2 .casilla{display:block;grid-row:auto}}
+.fnav{display:flex;justify-content:space-between;gap:12px;padding:0 26px 28px}
+.err{color:var(--stamp);font-size:.85rem;margin:0 26px 14px;display:none}
+.err.show{display:block}
+
+/* summary + pay */
+.summary{background:var(--paper);border:1px dashed var(--ink);padding:18px 20px;margin-bottom:22px;font-size:.92rem}
+.summary dt{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.summary dt:first-child{margin-top:0}
+.summary dd{margin:0;color:var(--ink)}
+.total-line{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);margin-top:16px;padding-top:12px}
+.total-line .amt{font-weight:900;font-size:1.5rem}
+.guarantee{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:var(--ink-soft);margin:18px 0}
+.pay-note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:12px}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:'+';font-weight:400;color:var(--stamp)}
+details[open] summary::after{content:'–'}
+details p{margin-top:10px;color:var(--ink-soft);font-size:.95rem;max-width:60ch}
+
+/* ===== Footer ===== */
+footer{border-top:2px solid var(--ink);padding:26px 0;font-size:.8rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--muted)}
+
+/* ===== Páginas interiores (legal, gracias) ===== */
+.page{padding:56px 0 72px}
+.page .wrap{max-width:720px}
+.page h1{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:8px;max-width:none}
+.page .updated{font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:34px}
+.page h2{font-size:1.2rem;margin:32px 0 10px}
+.page p, .page li{color:var(--ink-soft);font-size:.97rem;margin-bottom:12px}
+.page ul{padding-left:22px;margin-bottom:12px}
+.page .back{margin-top:40px}
+
+/* ===== Guías (blog/cluster de contenidos) ===== */
+.guide .wrap{max-width:760px}
+.breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--ink)}
+.guide h1{max-width:24ch}
+.byline{font-size:.85rem;color:var(--muted);margin-bottom:34px}
+.answer-box{background:#fff;border:1px solid var(--ink);border-left:6px solid var(--stamp);padding:20px 24px;margin:0 0 34px;box-shadow:4px 4px 0 var(--paper-dark)}
+.answer-box p{color:var(--ink);font-size:1.02rem;margin:0}
+.answer-box .mono{display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--stamp);margin-bottom:8px}
+.guide h2{font-size:1.35rem;margin:40px 0 12px}
+.guide h3{font-size:1.05rem;margin:26px 0 8px;color:var(--ink)}
+.guide table{width:100%;border-collapse:collapse;margin:16px 0 20px;font-size:.92rem;background:#fff}
+.guide th,.guide td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;color:var(--ink-soft)}
+.guide th{background:var(--paper-dark);color:var(--ink);font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.guide .table-scroll{overflow-x:auto}
+.guide ol{padding-left:22px;margin-bottom:12px}
+.guide ol li{color:var(--ink-soft);font-size:.97rem;margin-bottom:10px}
+.checklist{list-style:none;padding-left:0!important}
+.checklist li{padding-left:28px;position:relative}
+.checklist li::before{content:'✓';position:absolute;left:0;color:var(--ok);font-weight:900}
+.note-box{background:var(--paper-dark);border:1px dashed var(--ink);padding:16px 20px;margin:20px 0;font-size:.92rem;color:var(--ink-soft)}
+.note-box strong{color:var(--ink)}
+.cta-guide{background:#fff;border:1px solid var(--ink);box-shadow:6px 6px 0 var(--paper-dark);padding:28px 26px;margin:44px 0 10px;text-align:center}
+.cta-guide h2{margin:0 0 8px;font-size:1.25rem}
+.cta-guide p{max-width:48ch;margin:0 auto 18px}
+.cta-guide .mono{display:block;font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:12px}
+.related{margin-top:44px;padding-top:24px;border-top:2px solid var(--ink)}
+.related h2{font-size:1.05rem;margin:0 0 14px}
+.related ul{list-style:none;padding-left:0}
+.related li{margin-bottom:8px}
+.related a{color:var(--ink);font-weight:600}
+
+/* ===== Página de confirmación ===== */
+.confirm-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark);padding:36px 30px;position:relative}
+.confirm-doc .stamp{position:static;display:inline-block;transform:rotate(-3deg);border-color:var(--ok);color:var(--ok);margin-bottom:24px}
+.confirm-doc h1{font-size:1.6rem;margin-bottom:12px;max-width:none}
+.confirm-doc p{color:var(--ink-soft);margin-bottom:14px}
+.confirm-doc .refbox{font-family:'IBM Plex Mono',monospace;background:var(--paper);border:1px dashed var(--ink);padding:12px 16px;margin:18px 0;font-size:.95rem}
+.confirm-doc .actions{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+
+/* ===== Modo del site: valoración (por defecto) vs pago online ===== */
+html.pago-online .solo-valoracion{display:none !important}
+html:not(.pago-online) .solo-pago{display:none !important}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='12' fill='%23C1352B'/%3E%3Ctext x='50' y='68' font-size='52' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3EAF%3C/text%3E%3C/svg%3E">
+
+<!-- SEO: canonical, social y datos estructurados -->
+<link rel="canonical" href="https://www.aduanafacilandorra.com/guias/mudarse-enero-ano-fiscal/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AduanaFácil Andorra">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://www.aduanafacilandorra.com/guias/mudarse-enero-ano-fiscal/">
+<meta property="og:title" content="Mudarse en enero: la cuenta fiscal del año completo">
+<meta property="og:description" content="Sin año partido en el IRPF, los meses limpios son los extremos: enero deja el año nuevo español y diciembre deja el viejo andorrano — el lío vive en el centro del calendario. Qué simplifica y qué no.">
+<meta property="og:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-15">
+<meta property="article:modified_time" content="2026-12-15">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mudarse en enero: la cuenta fiscal del año completo">
+<meta name="twitter:description" content="Sin año partido en el IRPF, los meses limpios son los extremos: enero deja el año nuevo español y diciembre deja el viejo andorrano — el lío vive en el centro del calendario. Qué simplifica y qué no.">
+<meta name="twitter:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://www.aduanafacilandorra.com/guias/mudarse-enero-ano-fiscal/#article",
+   "headline": "Mudarse en enero: la cuenta fiscal del año completo",
+   "description": "Guía de decisión sobre la fecha de la mudanza Andorra → España vista desde el calendario fiscal: como el IRPF no conoce el año partido — se es residente fiscal del ejercicio completo o no se es, con los criterios de los 183 días y el centro de intereses que detalla nuestra guía de residencia fiscal —, los meses limpios para trasladarse son los extremos del año: quien cruza en enero pasa con claridad más de 183 días del año nuevo en España y ese ejercicio es español de principio a fin, con el anterior íntegramente andorrano, mientras que quien cruza en diciembre deja el año viejo claramente andorrano y estrena el siguiente como español — el lío vive en los traslados de media temporada, donde los días se cuentan con calendario y el convenio de doble imposición puede tener que arbitrar; mudarse en enero simplifica la primera renta (un país por año, sin rentas mundiales mezcladas que coordinar entre administraciones), los certificados de residencia fiscal, el calendario del modelo 720 y, de regalo, deja la cita con el asesor de diciembre convertida en un trámite de confirmación; lo que no cambia en absoluto es la aduana — la franquicia por traslado exige los mismos 12 meses de residencia previa y los mismos papeles, se cruce en enero o en junio —; y la cara B es logística: enero es invierno en la Farga de Moles (nieve, cadenas y la guía correspondiente), temporada alta andorrana y mitad de curso escolar, factores que también votan en la fecha; la guía es divulgación de calendario, nunca asesoramiento: la residencia fiscal de cada caso la determina la normativa aplicada a tus hechos, con tu asesor.",
+   "inLanguage": "es",
+   "datePublished": "2026-12-15",
+   "dateModified": "2026-12-15",
+   "image": "https://www.aduanafacilandorra.com/assets/img/og-cover.png",
+   "mainEntityOfPage": "https://www.aduanafacilandorra.com/guias/mudarse-enero-ano-fiscal/",
+   "author": {"@id": "https://www.aduanafacilandorra.com/#organization"},
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.aduanafacilandorra.com/#organization",
+    "name": "AduanaFácil Andorra",
+    "url": "https://www.aduanafacilandorra.com/",
+    "logo": {"@type": "ImageObject", "url": "https://www.aduanafacilandorra.com/assets/img/og-cover.png"}
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.aduanafacilandorra.com/guias/mudarse-enero-ano-fiscal/#breadcrumb",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.aduanafacilandorra.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.aduanafacilandorra.com/guias/"},
+    {"@type": "ListItem", "position": 3, "name": "Mudarse en enero"}
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.aduanafacilandorra.com/guias/mudarse-enero-ano-fiscal/#faq",
+   "inLanguage": "es",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Por qué se dice que enero es el mejor mes para mudarse, fiscalmente?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Porque el IRPF funciona por años naturales completos y sin año partido: eres residente fiscal del ejercicio entero o no lo eres, y el criterio principal — la permanencia de más de 183 días en el año — se decide con el calendario en la mano. Quien cruza en enero pasa en España prácticamente todo el año nuevo: ese ejercicio es español con claridad, el anterior fue íntegramente andorrano, y no hay zona gris que analizar ni convenio que arbitrar. La frontera fiscal coincide con la Nochevieja, que es lo más parecido a un corte limpio que ofrece el sistema. En cambio, quien se traslada en mayo, junio o julio vive el año ambiguo: los días se cuentan uno a uno, el centro de intereses pesa, y la respuesta puede exigir el análisis fino que describe nuestra guía de residencia fiscal — perfectamente manejable, pero trabajo. Enero no regala dinero: regala simplicidad, que en la primera renta de un país nuevo vale casi lo mismo."}
+    },
+    {
+     "@type": "Question",
+     "name": "Si me mudo en enero, ¿hago la renta española ese mismo año?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Ese año serás, con normalidad, residente fiscal español del ejercicio completo — pasas en España la práctica totalidad del año — y tu primera declaración española llegará en la campaña de la primavera siguiente, referida a ese primer año entero. La ventaja del corte limpio se nota en el contenido: tus rentas de ese ejercicio son básicamente españolas de origen (o mundiales pero generadas siendo ya residente), sin meses andorranos que coordinar mediante deducciones por doble imposición, y el año anterior quedó cerrado como ejercicio andorrano con sus reglas. El trabajo documental no desaparece — los certificados andorranos del año viejo, los saldos a 31 de diciembre si conservas cuentas (con su modelo 720 en el radar), el archivo de fechas del traslado — pero se ordena solo: cada papel pertenece claramente a un año y a un país. La guía de la renta del año de la mudanza detalla esa carpeta; mudándote en enero, la rellenas sin los capítulos difíciles."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Y si me mudo en diciembre — es un error fiscal?",
+     "acceptedAnswer": {"@type": "Answer", "text": "No: diciembre es el otro mes limpio, el espejo de enero. Quien cruza a final de año ha pasado la práctica totalidad del ejercicio en Andorra — ese año sigue siendo andorrano con claridad — y estrena el siguiente como residente español de enero a diciembre. El corte vuelve a coincidir con la Nochevieja, solo que al revés: el año de la mudanza queda del lado andorrano en lugar del español. Los meses que exigen lupa son los del centro del calendario, donde ningún país acumula los 183 días con holgura y entran en juego los matices — cónyuge e hijos, centro de intereses económicos, el convenio como árbitro. La conclusión práctica para quien puede elegir fecha: los extremos del año simplifican, el centro complica; y si tu vida manda mudarte en junio, no pasa nada — se analiza y se documenta, como hacen miles de personas — pero hazlo sabiendo que ese año necesita más atención y mejor archivo que los demás."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Mudarse en enero cambia algo en la aduana o en la franquicia?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Nada en absoluto — y conviene decirlo claro porque es la confusión típica: la franquicia aduanera por traslado de residencia y el calendario fiscal son dos mundos que no se hablan. La franquicia exige lo mismo en enero que en agosto: la residencia previa fuera de la UE de al menos doce meses, el certificado de cambio de residencia con sus fechas coherentes, el inventario valorado y el resto del expediente de siempre. Ni se amplía ni se encoge por el mes elegido. Lo que sí cambia en enero es la logística: es pleno invierno en el Pirineo — la nieve, las cadenas y los horarios de la Farga de Moles que cubre nuestra guía de mudanzas de invierno —, temporada alta andorrana (transportistas y pisos más solicitados en las parroquias de esquí) y mitad de curso si hay niños, con los matices de la guía de la mudanza con niños. La foto completa: enero gana el partido fiscal, pero el calendario familiar y logístico también juega — la fecha buena es la que equilibra los tres."}
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script defer src="/assets/js/analytics.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/">Aduana<span>Fácil</span> Andorra</a>
+    <div class="right">
+      <div class="mono">Guías · Aduana Andorra–España</div>
+      <a class="navlink" href="/">Inicio</a>
+    </div>
+  </div>
+</div>
+
+<section class="page guide">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Ruta"><a href="/">Inicio</a> › <a href="/guias/">Guías</a> › Mudarse en enero</nav>
+    <h1>Mudarse en enero: la cuenta fiscal del año completo</h1>
+    <div class="updated">Actualizado · Diciembre 2026</div>
+    <p class="byline">Escrito por el equipo de AduanaFácil Andorra, que prepara expedientes aduaneros Andorra → España para particulares cada semana.</p>
+
+    <div class="answer-box">
+      <span class="mono">Respuesta rápida</span>
+      <p>El IRPF <strong>no tiene año partido</strong>: residente del ejercicio completo o no. Por eso los meses <strong>limpios</strong> son los extremos — <strong>enero</strong> deja el año nuevo claramente español; <strong>diciembre</strong>, el año viejo claramente andorrano — y el lío vive en los traslados de <strong>media temporada</strong>. En la aduana <strong>no cambia nada</strong>: la franquicia pide lo mismo en enero que en agosto. La cara B es logística: nieve, temporada alta y mitad de curso.</p>
+    </div>
+
+    <h2>La regla que ordena el calendario</h2>
+    <p>Quien puede elegir la fecha de su mudanza tiene un dato que vale más que muchas optimizaciones: <strong>el IRPF funciona por años naturales enteros</strong>. Como contamos en la guía de <a href="/guias/residencia-fiscal-mudanza-andorra-espana/">residencia fiscal</a>, no tributas «desde que llegas» — eres residente fiscal del ejercicio completo o no lo eres, y el criterio estrella (los <strong>183 días</strong>) se cuenta con el calendario en la mano. La consecuencia geométrica: <strong>la frontera fiscal más limpia es la Nochevieja</strong>, y los traslados que la respetan se ahorran el capítulo difícil.</p>
+
+    <h2>Los meses limpios y el centro turbio</h2>
+    <div class="table-scroll">
+    <table>
+      <tr><th>Cuándo cruzas</th><th>El año de la mudanza</th><th>Trabajo fiscal</th></tr>
+      <tr><td><strong>Enero–febrero</strong></td><td>Claramente <strong>español</strong> (183 días de sobra); el anterior, andorrano entero</td><td>Mínimo: cada año, un país</td></tr>
+      <tr><td><strong>Media temporada</strong> (≈ abril–septiembre)</td><td><strong>Zona gris</strong>: días contados, centro de intereses, convenio de árbitro</td><td>Análisis fino + archivo impecable</td></tr>
+      <tr><td><strong>Noviembre–diciembre</strong></td><td>Claramente <strong>andorrano</strong>; el siguiente, español entero</td><td>Mínimo: el espejo de enero</td></tr>
+    </table>
+    </div>
+    <p>Enero no regala dinero: regala <strong>simplicidad</strong> — que en la primera renta de un país nuevo vale casi lo mismo.</p>
+
+    <h2>Lo que enero simplifica de verdad</h2>
+    <ul class="checklist">
+      <li><strong>La primera renta:</strong> rentas del año generadas ya como residente español, sin meses andorranos que coordinar con deducciones por doble imposición — la <a href="/guias/renta-ano-mudanza-andorra-espana/">carpeta del año del cambio</a> se rellena sin los capítulos difíciles.</li>
+      <li><strong>Los certificados de residencia fiscal:</strong> cada año pertenece a un país — los papeles del convenio salen nítidos.</li>
+      <li><strong>El calendario del 720:</strong> si conservas cuentas andorranas, tu primer ejercicio como residente arranca en enero y la foto de los saldos a 31/12 llega con el año ya rodado.</li>
+      <li><strong>La cita del asesor:</strong> la reunión de diciembre — la que recomendamos siempre <em>antes</em> del 31 — se convierte en confirmación en lugar de cirugía.</li>
+    </ul>
+
+    <h2>Lo que no cambia en nada: la aduana</h2>
+    <p>Conviene matar la confusión típica: <strong>la franquicia por traslado y el calendario fiscal son mundos que no se hablan</strong>. En enero o en agosto, la aduana pide lo mismo: los 12 meses de residencia previa, el <a href="/guias/certificado-cambio-residencia-mudanza/">certificado de cambio de residencia</a> con fechas coherentes, el inventario valorado y el expediente de siempre. Elegir enero no te da ni un euro más de franquicia — te da un año fiscal sin ambigüedades, que es otro premio.</p>
+
+    <h2>La cara B: enero también es enero</h2>
+    <p>El partido fiscal lo gana enero; el logístico, no siempre. En la balanza entran: el <strong>invierno del Pirineo</strong> — nieve, cadenas y los márgenes de la <a href="/guias/mudanza-invierno-farga-de-moles/">guía de mudanzas de invierno</a> —; la <strong>temporada alta andorrana</strong>, con transportistas y accesos más cargados en las semanas de esquí; y, con niños, la <strong>mitad de curso</strong> — los matices de la <a href="/guias/mudanza-bebes-ninos-andorra-espana/">guía de la mudanza familiar</a>, donde muchas familias prefieren el corte de verano aunque fiscalmente sea el mes turbio. La fecha buena no la dicta un solo marcador: es la que <strong>equilibra fiscalidad, logística y familia</strong> — y se planifica con el <a href="/guias/calendario-mudanza-andorra-espana/">calendario maestro</a> delante.</p>
+
+    <div class="note-box">
+      <strong>Esto no es asesoramiento.</strong> La residencia fiscal de cada caso la determinan la normativa y tus hechos — días, familia, intereses económicos —, y hay situaciones (teletrabajo, rentas repartidas, años sabáticos) donde ni enero garantiza la respuesta simple. La decisión de fecha con implicaciones serias se toma con tu asesor fiscal, idealmente <em>antes</em> de que acabe el año en curso.
+    </div>
+
+    <div class="cta-guide">
+      <h2>¿Mudanza de enero? El expediente, listo en diciembre</h2>
+      <p>Preparamos tu expediente aduanero completo — inventario valorado, declaración jurada y dosier del transportista — para que el día del camión solo quede conducir. Por 49 € cerrados, en 24 horas.</p>
+      <a class="btn" href="/#pedido">Preparar mi expediente · 49 €</a>
+      <span class="mono">Correcciones incluidas si la aduana pide cambios</span>
+    </div>
+
+    <h2>Preguntas frecuentes</h2>
+    <details>
+      <summary>¿Por qué se dice que enero es el mejor mes para mudarse, fiscalmente?</summary>
+      <p>Porque el IRPF funciona por años naturales completos y sin año partido: eres residente fiscal del ejercicio entero o no lo eres, y el criterio principal — la permanencia de más de 183 días en el año — se decide con el calendario en la mano. Quien cruza en enero pasa en España prácticamente todo el año nuevo: ese ejercicio es español con claridad, el anterior fue íntegramente andorrano, y no hay zona gris que analizar ni convenio que arbitrar. La frontera fiscal coincide con la Nochevieja, que es lo más parecido a un corte limpio que ofrece el sistema. En cambio, quien se traslada en mayo, junio o julio vive el año ambiguo: los días se cuentan uno a uno, el centro de intereses pesa, y la respuesta puede exigir el análisis fino que describe nuestra <a href="/guias/residencia-fiscal-mudanza-andorra-espana/">guía de residencia fiscal</a> — perfectamente manejable, pero trabajo. Enero no regala dinero: regala simplicidad, que en la primera renta de un país nuevo vale casi lo mismo.</p>
+    </details>
+    <details>
+      <summary>Si me mudo en enero, ¿hago la renta española ese mismo año?</summary>
+      <p>Ese año serás, con normalidad, residente fiscal español del ejercicio completo — pasas en España la práctica totalidad del año — y tu primera declaración española llegará en la campaña de la primavera siguiente, referida a ese primer año entero. La ventaja del corte limpio se nota en el contenido: tus rentas de ese ejercicio son básicamente españolas de origen (o mundiales pero generadas siendo ya residente), sin meses andorranos que coordinar mediante deducciones por doble imposición, y el año anterior quedó cerrado como ejercicio andorrano con sus reglas. El trabajo documental no desaparece — los certificados andorranos del año viejo, los saldos a 31 de diciembre si conservas cuentas (con su modelo 720 en el radar), el archivo de fechas del traslado — pero se ordena solo: cada papel pertenece claramente a un año y a un país. La <a href="/guias/renta-ano-mudanza-andorra-espana/">guía de la renta del año de la mudanza</a> detalla esa carpeta; mudándote en enero, la rellenas sin los capítulos difíciles.</p>
+    </details>
+    <details>
+      <summary>¿Y si me mudo en diciembre — es un error fiscal?</summary>
+      <p>No: diciembre es el otro mes limpio, el espejo de enero. Quien cruza a final de año ha pasado la práctica totalidad del ejercicio en Andorra — ese año sigue siendo andorrano con claridad — y estrena el siguiente como residente español de enero a diciembre. El corte vuelve a coincidir con la Nochevieja, solo que al revés: el año de la mudanza queda del lado andorrano en lugar del español. Los meses que exigen lupa son los del centro del calendario, donde ningún país acumula los 183 días con holgura y entran en juego los matices — cónyuge e hijos, centro de intereses económicos, el convenio como árbitro. La conclusión práctica para quien puede elegir fecha: los extremos del año simplifican, el centro complica; y si tu vida manda mudarte en junio, no pasa nada — se analiza y se documenta, como hacen miles de personas — pero hazlo sabiendo que ese año necesita más atención y mejor archivo que los demás.</p>
+    </details>
+    <details>
+      <summary>¿Mudarse en enero cambia algo en la aduana o en la franquicia?</summary>
+      <p>Nada en absoluto — y conviene decirlo claro porque es la confusión típica: la franquicia aduanera por traslado de residencia y el calendario fiscal son dos mundos que no se hablan. La franquicia exige lo mismo en enero que en agosto: la residencia previa fuera de la UE de al menos doce meses, el <a href="/guias/certificado-cambio-residencia-mudanza/">certificado de cambio de residencia</a> con sus fechas coherentes, el inventario valorado y el resto del expediente de siempre. Ni se amplía ni se encoge por el mes elegido. Lo que sí cambia en enero es la logística: es pleno invierno en el Pirineo — la nieve, las cadenas y los horarios de la Farga de Moles que cubre nuestra <a href="/guias/mudanza-invierno-farga-de-moles/">guía de mudanzas de invierno</a> —, temporada alta andorrana (transportistas y pisos más solicitados en las parroquias de esquí) y mitad de curso si hay niños, con los matices de la <a href="/guias/mudanza-bebes-ninos-andorra-espana/">guía de la mudanza con niños</a>. La foto completa: enero gana el partido fiscal, pero el calendario familiar y logístico también juega — la fecha buena es la que equilibra los tres.</p>
+    </details>
+
+    <div class="related">
+      <h2>Sigue leyendo</h2>
+      <ul>
+        <li><a href="/guias/residencia-fiscal-mudanza-andorra-espana/">Residencia fiscal: los 183 días y el convenio</a></li>
+        <li><a href="/guias/renta-ano-mudanza-andorra-espana/">La renta del año de la mudanza: la carpeta</a></li>
+        <li><a href="/guias/mudanza-invierno-farga-de-moles/">Mudanza en invierno: nieve, cadenas y fechas</a></li>
+      </ul>
+    </div>
+
+    <p class="back"><a class="btn secondary" href="/">← Volver al inicio</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 AduanaFácil Andorra · Servicio de preparación documental aduanera. Esta guía es divulgación de calendario y no constituye asesoramiento fiscal: la residencia fiscal de cada caso la determinan la normativa vigente y tus circunstancias — días de permanencia, familia, intereses económicos —, y las decisiones de fecha con implicaciones serias se toman con un asesor fiscal, idealmente antes de cerrar el año.</div>
+    <div><a href="/aviso-legal.html">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a></div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -99,7 +99,7 @@ buscan los clientes, después la cola larga.
 | 88 | La moto que baja contigo: matricular dos ruedas al mudarse | llevar-moto-andorra-espana | matricular moto andorrana en España | publicado (2026-12-12) |
 | 89 | Bicicletas eléctricas y patinetes: baterías, homologación y frontera | bicicleta-electrica-patinete-mudanza | llevar bicicleta eléctrica patinete Andorra España | publicado (2026-12-13) |
 | 90 | La vida digital también se muda: teléfono, banco y suscripciones | vida-digital-mudanza-andorra-espana | cambiar teléfono banco mudanza Andorra España | publicado (2026-12-14) |
-| 91 | Mudarse en enero: la cuenta fiscal del año completo | mudarse-enero-ano-fiscal | mudarse enero año fiscal completo | pendiente |
+| 91 | Mudarse en enero: la cuenta fiscal del año completo | mudarse-enero-ano-fiscal | mudarse enero año fiscal completo | publicado (2026-12-15) |
 | 92 | Las rebajas de enero a los dos lados de la frontera | rebajas-enero-compras-espana-andorra | rebajas enero Andorra España aduana | pendiente |
 | 93 | La frontera en fiestas: viajar entre Andorra y España por Navidad y Fin de Año | frontera-fiestas-navidad-ano-nuevo | cruzar frontera Andorra Navidad Fin de Año | pendiente |
 | 94 | La lista negra del camión: todo lo que no puede subir a la mudanza | lista-negra-camion-mudanza | qué no se puede llevar mudanza Andorra España | pendiente |
