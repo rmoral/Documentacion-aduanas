@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Las rebajas de enero a los dos lados de la frontera</title>
+<meta name="description" content="Las rebajas no entienden de aduanas, pero la frontera sigue ahí en enero: hacia España rigen los 900 € por persona y viaje (450 € los menores) con los cupos de alcohol, tabaco y alimentación aparte; hacia Andorra, la franquicia modesta y el IGI del 4,5 %; y en las compras online, cada paquete es una importación. Las reglas por dirección y por canal, el tique como salvavidas de los cambios, y por qué la factura de rebajas vale el doble.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet"></noscript>
+<style data-inline="styles.css">
+/* ============================================================
+   AduanaFácil Andorra · Hoja de estilos del site
+   Basada en la estructura de landingaduanamuebles.html (raíz)
+   ============================================================ */
+:root{
+  --paper:#F7F5F0;
+  --paper-dark:#EFECE4;
+  --ink:#1B2A4A;
+  --ink-soft:#3D4A66;
+  --stamp:#C1352B;
+  --line:#D8D4CB;
+  --muted:#62697B;
+  --ok:#2E7D4F;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Libre Franklin',sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;font-size:17px}
+.mono{font-family:'IBM Plex Mono',monospace}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* ===== Top bar ===== */
+.topbar{border-bottom:2px solid var(--ink);background:var(--paper)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.brand{font-weight:900;font-size:1.05rem;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.brand span{color:var(--stamp)}
+.topbar .mono{font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.topbar .right{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.lang{display:flex;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.lang a{color:var(--muted);text-decoration:none}
+.lang a:hover{color:var(--ink);text-decoration:underline}
+.lang .current{color:var(--stamp);font-weight:600}
+.navlink{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--stamp);padding-bottom:2px}
+.navlink:hover{color:var(--stamp)}
+
+/* ===== Hero ===== */
+.hero{padding:64px 0 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stamp);font-weight:600;margin-bottom:18px}
+h1{font-weight:900;font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.08;letter-spacing:-.015em;max-width:15ch}
+.hero p.sub{margin:22px 0 30px;font-size:1.15rem;color:var(--ink-soft);max-width:52ch}
+.hero p.sub strong{color:var(--ink)}
+.cta-row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--stamp);color:#fff;font-weight:700;font-size:1.05rem;padding:16px 34px;border:none;border-radius:4px;cursor:pointer;text-decoration:none;transition:transform .12s ease, box-shadow .12s ease;box-shadow:0 3px 0 #8E241C}
+.btn:hover{transform:translateY(-2px);box-shadow:0 5px 0 #8E241C}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn:disabled{opacity:.7;cursor:wait;transform:none}
+.btn.secondary{background:transparent;color:var(--ink);box-shadow:none;border:2px solid var(--ink);padding:14px 28px}
+.btn.secondary:hover{background:var(--ink);color:var(--paper)}
+.price-tag{font-family:'IBM Plex Mono',monospace;font-size:.85rem;color:var(--ink-soft)}
+.price-tag b{font-size:1.15rem;color:var(--ink)}
+
+/* stamp */
+.stamp{position:absolute;top:8px;right:0;transform:rotate(8deg);border:3px solid var(--stamp);color:var(--stamp);font-family:'IBM Plex Mono',monospace;font-weight:600;text-transform:uppercase;letter-spacing:.1em;text-align:center;padding:12px 18px;border-radius:6px;font-size:.8rem;line-height:1.5;opacity:.9;user-select:none}
+.stamp b{font-size:1.05rem;display:block}
+@media(max-width:760px){.stamp{position:static;display:inline-block;margin-top:28px;transform:rotate(-3deg)}}
+
+.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.trust div{font-size:.9rem;color:var(--ink-soft);display:flex;align-items:center;gap:8px}
+.tick{color:var(--ok);font-weight:900}
+
+/* ===== Sections ===== */
+section{padding:56px 0}
+section.alt{background:var(--paper-dark);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-weight:900;font-size:clamp(1.5rem,3.4vw,2.1rem);letter-spacing:-.01em;margin-bottom:10px}
+.section-lead{color:var(--ink-soft);max-width:56ch;margin-bottom:34px}
+
+/* documents grid */
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.doc{background:#fff;border:1px solid var(--line);border-top:4px solid var(--ink);padding:24px 22px;position:relative}
+.doc .mono{font-size:.7rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:10px}
+.doc h3{font-size:1.05rem;font-weight:700;margin-bottom:8px}
+.doc p{font-size:.92rem;color:var(--ink-soft)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px}
+.step .num{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--stamp);font-size:.85rem;letter-spacing:.1em;display:block;margin-bottom:8px}
+.step h3{font-size:1.05rem;margin-bottom:6px}
+.step p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== Form ===== */
+#pedido{padding:64px 0 80px}
+.form-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark)}
+.form-head{border-bottom:2px solid var(--ink);padding:18px 26px;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px}
+.form-head .mono{font-size:.72rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.form-head h2{font-size:1.2rem;margin:0}
+.progress{display:flex;border-bottom:1px solid var(--line)}
+.progress span{flex:1;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;padding:10px 4px;color:var(--muted);border-right:1px solid var(--line)}
+.progress span:last-child{border-right:none}
+.progress span.active{background:var(--ink);color:var(--paper);font-weight:600}
+.progress span.done{color:var(--ok)}
+.fstep{display:none;padding:28px 26px}
+.fstep.visible{display:block;animation:fadein .25s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.fstep.visible{animation:none}.btn:hover{transform:none}}
+.casilla{margin-bottom:20px}
+.casilla label{display:block;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px}
+.casilla label b{color:var(--stamp)}
+.casilla input,.casilla select,.casilla textarea{width:100%;padding:12px 14px;font-family:'Libre Franklin',sans-serif;font-size:1rem;border:1px solid var(--ink);border-radius:2px;background:var(--paper);color:var(--ink)}
+.casilla input:focus,.casilla select:focus,.casilla textarea:focus{outline:3px solid rgba(27,42,74,.25);outline-offset:1px}
+.casilla .hint{font-size:.8rem;color:var(--muted);margin-top:5px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+/* Las dos casillas de la fila comparten las pistas de label / campo / ayuda:
+   si un label salta de línea, los campos siguen alineados */
+.row2 .casilla{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-items:end}
+.row2 .casilla input,.row2 .casilla select{align-self:start}
+@media(max-width:560px){.row2{grid-template-columns:1fr}.row2 .casilla{display:block;grid-row:auto}}
+.fnav{display:flex;justify-content:space-between;gap:12px;padding:0 26px 28px}
+.err{color:var(--stamp);font-size:.85rem;margin:0 26px 14px;display:none}
+.err.show{display:block}
+
+/* summary + pay */
+.summary{background:var(--paper);border:1px dashed var(--ink);padding:18px 20px;margin-bottom:22px;font-size:.92rem}
+.summary dt{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.summary dt:first-child{margin-top:0}
+.summary dd{margin:0;color:var(--ink)}
+.total-line{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);margin-top:16px;padding-top:12px}
+.total-line .amt{font-weight:900;font-size:1.5rem}
+.guarantee{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:var(--ink-soft);margin:18px 0}
+.pay-note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:12px}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:'+';font-weight:400;color:var(--stamp)}
+details[open] summary::after{content:'–'}
+details p{margin-top:10px;color:var(--ink-soft);font-size:.95rem;max-width:60ch}
+
+/* ===== Footer ===== */
+footer{border-top:2px solid var(--ink);padding:26px 0;font-size:.8rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--muted)}
+
+/* ===== Páginas interiores (legal, gracias) ===== */
+.page{padding:56px 0 72px}
+.page .wrap{max-width:720px}
+.page h1{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:8px;max-width:none}
+.page .updated{font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:34px}
+.page h2{font-size:1.2rem;margin:32px 0 10px}
+.page p, .page li{color:var(--ink-soft);font-size:.97rem;margin-bottom:12px}
+.page ul{padding-left:22px;margin-bottom:12px}
+.page .back{margin-top:40px}
+
+/* ===== Guías (blog/cluster de contenidos) ===== */
+.guide .wrap{max-width:760px}
+.breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--ink)}
+.guide h1{max-width:24ch}
+.byline{font-size:.85rem;color:var(--muted);margin-bottom:34px}
+.answer-box{background:#fff;border:1px solid var(--ink);border-left:6px solid var(--stamp);padding:20px 24px;margin:0 0 34px;box-shadow:4px 4px 0 var(--paper-dark)}
+.answer-box p{color:var(--ink);font-size:1.02rem;margin:0}
+.answer-box .mono{display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--stamp);margin-bottom:8px}
+.guide h2{font-size:1.35rem;margin:40px 0 12px}
+.guide h3{font-size:1.05rem;margin:26px 0 8px;color:var(--ink)}
+.guide table{width:100%;border-collapse:collapse;margin:16px 0 20px;font-size:.92rem;background:#fff}
+.guide th,.guide td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;color:var(--ink-soft)}
+.guide th{background:var(--paper-dark);color:var(--ink);font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.guide .table-scroll{overflow-x:auto}
+.guide ol{padding-left:22px;margin-bottom:12px}
+.guide ol li{color:var(--ink-soft);font-size:.97rem;margin-bottom:10px}
+.checklist{list-style:none;padding-left:0!important}
+.checklist li{padding-left:28px;position:relative}
+.checklist li::before{content:'✓';position:absolute;left:0;color:var(--ok);font-weight:900}
+.note-box{background:var(--paper-dark);border:1px dashed var(--ink);padding:16px 20px;margin:20px 0;font-size:.92rem;color:var(--ink-soft)}
+.note-box strong{color:var(--ink)}
+.cta-guide{background:#fff;border:1px solid var(--ink);box-shadow:6px 6px 0 var(--paper-dark);padding:28px 26px;margin:44px 0 10px;text-align:center}
+.cta-guide h2{margin:0 0 8px;font-size:1.25rem}
+.cta-guide p{max-width:48ch;margin:0 auto 18px}
+.cta-guide .mono{display:block;font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:12px}
+.related{margin-top:44px;padding-top:24px;border-top:2px solid var(--ink)}
+.related h2{font-size:1.05rem;margin:0 0 14px}
+.related ul{list-style:none;padding-left:0}
+.related li{margin-bottom:8px}
+.related a{color:var(--ink);font-weight:600}
+
+/* ===== Página de confirmación ===== */
+.confirm-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark);padding:36px 30px;position:relative}
+.confirm-doc .stamp{position:static;display:inline-block;transform:rotate(-3deg);border-color:var(--ok);color:var(--ok);margin-bottom:24px}
+.confirm-doc h1{font-size:1.6rem;margin-bottom:12px;max-width:none}
+.confirm-doc p{color:var(--ink-soft);margin-bottom:14px}
+.confirm-doc .refbox{font-family:'IBM Plex Mono',monospace;background:var(--paper);border:1px dashed var(--ink);padding:12px 16px;margin:18px 0;font-size:.95rem}
+.confirm-doc .actions{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+
+/* ===== Modo del site: valoración (por defecto) vs pago online ===== */
+html.pago-online .solo-valoracion{display:none !important}
+html:not(.pago-online) .solo-pago{display:none !important}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='12' fill='%23C1352B'/%3E%3Ctext x='50' y='68' font-size='52' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3EAF%3C/text%3E%3C/svg%3E">
+
+<!-- SEO: canonical, social y datos estructurados -->
+<link rel="canonical" href="https://www.aduanafacilandorra.com/guias/rebajas-enero-compras-espana-andorra/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AduanaFácil Andorra">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://www.aduanafacilandorra.com/guias/rebajas-enero-compras-espana-andorra/">
+<meta property="og:title" content="Las rebajas de enero a los dos lados de la frontera">
+<meta property="og:description" content="Hacia España, 900 €/persona y viaje con cupos aparte; hacia Andorra, franquicia modesta e IGI al 4,5 %; online, cada paquete es una importación. Las reglas de las rebajas, por dirección y canal.">
+<meta property="og:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-16">
+<meta property="article:modified_time" content="2026-12-16">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Las rebajas de enero a los dos lados de la frontera">
+<meta name="twitter:description" content="Hacia España, 900 €/persona y viaje con cupos aparte; hacia Andorra, franquicia modesta e IGI al 4,5 %; online, cada paquete es una importación. Las reglas de las rebajas, por dirección y canal.">
+<meta name="twitter:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://www.aduanafacilandorra.com/guias/rebajas-enero-compras-espana-andorra/#article",
+   "headline": "Las rebajas de enero a los dos lados de la frontera",
+   "description": "Guía estacional de las rebajas de enero en la frontera Andorra–España, el espejo invernal de nuestra guía del Black Friday: en dirección a España rige el régimen de viajeros de la AEAT — hasta 900 euros por persona y viaje en mercancías generales (450 para menores de 15 años), con la alimentación en su franquicia aparte de 300 euros y el alcohol y el tabaco en sus cupos cuantitativos propios, franquicias individuales que no se acumulan entre viajeros ni entre viajes, con la prudencia habitual ante el artículo indivisible que supera el umbral —; en dirección a Andorra, la vuelta con las compras de las rebajas españolas pasa por la franquicia andorrana de viajero, modesta (del orden de 300 euros por adulto: confirmar en duana.ad), y por el IGI de importación al tipo general del 4,5 por ciento sobre lo que la exceda; en el canal online, cada paquete que cruza es una importación — los envíos desde fuera de la UE a España llevan sus cargos por artículo de la paquetería reciente, y los envíos de tiendas españolas a Andorra se despachan con el IGI —, y las devoluciones transfronterizas de rebajas siguen las reglas de la guía de cambios: el derecho de desistimiento es del comprador online, el cambio en persona gana al paquete de vuelta, y los plazos de cambio en rebajas, que fija cada tienda y a veces acorta, se comen rápido con la logística entre países; el tique y la factura valen doble en enero — para el cambio, para la garantía y para la aduana — y la regla de siempre cierra la guía: comprar está permitido, callar en el canal verde con el maletero lleno, no.",
+   "inLanguage": "es",
+   "datePublished": "2026-12-16",
+   "dateModified": "2026-12-16",
+   "image": "https://www.aduanafacilandorra.com/assets/img/og-cover.png",
+   "mainEntityOfPage": "https://www.aduanafacilandorra.com/guias/rebajas-enero-compras-espana-andorra/",
+   "author": {"@id": "https://www.aduanafacilandorra.com/#organization"},
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.aduanafacilandorra.com/#organization",
+    "name": "AduanaFácil Andorra",
+    "url": "https://www.aduanafacilandorra.com/",
+    "logo": {"@type": "ImageObject", "url": "https://www.aduanafacilandorra.com/assets/img/og-cover.png"}
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.aduanafacilandorra.com/guias/rebajas-enero-compras-espana-andorra/#breadcrumb",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.aduanafacilandorra.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.aduanafacilandorra.com/guias/"},
+    {"@type": "ListItem", "position": 3, "name": "Las rebajas de enero y la frontera"}
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.aduanafacilandorra.com/guias/rebajas-enero-compras-espana-andorra/#faq",
+   "inLanguage": "es",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cuánto puedo traer de las rebajas de Andorra a España sin declarar?",
+     "acceptedAnswer": {"@type": "Answer", "text": "El régimen de viajeros de siempre, que las rebajas no amplían: hasta 900 euros por persona y viaje en mercancías generales — 450 euros para menores de 15 años —, con la alimentación en su franquicia aparte (300 euros, con límites de cantidad por producto) y el alcohol y el tabaco en sus cupos cuantitativos propios. Tres letras pequeñas que en enero tumban más compras que en todo el año: la franquicia es individual y por viaje — ni se acumula entre acompañantes para un solo artículo caro, ni se suma haciendo dos viajes el mismo día sin más —; el artículo indivisible que supera los 900 euros por sí solo es terreno delicado, trátalo con prudencia y por el canal rojo; y los tiques importan, porque con el maletero lleno de gangas la manera de demostrar que vas dentro de franquicia es poder enseñar lo que costó cada cosa. Comprar en rebajas andorranas es perfectamente legal; lo que no cambia con los descuentos es la aduana de la vuelta."}
+    },
+    {
+     "@type": "Question",
+     "name": "Vivo en Andorra: ¿qué pasa con lo que compre en las rebajas españolas?",
+     "acceptedAnswer": {"@type": "Answer", "text": "La vuelta a casa es una importación andorrana, como contamos en la guía de comprar muebles en España: la franquicia de viajero que aplica la duana a la entrada en Andorra es modesta — del orden de 300 euros por adulto, con la mitad para menores, según la normativa andorrana vigente: confirma el umbral en duana.ad — y lo que la supera se declara y liquida el IGI de importación al tipo general del 4,5 % sobre el valor de compra. La aritmética juega a favor: el 4,5 % de una compra ya rebajada suele ser una cantidad pequeña frente al ahorro del descuento y de un mercado mucho más ancho, así que el IGI casi nunca arruina la ganga — lo que la arruina es jugársela en el canal verde. Guarda los tiques (fijan el valor real rebajado, que es el que tributa) y recuerda que en compras a tienda con factura puede caber además la devolución del IVA de viajero española, con los requisitos de la AEAT: confírmalos antes de contar con ella."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Y las rebajas online que cruzan la frontera en paquete?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Cada paquete que cruza es una importación, y en rebajas los paquetes se multiplican. Hacia España, los envíos comprados a tiendas de fuera de la UE llevan — además del IVA que corresponda — los cargos por artículo de la paquetería reciente que desgranamos en las guías del fin de la franquicia de los 150 euros y de la tasa de tramitación: pequeños por unidad, notables en carritos de muchas piezas. Hacia Andorra, los envíos de tiendas españolas se despachan en la duana con su IGI — y no todas las tiendas envían al Principat, así que confírmalo antes de llenar el carrito. En ambos sentidos, la devolución de una compra online de rebajas es un envío transfronterizo más: se gestiona con el procedimiento del vendedor y el justificante de la compra, como manda la guía de devoluciones — y el derecho de desistimiento, recuerda, es del comprador. La alternativa que gana muchas veces: comprar online con recogida o entrega en el lado donde vives de verdad, y dejar que la frontera la cruce solo lo que compense."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo cambiar o devolver después lo comprado en rebajas al otro lado?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Sí, con las reglas de la guía de cambios transfronterizos y un matiz estacional importante: en rebajas, los plazos y condiciones de cambio los sigue fijando cada tienda — y algunas los acortan o los limitan al cambio por talla, excluyendo el reembolso. Como la logística entre países se come los días, la decisión se toma la primera semana: el cambio en persona en el próximo viaje es casi siempre la jugada ganadora (tique en mano, mostrador, minutos), el paquete de vuelta exige el procedimiento de devolución del vendedor y la documentación de la compra para que la aduana lo trate como devolución y no como compra nueva, y el defecto va por el carril de la garantía — que no se rebaja: un artículo de rebajas tiene la misma garantía que uno a precio completo, con el reparto transfronterizo de la guía de garantías. El resumen de enero: guarda cada tique como si fuera dinero, porque para el cambio, la garantía y la aduana, lo es."}
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script defer src="/assets/js/analytics.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/">Aduana<span>Fácil</span> Andorra</a>
+    <div class="right">
+      <div class="mono">Guías · Aduana Andorra–España</div>
+      <a class="navlink" href="/">Inicio</a>
+    </div>
+  </div>
+</div>
+
+<section class="page guide">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Ruta"><a href="/">Inicio</a> › <a href="/guias/">Guías</a> › Las rebajas de enero y la frontera</nav>
+    <h1>Las rebajas de enero a los dos lados de la frontera</h1>
+    <div class="updated">Actualizado · Diciembre 2026</div>
+    <p class="byline">Escrito por el equipo de AduanaFácil Andorra, que prepara expedientes aduaneros Andorra → España para particulares cada semana.</p>
+
+    <div class="answer-box">
+      <span class="mono">Respuesta rápida</span>
+      <p>Las rebajas no amplían franquicias: hacia España, <strong>900 € por persona y viaje</strong> (450 € menores) con alimentación, alcohol y tabaco en <strong>cupos aparte</strong>; hacia Andorra, franquicia modesta (~300 €: confírmalo) e <strong>IGI al 4,5 %</strong> sobre el exceso. Online, <strong>cada paquete es una importación</strong>. Y el tique vale doble: cambio, garantía y aduana.</p>
+    </div>
+
+    <h2>El espejo de enero</h2>
+    <p>Lo que el <a href="/guias/black-friday-compras-andorra-aduana/">Black Friday</a> es a noviembre, las rebajas lo son a enero: una avalancha de compras cruzando una frontera que no hace descuentos. Las reglas son las de siempre — esta guía las ordena <strong>por dirección y por canal</strong>, con el matiz estacional que cambia las cosas: en rebajas se compra más, se cambia más y los plazos de las tiendas corren más deprisa que la logística entre países.</p>
+
+    <h2>Dirección España: los 900 € de siempre</h2>
+    <ul class="checklist">
+      <li><strong>Mercancías generales: 900 € por persona y viaje</strong> — 450 € para menores de 15 años. Individual: <strong>ni se acumula entre acompañantes</strong> para un artículo caro ni se multiplica con dos viajes exprés el mismo día.</li>
+      <li><strong>Cupos aparte:</strong> la <a href="/guias/comida-despensa-mudanza-frontera/">alimentación</a> (300 €/150 € con límites por producto) y el <a href="/guias/limites-alcohol-tabaco-andorra/">alcohol y tabaco</a> con sus cantidades propias.</li>
+      <li><strong>El artículo indivisible</strong> que supera los 900 € por sí solo: terreno delicado — prudencia y canal rojo, no ingeniería de acompañantes.</li>
+      <li><strong>Los tiques, a mano:</strong> con el maletero lleno de gangas, demostrar que vas en franquicia es poder enseñar lo que costó cada cosa. Y en electrónica, recuerda la letra pequeña clásica: equipos homologados.</li>
+    </ul>
+
+    <h2>Dirección Andorra: la ganga paga 4,5 %</h2>
+    <p>La vuelta con las rebajas españolas es el viaje de la guía de <a href="/guias/comprar-muebles-espana-desde-andorra/">comprar en España desde Andorra</a>: franquicia andorrana de viajero <strong>modesta</strong> — del orden de 300 € por adulto, confírmalo en duana.ad — y, por encima, <strong>declaración e IGI al 4,5 %</strong> sobre el valor de compra. La aritmética consuela: el 4,5 % de un precio ya rebajado rara vez arruina la ganga — lo que la arruina es el canal verde con sorpresa. Dos extras del sentido norte: el <strong>tique fija el valor rebajado</strong> (que es el que tributa, no el precio original tachado), y en compras a tienda con factura puede caber la <strong>devolución del IVA de viajero</strong> española, con los requisitos de la AEAT — confírmalos antes de contar con ella.</p>
+
+    <h2>El canal online: paquetes que son importaciones</h2>
+    <div class="table-scroll">
+    <table>
+      <tr><th>Sentido</th><th>Qué le pasa al paquete</th></tr>
+      <tr><td><strong>Hacia España</strong> (tienda de fuera de la UE)</td><td>IVA de importación y los <strong>cargos por artículo</strong> de la paquetería reciente — ver <a href="/guias/fin-franquicia-150-euros-paqueteria/">el fin de la franquicia de 150 €</a> y <a href="/guias/tasa-tramitacion-paqueteria-2026/">la tasa de tramitación</a>: pequeños por unidad, notables en carritos largos</td></tr>
+      <tr><td><strong>Hacia Andorra</strong> (tienda española)</td><td>Despacho en la duana con su <strong>IGI</strong> — y no toda tienda envía al Principat: confírmalo antes de llenar el carrito</td></tr>
+      <tr><td><strong>Devoluciones</strong> (ambos sentidos)</td><td>Un envío transfronterizo más: procedimiento del vendedor + justificante de compra, como manda la <a href="/guias/devolver-compras-online-desde-andorra/">guía de devoluciones</a></td></tr>
+    </table>
+    </div>
+    <p>La jugada que gana muchas veces: comprar online con entrega <strong>en el lado donde vives</strong>, y que la frontera la cruce solo lo que de verdad compense.</p>
+
+    <h2>Los cambios de febrero (y por qué se deciden en enero)</h2>
+    <p>Todo lo de la <a href="/guias/cambiar-regalos-navidad-frontera/">guía de cambios transfronterizos</a> vale aquí, con el matiz de temporada: en rebajas muchas tiendas <strong>acortan plazos o limitan el cambio</strong> (talla sí, reembolso no) — y la logística entre países se come los días. Decisión en la primera semana: cambio <strong>en persona</strong> en el próximo viaje como plan A, paquete documentado como plan B, y el defecto por el carril de la <a href="/guias/garantias-servicio-tecnico-mudanza/">garantía</a> — que no se rebaja: el artículo de rebajas tiene la misma garantía que a precio completo.</p>
+
+    <div class="note-box">
+      <strong>La regla de enero en una frase.</strong> Comprar a los dos lados está permitido y suele compensar; lo único que no admite descuento es la declaración — y el tique de cada compra vale doble: para el cambio, para la garantía y para la aduana.
+    </div>
+
+    <div class="cta-guide">
+      <h2>¿Lo que cruza en enero es tu mudanza entera?</h2>
+      <p>Preparamos tu expediente aduanero Andorra → España — inventario valorado, declaración jurada y dosier del transportista — por 49 € cerrados, en 24 horas.</p>
+      <a class="btn" href="/#pedido">Preparar mi expediente · 49 €</a>
+      <span class="mono">Correcciones incluidas si la aduana pide cambios</span>
+    </div>
+
+    <h2>Preguntas frecuentes</h2>
+    <details>
+      <summary>¿Cuánto puedo traer de las rebajas de Andorra a España sin declarar?</summary>
+      <p>El régimen de viajeros de siempre, que las rebajas no amplían: hasta 900 euros por persona y viaje en mercancías generales — 450 euros para menores de 15 años —, con la alimentación en su franquicia aparte (300 euros, con límites de cantidad por producto) y el alcohol y el tabaco en sus cupos cuantitativos propios. Tres letras pequeñas que en enero tumban más compras que en todo el año: la franquicia es individual y por viaje — ni se acumula entre acompañantes para un solo artículo caro, ni se suma haciendo dos viajes el mismo día sin más —; el artículo indivisible que supera los 900 euros por sí solo es terreno delicado, trátalo con prudencia y por el canal rojo; y los tiques importan, porque con el maletero lleno de gangas la manera de demostrar que vas dentro de franquicia es poder enseñar lo que costó cada cosa. Comprar en rebajas andorranas es perfectamente legal; lo que no cambia con los descuentos es la aduana de la vuelta.</p>
+    </details>
+    <details>
+      <summary>Vivo en Andorra: ¿qué pasa con lo que compre en las rebajas españolas?</summary>
+      <p>La vuelta a casa es una importación andorrana, como contamos en la <a href="/guias/comprar-muebles-espana-desde-andorra/">guía de comprar en España</a>: la franquicia de viajero que aplica la duana a la entrada en Andorra es modesta — del orden de 300 euros por adulto, con la mitad para menores, según la normativa andorrana vigente: confirma el umbral en duana.ad — y lo que la supera se declara y liquida el IGI de importación al tipo general del 4,5 % sobre el valor de compra. La aritmética juega a favor: el 4,5 % de una compra ya rebajada suele ser una cantidad pequeña frente al ahorro del descuento y de un mercado mucho más ancho, así que el IGI casi nunca arruina la ganga — lo que la arruina es jugársela en el canal verde. Guarda los tiques (fijan el valor real rebajado, que es el que tributa) y recuerda que en compras a tienda con factura puede caber además la devolución del IVA de viajero española, con los requisitos de la AEAT: confírmalos antes de contar con ella.</p>
+    </details>
+    <details>
+      <summary>¿Y las rebajas online que cruzan la frontera en paquete?</summary>
+      <p>Cada paquete que cruza es una importación, y en rebajas los paquetes se multiplican. Hacia España, los envíos comprados a tiendas de fuera de la UE llevan — además del IVA que corresponda — los cargos por artículo de la paquetería reciente que desgranamos en las guías del <a href="/guias/fin-franquicia-150-euros-paqueteria/">fin de la franquicia de los 150 euros</a> y de la <a href="/guias/tasa-tramitacion-paqueteria-2026/">tasa de tramitación</a>: pequeños por unidad, notables en carritos de muchas piezas. Hacia Andorra, los envíos de tiendas españolas se despachan en la duana con su IGI — y no todas las tiendas envían al Principat, así que confírmalo antes de llenar el carrito. En ambos sentidos, la devolución de una compra online de rebajas es un envío transfronterizo más: se gestiona con el procedimiento del vendedor y el justificante de la compra, como manda la <a href="/guias/devolver-compras-online-desde-andorra/">guía de devoluciones</a> — y el derecho de desistimiento, recuerda, es del comprador. La alternativa que gana muchas veces: comprar online con recogida o entrega en el lado donde vives de verdad, y dejar que la frontera la cruce solo lo que compense.</p>
+    </details>
+    <details>
+      <summary>¿Puedo cambiar o devolver después lo comprado en rebajas al otro lado?</summary>
+      <p>Sí, con las reglas de la <a href="/guias/cambiar-regalos-navidad-frontera/">guía de cambios transfronterizos</a> y un matiz estacional importante: en rebajas, los plazos y condiciones de cambio los sigue fijando cada tienda — y algunas los acortan o los limitan al cambio por talla, excluyendo el reembolso. Como la logística entre países se come los días, la decisión se toma la primera semana: el cambio en persona en el próximo viaje es casi siempre la jugada ganadora (tique en mano, mostrador, minutos), el paquete de vuelta exige el procedimiento de devolución del vendedor y la documentación de la compra para que la aduana lo trate como devolución y no como compra nueva, y el defecto va por el carril de la garantía — que no se rebaja: un artículo de rebajas tiene la misma garantía que uno a precio completo, con el reparto transfronterizo de la <a href="/guias/garantias-servicio-tecnico-mudanza/">guía de garantías</a>. El resumen de enero: guarda cada tique como si fuera dinero, porque para el cambio, la garantía y la aduana, lo es.</p>
+    </details>
+
+    <div class="related">
+      <h2>Sigue leyendo</h2>
+      <ul>
+        <li><a href="/guias/black-friday-compras-andorra-aduana/">Black Friday desde Andorra: el espejo de noviembre</a></li>
+        <li><a href="/guias/cambiar-regalos-navidad-frontera/">Cambiar los regalos que cruzaron la frontera</a></li>
+        <li><a href="/guias/comprar-muebles-espana-desde-andorra/">Comprar en España desde Andorra: franquicia e IGI</a></li>
+      </ul>
+    </div>
+
+    <p class="back"><a class="btn secondary" href="/">← Volver al inicio</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 AduanaFácil Andorra · Servicio de preparación documental aduanera. Esta guía es divulgación general: las franquicias de viajero y sus cupos los fijan la AEAT (folleto de viajeros procedentes de Andorra) y la duana andorrana, los cargos de paquetería la normativa de la UE vigente, y los plazos de cambio cada tienda — confirma los importes y condiciones vigentes antes de un viaje de compras serio.</div>
+    <div><a href="/aviso-legal.html">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
