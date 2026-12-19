@@ -103,7 +103,7 @@ buscan los clientes, después la cola larga.
 | 92 | Las rebajas de enero a los dos lados de la frontera | rebajas-enero-compras-espana-andorra | rebajas enero Andorra España aduana | publicado (2026-12-16) |
 | 93 | La frontera en fiestas: viajar entre Andorra y España por Navidad y Fin de Año | frontera-fiestas-navidad-ano-nuevo | cruzar frontera Andorra Navidad Fin de Año | publicado (2026-12-17) |
 | 94 | La lista negra del camión: todo lo que no puede subir a la mudanza | lista-negra-camion-mudanza | qué no se puede llevar mudanza Andorra España | publicado (2026-12-18) |
-| 95 | El día D: la checklist de la jornada de carga | dia-de-carga-checklist-mudanza | día de carga mudanza checklist | pendiente |
+| 95 | El día D: la checklist de la jornada de carga | dia-de-carga-checklist-mudanza | día de carga mudanza checklist | publicado (2026-12-19) |
 | 96 | ¿Embalas tú o embala el transportista? Lo que cambia en seguro y aduana | embalaje-propio-vs-transportista | embalaje propio o transportista mudanza | pendiente |
 | 97 | La lista del 31 de diciembre: cerrar el año entre dos países | cierre-ano-administrativo-mudanza | cierre de año mudanza Andorra España trámites | pendiente |
 | 98 | El carné de conducir andorrano en España: el canje, paso a paso | carnet-conducir-andorra-espana | canjear carnet conducir andorrano España | pendiente |
