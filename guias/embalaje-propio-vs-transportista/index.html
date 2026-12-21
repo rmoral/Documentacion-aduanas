@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¿Embalas tú o embala el transportista? Lo que cambia en seguro y aduana</title>
+<meta name="description" content="Embalar tú ahorra dinero; que embale el profesional compra responsabilidad: el embalaje defectuoso es la causa clásica por la que un transportista queda exonerado de un daño, y muchos seguros a todo riesgo solo cubren frágiles embalados por profesionales. A la aduana le da igual quién cierra la caja — le importa que el inventario cuadre. La decisión caja a caja, la estrategia mixta que gana casi siempre y las preguntas para tu presupuesto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet"></noscript>
+<style data-inline="styles.css">
+/* ============================================================
+   AduanaFácil Andorra · Hoja de estilos del site
+   Basada en la estructura de landingaduanamuebles.html (raíz)
+   ============================================================ */
+:root{
+  --paper:#F7F5F0;
+  --paper-dark:#EFECE4;
+  --ink:#1B2A4A;
+  --ink-soft:#3D4A66;
+  --stamp:#C1352B;
+  --line:#D8D4CB;
+  --muted:#62697B;
+  --ok:#2E7D4F;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Libre Franklin',sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;font-size:17px}
+.mono{font-family:'IBM Plex Mono',monospace}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* ===== Top bar ===== */
+.topbar{border-bottom:2px solid var(--ink);background:var(--paper)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.brand{font-weight:900;font-size:1.05rem;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.brand span{color:var(--stamp)}
+.topbar .mono{font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.topbar .right{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.lang{display:flex;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.lang a{color:var(--muted);text-decoration:none}
+.lang a:hover{color:var(--ink);text-decoration:underline}
+.lang .current{color:var(--stamp);font-weight:600}
+.navlink{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--stamp);padding-bottom:2px}
+.navlink:hover{color:var(--stamp)}
+
+/* ===== Hero ===== */
+.hero{padding:64px 0 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stamp);font-weight:600;margin-bottom:18px}
+h1{font-weight:900;font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.08;letter-spacing:-.015em;max-width:15ch}
+.hero p.sub{margin:22px 0 30px;font-size:1.15rem;color:var(--ink-soft);max-width:52ch}
+.hero p.sub strong{color:var(--ink)}
+.cta-row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--stamp);color:#fff;font-weight:700;font-size:1.05rem;padding:16px 34px;border:none;border-radius:4px;cursor:pointer;text-decoration:none;transition:transform .12s ease, box-shadow .12s ease;box-shadow:0 3px 0 #8E241C}
+.btn:hover{transform:translateY(-2px);box-shadow:0 5px 0 #8E241C}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn:disabled{opacity:.7;cursor:wait;transform:none}
+.btn.secondary{background:transparent;color:var(--ink);box-shadow:none;border:2px solid var(--ink);padding:14px 28px}
+.btn.secondary:hover{background:var(--ink);color:var(--paper)}
+.price-tag{font-family:'IBM Plex Mono',monospace;font-size:.85rem;color:var(--ink-soft)}
+.price-tag b{font-size:1.15rem;color:var(--ink)}
+
+/* stamp */
+.stamp{position:absolute;top:8px;right:0;transform:rotate(8deg);border:3px solid var(--stamp);color:var(--stamp);font-family:'IBM Plex Mono',monospace;font-weight:600;text-transform:uppercase;letter-spacing:.1em;text-align:center;padding:12px 18px;border-radius:6px;font-size:.8rem;line-height:1.5;opacity:.9;user-select:none}
+.stamp b{font-size:1.05rem;display:block}
+@media(max-width:760px){.stamp{position:static;display:inline-block;margin-top:28px;transform:rotate(-3deg)}}
+
+.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.trust div{font-size:.9rem;color:var(--ink-soft);display:flex;align-items:center;gap:8px}
+.tick{color:var(--ok);font-weight:900}
+
+/* ===== Sections ===== */
+section{padding:56px 0}
+section.alt{background:var(--paper-dark);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-weight:900;font-size:clamp(1.5rem,3.4vw,2.1rem);letter-spacing:-.01em;margin-bottom:10px}
+.section-lead{color:var(--ink-soft);max-width:56ch;margin-bottom:34px}
+
+/* documents grid */
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.doc{background:#fff;border:1px solid var(--line);border-top:4px solid var(--ink);padding:24px 22px;position:relative}
+.doc .mono{font-size:.7rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:10px}
+.doc h3{font-size:1.05rem;font-weight:700;margin-bottom:8px}
+.doc p{font-size:.92rem;color:var(--ink-soft)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px}
+.step .num{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--stamp);font-size:.85rem;letter-spacing:.1em;display:block;margin-bottom:8px}
+.step h3{font-size:1.05rem;margin-bottom:6px}
+.step p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== Form ===== */
+#pedido{padding:64px 0 80px}
+.form-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark)}
+.form-head{border-bottom:2px solid var(--ink);padding:18px 26px;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px}
+.form-head .mono{font-size:.72rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.form-head h2{font-size:1.2rem;margin:0}
+.progress{display:flex;border-bottom:1px solid var(--line)}
+.progress span{flex:1;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;padding:10px 4px;color:var(--muted);border-right:1px solid var(--line)}
+.progress span:last-child{border-right:none}
+.progress span.active{background:var(--ink);color:var(--paper);font-weight:600}
+.progress span.done{color:var(--ok)}
+.fstep{display:none;padding:28px 26px}
+.fstep.visible{display:block;animation:fadein .25s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.fstep.visible{animation:none}.btn:hover{transform:none}}
+.casilla{margin-bottom:20px}
+.casilla label{display:block;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px}
+.casilla label b{color:var(--stamp)}
+.casilla input,.casilla select,.casilla textarea{width:100%;padding:12px 14px;font-family:'Libre Franklin',sans-serif;font-size:1rem;border:1px solid var(--ink);border-radius:2px;background:var(--paper);color:var(--ink)}
+.casilla input:focus,.casilla select:focus,.casilla textarea:focus{outline:3px solid rgba(27,42,74,.25);outline-offset:1px}
+.casilla .hint{font-size:.8rem;color:var(--muted);margin-top:5px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+/* Las dos casillas de la fila comparten las pistas de label / campo / ayuda:
+   si un label salta de línea, los campos siguen alineados */
+.row2 .casilla{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-items:end}
+.row2 .casilla input,.row2 .casilla select{align-self:start}
+@media(max-width:560px){.row2{grid-template-columns:1fr}.row2 .casilla{display:block;grid-row:auto}}
+.fnav{display:flex;justify-content:space-between;gap:12px;padding:0 26px 28px}
+.err{color:var(--stamp);font-size:.85rem;margin:0 26px 14px;display:none}
+.err.show{display:block}
+
+/* summary + pay */
+.summary{background:var(--paper);border:1px dashed var(--ink);padding:18px 20px;margin-bottom:22px;font-size:.92rem}
+.summary dt{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.summary dt:first-child{margin-top:0}
+.summary dd{margin:0;color:var(--ink)}
+.total-line{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);margin-top:16px;padding-top:12px}
+.total-line .amt{font-weight:900;font-size:1.5rem}
+.guarantee{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:var(--ink-soft);margin:18px 0}
+.pay-note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:12px}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:'+';font-weight:400;color:var(--stamp)}
+details[open] summary::after{content:'–'}
+details p{margin-top:10px;color:var(--ink-soft);font-size:.95rem;max-width:60ch}
+
+/* ===== Footer ===== */
+footer{border-top:2px solid var(--ink);padding:26px 0;font-size:.8rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--muted)}
+
+/* ===== Páginas interiores (legal, gracias) ===== */
+.page{padding:56px 0 72px}
+.page .wrap{max-width:720px}
+.page h1{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:8px;max-width:none}
+.page .updated{font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:34px}
+.page h2{font-size:1.2rem;margin:32px 0 10px}
+.page p, .page li{color:var(--ink-soft);font-size:.97rem;margin-bottom:12px}
+.page ul{padding-left:22px;margin-bottom:12px}
+.page .back{margin-top:40px}
+
+/* ===== Guías (blog/cluster de contenidos) ===== */
+.guide .wrap{max-width:760px}
+.breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--ink)}
+.guide h1{max-width:24ch}
+.byline{font-size:.85rem;color:var(--muted);margin-bottom:34px}
+.answer-box{background:#fff;border:1px solid var(--ink);border-left:6px solid var(--stamp);padding:20px 24px;margin:0 0 34px;box-shadow:4px 4px 0 var(--paper-dark)}
+.answer-box p{color:var(--ink);font-size:1.02rem;margin:0}
+.answer-box .mono{display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--stamp);margin-bottom:8px}
+.guide h2{font-size:1.35rem;margin:40px 0 12px}
+.guide h3{font-size:1.05rem;margin:26px 0 8px;color:var(--ink)}
+.guide table{width:100%;border-collapse:collapse;margin:16px 0 20px;font-size:.92rem;background:#fff}
+.guide th,.guide td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;color:var(--ink-soft)}
+.guide th{background:var(--paper-dark);color:var(--ink);font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.guide .table-scroll{overflow-x:auto}
+.guide ol{padding-left:22px;margin-bottom:12px}
+.guide ol li{color:var(--ink-soft);font-size:.97rem;margin-bottom:10px}
+.checklist{list-style:none;padding-left:0!important}
+.checklist li{padding-left:28px;position:relative}
+.checklist li::before{content:'✓';position:absolute;left:0;color:var(--ok);font-weight:900}
+.note-box{background:var(--paper-dark);border:1px dashed var(--ink);padding:16px 20px;margin:20px 0;font-size:.92rem;color:var(--ink-soft)}
+.note-box strong{color:var(--ink)}
+.cta-guide{background:#fff;border:1px solid var(--ink);box-shadow:6px 6px 0 var(--paper-dark);padding:28px 26px;margin:44px 0 10px;text-align:center}
+.cta-guide h2{margin:0 0 8px;font-size:1.25rem}
+.cta-guide p{max-width:48ch;margin:0 auto 18px}
+.cta-guide .mono{display:block;font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:12px}
+.related{margin-top:44px;padding-top:24px;border-top:2px solid var(--ink)}
+.related h2{font-size:1.05rem;margin:0 0 14px}
+.related ul{list-style:none;padding-left:0}
+.related li{margin-bottom:8px}
+.related a{color:var(--ink);font-weight:600}
+
+/* ===== Página de confirmación ===== */
+.confirm-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark);padding:36px 30px;position:relative}
+.confirm-doc .stamp{position:static;display:inline-block;transform:rotate(-3deg);border-color:var(--ok);color:var(--ok);margin-bottom:24px}
+.confirm-doc h1{font-size:1.6rem;margin-bottom:12px;max-width:none}
+.confirm-doc p{color:var(--ink-soft);margin-bottom:14px}
+.confirm-doc .refbox{font-family:'IBM Plex Mono',monospace;background:var(--paper);border:1px dashed var(--ink);padding:12px 16px;margin:18px 0;font-size:.95rem}
+.confirm-doc .actions{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+
+/* ===== Modo del site: valoración (por defecto) vs pago online ===== */
+html.pago-online .solo-valoracion{display:none !important}
+html:not(.pago-online) .solo-pago{display:none !important}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='12' fill='%23C1352B'/%3E%3Ctext x='50' y='68' font-size='52' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3EAF%3C/text%3E%3C/svg%3E">
+
+<!-- SEO: canonical, social y datos estructurados -->
+<link rel="canonical" href="https://www.aduanafacilandorra.com/guias/embalaje-propio-vs-transportista/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AduanaFácil Andorra">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://www.aduanafacilandorra.com/guias/embalaje-propio-vs-transportista/">
+<meta property="og:title" content="¿Embalas tú o embala el transportista? Lo que cambia en seguro y aduana">
+<meta property="og:description" content="Embalar tú ahorra; el profesional compra responsabilidad: el embalaje defectuoso exonera al transportista y muchos seguros solo cubren frágiles embalados por profesionales. La estrategia mixta, caja a caja.">
+<meta property="og:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-20">
+<meta property="article:modified_time" content="2026-12-20">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="¿Embalas tú o embala el transportista? Lo que cambia en seguro y aduana">
+<meta name="twitter:description" content="Embalar tú ahorra; el profesional compra responsabilidad: el embalaje defectuoso exonera al transportista y muchos seguros solo cubren frágiles embalados por profesionales. La estrategia mixta, caja a caja.">
+<meta name="twitter:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://www.aduanafacilandorra.com/guias/embalaje-propio-vs-transportista/#article",
+   "headline": "¿Embalas tú o embala el transportista? Lo que cambia en seguro y aduana",
+   "description": "Guía de decisión sobre el embalaje en la mudanza Andorra → España: la elección entre embalar uno mismo o encargarlo al transportista no es solo de dinero sino de responsabilidad, porque el régimen del transporte internacional contempla el embalaje defectuoso como causa clásica de exoneración del transportista — la caja mal embalada por el cliente que llega rota es la reclamación más difícil de ganar, y los equipos profesionales anotan reservas sobre el embalaje propio en la carta de porte precisamente para eso —, y porque las pólizas de transporte a todo riesgo suelen condicionar la cobertura de frágiles y objetos delicados a que los haya embalado el profesional, con la letra de cada contrato y póliza como árbitro final; a la aduana, en cambio, le es indiferente quién cierra la caja: lo que exige es que el inventario cuadre con el contenido, sea quien sea el autor del precinto, aunque el embalaje profesional aporta de regalo la trazabilidad de su propio listado; con ese mapa, la estrategia que gana casi siempre es la mixta — libros, ropa, despensa seca y lo irrompible lo embalas tú con tiempo y método, y la vajilla buena, las lámparas, los cuadros, los espejos, la electrónica grande y todo lo que te dolería reclamar lo embala el equipo la víspera o la mañana de la carga —, contratada con las preguntas exactas en el presupuesto: qué incluye el embalaje profesional, cómo trata la póliza lo embalado por el cliente, y qué reservas anotará el equipo sobre tus cajas; sin cifras inventadas: precios y coberturas los fijan cada empresa y cada póliza.",
+   "inLanguage": "es",
+   "datePublished": "2026-12-20",
+   "dateModified": "2026-12-20",
+   "image": "https://www.aduanafacilandorra.com/assets/img/og-cover.png",
+   "mainEntityOfPage": "https://www.aduanafacilandorra.com/guias/embalaje-propio-vs-transportista/",
+   "author": {"@id": "https://www.aduanafacilandorra.com/#organization"},
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.aduanafacilandorra.com/#organization",
+    "name": "AduanaFácil Andorra",
+    "url": "https://www.aduanafacilandorra.com/",
+    "logo": {"@type": "ImageObject", "url": "https://www.aduanafacilandorra.com/assets/img/og-cover.png"}
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.aduanafacilandorra.com/guias/embalaje-propio-vs-transportista/#breadcrumb",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.aduanafacilandorra.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.aduanafacilandorra.com/guias/"},
+    {"@type": "ListItem", "position": 3, "name": "Embalaje propio o del transportista"}
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.aduanafacilandorra.com/guias/embalaje-propio-vs-transportista/#faq",
+   "inLanguage": "es",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Qué cambia legalmente si embalo yo en lugar del transportista?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Cambia quién responde cuando algo llega roto. El régimen del transporte internacional contempla el embalaje defectuoso como una de las causas clásicas de exoneración del transportista: si la vajilla viajaba en una caja que cerraste tú con papel de periódico y llega hecha añicos sin que el camión haya sufrido percance, la reclamación nace cuesta arriba — el transportista alegará, con la ley de su lado, que el daño viene del embalaje y no del transporte. Por eso los equipos profesionales anotan reservas sobre las cajas embaladas por el cliente en la carta de porte («embalaje propio», a veces bulto a bulto): no es burocracia hostil, es el reparto de responsabilidades quedando por escrito. Cuando embala el transportista, ese escudo desaparece: el contenido embalado por su equipo que llega dañado es, salvo causas externas, problema suyo. En resumen: embalar tú ahorra dinero y te cuesta posición jurídica; que embale él cuesta dinero y te compra responsabilidad ajena."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿El seguro cubre igual las cajas que embalo yo?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Depende de tu póliza, y es exactamente la cláusula que hay que leer antes de decidir: muchas coberturas a todo riesgo del transporte condicionan la protección de frágiles, cristal, loza, obras y electrónica a que los haya embalado el profesional, dejando lo embalado por el cliente cubierto solo frente a percances mayores del vehículo (vuelco, accidente, incendio) y no frente a la rotura ordinaria. Otras pólizas simplemente excluyen la rotura en bultos de embalaje propio, o la cubren con franquicias mayores. Como las condiciones las fija cada contrato, la pregunta al pedir presupuesto es textual: «¿cómo trata la póliza los bultos embalados por mí — qué cubre, qué excluye y con qué franquicia?». Y el corolario práctico de la guía del seguro y el CMR vale doble aquí: el valor declarado y el inventario valorado son la base de cualquier indemnización — una caja de «varios cocina» sin detalle ni valor es difícil de reclamar la embale quien la embale."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿A la aduana le importa quién ha embalado las cajas?",
+     "acceptedAnswer": {"@type": "Answer", "text": "No: la aduana no pregunta quién cerró la caja — pregunta qué hay dentro y si cuadra con el inventario. Un expediente de mudanza con su inventario valorado, su certificado de residencia y sus fechas coherentes se despacha igual con cajas embaladas por ti que por el equipo profesional. Los matices prácticos son dos. Primero, la trazabilidad: cuando embala el transportista, su equipo suele generar su propio listado de bultos — haz que case con tu numeración o adopta la suya, porque dos listas paralelas que no cuadran son el clásico lío que contamos en la guía del inventario. Segundo, el registro físico: si un control decide abrir, abrirá igual la caja del profesional que la tuya — el precinto de empresa no es inviolable —, así que la regla de poder explicar el contenido de cada número no cambia. En corto: para la aduana, embala quien quiera; el inventario, impecable siempre."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuál es la estrategia de embalaje que recomendáis?",
+     "acceptedAnswer": {"@type": "Answer", "text": "La mixta, que es la que eligen la mayoría de mudanzas bien asesoradas: tú embalas, con semanas de margen y el método del inventario con el móvil, todo lo que no se rompe ni duele — libros, ropa, zapatos, juguetes, despensa seca, trastero —, que es el grueso del volumen y donde el embalaje profesional no aporta casi nada; y el equipo embala, la víspera o la mañana de la carga, lo que se rompe o te dolería reclamar — la vajilla buena, cristal y lámparas, espejos y cuadros, la electrónica grande, el colchón con su funda, los muebles que desmontan ellos mismos. Así concentras el coste del embalaje profesional donde compra responsabilidad y cobertura, y tu tiempo donde solo hace falta método. Tres detalles de ejecución: pide que el embalaje profesional esté desglosado en el presupuesto (qué bultos, qué material); deja sin cerrar lo que vayan a embalar ellos — rehacer cajas cuesta dinero —; y lo irreemplazable de verdad no entra en el debate: joyas, documentos y datos viajan contigo, como manda la lista del asiento de al lado."}
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script defer src="/assets/js/analytics.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/">Aduana<span>Fácil</span> Andorra</a>
+    <div class="right">
+      <div class="mono">Guías · Aduana Andorra–España</div>
+      <a class="navlink" href="/">Inicio</a>
+    </div>
+  </div>
+</div>
+
+<section class="page guide">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Ruta"><a href="/">Inicio</a> › <a href="/guias/">Guías</a> › Embalaje propio o del transportista</nav>
+    <h1>¿Embalas tú o embala el transportista? Lo que cambia en seguro y aduana</h1>
+    <div class="updated">Actualizado · Diciembre 2026</div>
+    <p class="byline">Escrito por el equipo de AduanaFácil Andorra, que prepara expedientes aduaneros Andorra → España para particulares cada semana.</p>
+
+    <div class="answer-box">
+      <span class="mono">Respuesta rápida</span>
+      <p>Embalar tú <strong>ahorra dinero</strong>; que embale el profesional <strong>compra responsabilidad</strong>: el embalaje defectuoso es la causa clásica de <strong>exoneración del transportista</strong>, y muchos seguros solo cubren frágiles embalados por el equipo. A la aduana le da igual quién cierra la caja — le importa <strong>que el inventario cuadre</strong>. Estrategia ganadora: <strong>mixta</strong> — tú lo irrompible, ellos lo delicado.</p>
+    </div>
+
+    <h2>La decisión que no es (solo) de dinero</h2>
+    <p>En todo <a href="/guias/leer-presupuesto-mudanza/">presupuesto de mudanza</a> aparece la línea «embalaje» con su tentación de tacharla. Antes de hacerlo, conviene saber qué se compra exactamente con ella — porque no son solo cajas y burbuja: es <strong>quién responde</strong> cuando algo llega roto, y <strong>qué cubre el seguro</strong> mientras tanto.</p>
+
+    <h2>La responsabilidad: el escudo del «embalaje propio»</h2>
+    <p>El régimen del transporte internacional contempla el <strong>embalaje defectuoso como causa de exoneración</strong> del transportista: la vajilla que cerraste tú con papel de periódico y llega añicos, sin percance del camión, es la reclamación más cuesta arriba del sector — el transportista alegará, con la ley de su lado, que el daño viene del embalaje. Por eso los equipos anotan <strong>reservas sobre las cajas del cliente</strong> en la <a href="/guias/carta-de-porte-cmr/">carta de porte</a> («embalaje propio»): no es burocracia hostil — es el reparto de responsabilidades por escrito. Cuando embala el equipo, ese escudo desaparece: lo que su gente embala y llega dañado es, salvo causa externa, <strong>problema suyo</strong>.</p>
+
+    <h2>El seguro: la cláusula que hay que leer</h2>
+    <p>Muchas pólizas a todo riesgo <strong>condicionan la cobertura de frágiles</strong> — cristal, loza, cuadros, electrónica — a que los haya embalado el profesional, dejando lo embalado por el cliente cubierto solo ante percances mayores (vuelco, accidente) o con franquicias más duras. Las condiciones las fija <strong>cada póliza</strong>: la pregunta textual para el presupuesto es <em>«¿cómo trata la póliza mis cajas — qué cubre, qué excluye, con qué franquicia?»</em>. Y la base de todo sigue siendo la de la <a href="/guias/seguro-transporte-mudanza-cmr/">guía del seguro</a>: valor declarado e <strong>inventario valorado</strong> — la caja «varios cocina» sin detalle es difícil de reclamar, la embale quien la embale.</p>
+
+    <h2>La aduana: neutral, con un matiz</h2>
+    <p>A la frontera no le importa quién cerró la caja: le importa que <strong>el inventario cuadre con el contenido</strong>. Dos matices prácticos: si embala el equipo, su listado propio debe <strong>casar con tu numeración</strong> — dos listas paralelas que no cuadran son el lío clásico del <a href="/guias/inventario-movil-plantilla-mudanza/">inventario</a> —; y el precinto de empresa <strong>no es inviolable</strong>: si un control abre, abre — la regla de poder explicar cada número no cambia.</p>
+
+    <h2>La estrategia mixta (la que gana casi siempre)</h2>
+    <div class="table-scroll">
+    <table>
+      <tr><th>Lo embalas tú</th><th>Lo embala el equipo</th></tr>
+      <tr><td>Libros, ropa, zapatos, juguetes</td><td>Vajilla buena, cristal y lámparas</td></tr>
+      <tr><td>Despensa seca y menaje corriente</td><td>Espejos, cuadros y <a href="/guias/enviar-objetos-valor-andorra-espana/">objetos delicados</a></td></tr>
+      <tr><td>Trastero, garaje, textil del hogar</td><td>Electrónica grande y TV</td></tr>
+      <tr><td><em>Con semanas de margen y el método del inventario</em></td><td><em>La víspera o la mañana de la carga — y los muebles que desmontan ellos</em></td></tr>
+    </table>
+    </div>
+    <p>Así concentras el coste del embalaje profesional <strong>donde compra responsabilidad y cobertura</strong>, y tu tiempo donde solo hace falta método. Tres detalles de ejecución: embalaje profesional <strong>desglosado en el presupuesto</strong>; lo que embalen ellos, <strong>déjalo sin cerrar</strong> (rehacer cajas cuesta dinero); y lo irreemplazable — joyas, documentos, datos — no entra en el debate: viaja contigo, como manda la <a href="/guias/lista-negra-camion-mudanza/">tercera lista</a>.</p>
+
+    <div class="note-box">
+      <strong>Las tres preguntas del presupuesto.</strong> «¿Qué incluye exactamente vuestro embalaje (bultos y materiales)?» · «¿Cómo trata la póliza lo embalado por mí?» · «¿Qué reservas anotaréis sobre mis cajas en la carta de porte?» — con esas tres respuestas por escrito, la decisión se toma sola.
+    </div>
+
+    <div class="cta-guide">
+      <h2>El inventario que sostiene cualquier reclamación</h2>
+      <p>Preparamos tu expediente aduanero con el inventario valorado que luego vale ante el seguro y el transportista. Por 49 € cerrados, en 24 horas.</p>
+      <a class="btn" href="/#pedido">Preparar mi expediente · 49 €</a>
+      <span class="mono">Correcciones incluidas si la aduana pide cambios</span>
+    </div>
+
+    <h2>Preguntas frecuentes</h2>
+    <details>
+      <summary>¿Qué cambia legalmente si embalo yo en lugar del transportista?</summary>
+      <p>Cambia quién responde cuando algo llega roto. El régimen del transporte internacional contempla el embalaje defectuoso como una de las causas clásicas de exoneración del transportista: si la vajilla viajaba en una caja que cerraste tú con papel de periódico y llega hecha añicos sin que el camión haya sufrido percance, la reclamación nace cuesta arriba — el transportista alegará, con la ley de su lado, que el daño viene del embalaje y no del transporte. Por eso los equipos profesionales anotan reservas sobre las cajas embaladas por el cliente en la <a href="/guias/carta-de-porte-cmr/">carta de porte</a> («embalaje propio», a veces bulto a bulto): no es burocracia hostil, es el reparto de responsabilidades quedando por escrito. Cuando embala el transportista, ese escudo desaparece: el contenido embalado por su equipo que llega dañado es, salvo causas externas, problema suyo. En resumen: embalar tú ahorra dinero y te cuesta posición jurídica; que embale él cuesta dinero y te compra responsabilidad ajena.</p>
+    </details>
+    <details>
+      <summary>¿El seguro cubre igual las cajas que embalo yo?</summary>
+      <p>Depende de tu póliza, y es exactamente la cláusula que hay que leer antes de decidir: muchas coberturas a todo riesgo del transporte condicionan la protección de frágiles, cristal, loza, obras y electrónica a que los haya embalado el profesional, dejando lo embalado por el cliente cubierto solo frente a percances mayores del vehículo (vuelco, accidente, incendio) y no frente a la rotura ordinaria. Otras pólizas simplemente excluyen la rotura en bultos de embalaje propio, o la cubren con franquicias mayores. Como las condiciones las fija cada contrato, la pregunta al pedir presupuesto es textual: «¿cómo trata la póliza los bultos embalados por mí — qué cubre, qué excluye y con qué franquicia?». Y el corolario práctico de la <a href="/guias/seguro-transporte-mudanza-cmr/">guía del seguro y el CMR</a> vale doble aquí: el valor declarado y el inventario valorado son la base de cualquier indemnización — una caja de «varios cocina» sin detalle ni valor es difícil de reclamar la embale quien la embale.</p>
+    </details>
+    <details>
+      <summary>¿A la aduana le importa quién ha embalado las cajas?</summary>
+      <p>No: la aduana no pregunta quién cerró la caja — pregunta qué hay dentro y si cuadra con el inventario. Un expediente de mudanza con su inventario valorado, su certificado de residencia y sus fechas coherentes se despacha igual con cajas embaladas por ti que por el equipo profesional. Los matices prácticos son dos. Primero, la trazabilidad: cuando embala el transportista, su equipo suele generar su propio listado de bultos — haz que case con tu numeración o adopta la suya, porque dos listas paralelas que no cuadran son el clásico lío que contamos en la <a href="/guias/inventario-movil-plantilla-mudanza/">guía del inventario</a>. Segundo, el registro físico: si un control decide abrir, abrirá igual la caja del profesional que la tuya — el precinto de empresa no es inviolable —, así que la regla de poder explicar el contenido de cada número no cambia. En corto: para la aduana, embala quien quiera; el inventario, impecable siempre.</p>
+    </details>
+    <details>
+      <summary>¿Cuál es la estrategia de embalaje que recomendáis?</summary>
+      <p>La mixta, que es la que eligen la mayoría de mudanzas bien asesoradas: tú embalas, con semanas de margen y el método del <a href="/guias/inventario-movil-plantilla-mudanza/">inventario con el móvil</a>, todo lo que no se rompe ni duele — libros, ropa, zapatos, juguetes, despensa seca, trastero —, que es el grueso del volumen y donde el embalaje profesional no aporta casi nada; y el equipo embala, la víspera o la mañana de la carga, lo que se rompe o te dolería reclamar — la vajilla buena, cristal y lámparas, espejos y cuadros, la electrónica grande, el colchón con su funda, los muebles que desmontan ellos mismos. Así concentras el coste del embalaje profesional donde compra responsabilidad y cobertura, y tu tiempo donde solo hace falta método. Tres detalles de ejecución: pide que el embalaje profesional esté desglosado en el presupuesto (qué bultos, qué material); deja sin cerrar lo que vayan a embalar ellos — rehacer cajas cuesta dinero —; y lo irreemplazable de verdad no entra en el debate: joyas, documentos y datos viajan contigo, como manda la <a href="/guias/lista-negra-camion-mudanza/">lista del asiento de al lado</a>.</p>
+    </details>
+
+    <div class="related">
+      <h2>Sigue leyendo</h2>
+      <ul>
+        <li><a href="/guias/seguro-transporte-mudanza-cmr/">El seguro del transporte y el CMR</a></li>
+        <li><a href="/guias/leer-presupuesto-mudanza/">Leer el presupuesto del transportista</a></li>
+        <li><a href="/guias/dia-de-carga-checklist-mudanza/">El día D: la jornada de carga</a></li>
+      </ul>
+    </div>
+
+    <p class="back"><a class="btn secondary" href="/">← Volver al inicio</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 AduanaFácil Andorra · Servicio de preparación documental aduanera. Esta guía es divulgación general: las causas de exoneración y la responsabilidad del transportista las fijan el Convenio CMR y la normativa aplicable, y las coberturas y exclusiones del embalaje propio, cada póliza y cada contrato — lee los tuyos antes de decidir y, ante un siniestro, manda su letra.</div>
+    <div><a href="/aviso-legal.html">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
