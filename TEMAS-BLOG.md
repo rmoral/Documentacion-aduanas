@@ -105,7 +105,7 @@ buscan los clientes, después la cola larga.
 | 94 | La lista negra del camión: todo lo que no puede subir a la mudanza | lista-negra-camion-mudanza | qué no se puede llevar mudanza Andorra España | publicado (2026-12-18) |
 | 95 | El día D: la checklist de la jornada de carga | dia-de-carga-checklist-mudanza | día de carga mudanza checklist | publicado (2026-12-19) |
 | 96 | ¿Embalas tú o embala el transportista? Lo que cambia en seguro y aduana | embalaje-propio-vs-transportista | embalaje propio o transportista mudanza | publicado (2026-12-20) |
-| 97 | La lista del 31 de diciembre: cerrar el año entre dos países | cierre-ano-administrativo-mudanza | cierre de año mudanza Andorra España trámites | pendiente |
+| 97 | La lista del 31 de diciembre: cerrar el año entre dos países | cierre-ano-administrativo-mudanza | cierre de año mudanza Andorra España trámites | publicado (2026-12-21) |
 | 98 | El carné de conducir andorrano en España: el canje, paso a paso | carnet-conducir-andorra-espana | canjear carnet conducir andorrano España | pendiente |
 | 99 | La sanidad al mudarse: de la CASS a la tarjeta sanitaria española | sanidad-cass-tarjeta-sanitaria-espana | tarjeta sanitaria mudanza Andorra España | pendiente |
 | 100 | Mudar a los padres: la mudanza de personas mayores | mudanza-personas-mayores-andorra-espana | mudanza personas mayores Andorra España | pendiente |
