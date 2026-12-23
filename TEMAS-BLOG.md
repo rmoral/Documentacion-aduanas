@@ -107,7 +107,7 @@ buscan los clientes, después la cola larga.
 | 96 | ¿Embalas tú o embala el transportista? Lo que cambia en seguro y aduana | embalaje-propio-vs-transportista | embalaje propio o transportista mudanza | publicado (2026-12-20) |
 | 97 | La lista del 31 de diciembre: cerrar el año entre dos países | cierre-ano-administrativo-mudanza | cierre de año mudanza Andorra España trámites | publicado (2026-12-21) |
 | 98 | El carné de conducir andorrano en España: el canje, paso a paso | carnet-conducir-andorra-espana | canjear carnet conducir andorrano España | publicado (2026-12-22) |
-| 99 | La sanidad al mudarse: de la CASS a la tarjeta sanitaria española | sanidad-cass-tarjeta-sanitaria-espana | tarjeta sanitaria mudanza Andorra España | pendiente |
+| 99 | La sanidad al mudarse: de la CASS a la tarjeta sanitaria española | sanidad-cass-tarjeta-sanitaria-espana | tarjeta sanitaria mudanza Andorra España | publicado (2026-12-23) |
 | 100 | Mudar a los padres: la mudanza de personas mayores | mudanza-personas-mayores-andorra-espana | mudanza personas mayores Andorra España | pendiente |
 | 101 | ¿Vender el coche en Andorra o matricularlo en España? La cuenta | vender-coche-o-matricular-espana | vender coche andorrano o matricular España | pendiente |
 | 102 | El coche de renting o de empresa al mudarse: ni tuyo ni de la franquicia | coche-renting-empresa-mudanza | renting coche empresa mudanza Andorra | pendiente |
