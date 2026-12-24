@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mudar a los padres: la mudanza de personas mayores</title>
+<meta name="description" content="Cuando los padres vuelven de Andorra a España para envejecer cerca de los hijos, la mudanza la organizan los hijos — pero el expediente es de los padres: su certificado, su franquicia, su pensión y su historial médico. Cómo representarlos en los trámites sin invadir su titularidad, los tres frentes que no admiten improvisación (pensión, sanidad, medicación) y el arte de reducir una casa de cuarenta años con respeto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet"></noscript>
+<style data-inline="styles.css">
+/* ============================================================
+   AduanaFácil Andorra · Hoja de estilos del site
+   Basada en la estructura de landingaduanamuebles.html (raíz)
+   ============================================================ */
+:root{
+  --paper:#F7F5F0;
+  --paper-dark:#EFECE4;
+  --ink:#1B2A4A;
+  --ink-soft:#3D4A66;
+  --stamp:#C1352B;
+  --line:#D8D4CB;
+  --muted:#62697B;
+  --ok:#2E7D4F;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Libre Franklin',sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;font-size:17px}
+.mono{font-family:'IBM Plex Mono',monospace}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* ===== Top bar ===== */
+.topbar{border-bottom:2px solid var(--ink);background:var(--paper)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.brand{font-weight:900;font-size:1.05rem;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.brand span{color:var(--stamp)}
+.topbar .mono{font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.topbar .right{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.lang{display:flex;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.lang a{color:var(--muted);text-decoration:none}
+.lang a:hover{color:var(--ink);text-decoration:underline}
+.lang .current{color:var(--stamp);font-weight:600}
+.navlink{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--stamp);padding-bottom:2px}
+.navlink:hover{color:var(--stamp)}
+
+/* ===== Hero ===== */
+.hero{padding:64px 0 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stamp);font-weight:600;margin-bottom:18px}
+h1{font-weight:900;font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.08;letter-spacing:-.015em;max-width:15ch}
+.hero p.sub{margin:22px 0 30px;font-size:1.15rem;color:var(--ink-soft);max-width:52ch}
+.hero p.sub strong{color:var(--ink)}
+.cta-row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--stamp);color:#fff;font-weight:700;font-size:1.05rem;padding:16px 34px;border:none;border-radius:4px;cursor:pointer;text-decoration:none;transition:transform .12s ease, box-shadow .12s ease;box-shadow:0 3px 0 #8E241C}
+.btn:hover{transform:translateY(-2px);box-shadow:0 5px 0 #8E241C}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn:disabled{opacity:.7;cursor:wait;transform:none}
+.btn.secondary{background:transparent;color:var(--ink);box-shadow:none;border:2px solid var(--ink);padding:14px 28px}
+.btn.secondary:hover{background:var(--ink);color:var(--paper)}
+.price-tag{font-family:'IBM Plex Mono',monospace;font-size:.85rem;color:var(--ink-soft)}
+.price-tag b{font-size:1.15rem;color:var(--ink)}
+
+/* stamp */
+.stamp{position:absolute;top:8px;right:0;transform:rotate(8deg);border:3px solid var(--stamp);color:var(--stamp);font-family:'IBM Plex Mono',monospace;font-weight:600;text-transform:uppercase;letter-spacing:.1em;text-align:center;padding:12px 18px;border-radius:6px;font-size:.8rem;line-height:1.5;opacity:.9;user-select:none}
+.stamp b{font-size:1.05rem;display:block}
+@media(max-width:760px){.stamp{position:static;display:inline-block;margin-top:28px;transform:rotate(-3deg)}}
+
+.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.trust div{font-size:.9rem;color:var(--ink-soft);display:flex;align-items:center;gap:8px}
+.tick{color:var(--ok);font-weight:900}
+
+/* ===== Sections ===== */
+section{padding:56px 0}
+section.alt{background:var(--paper-dark);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-weight:900;font-size:clamp(1.5rem,3.4vw,2.1rem);letter-spacing:-.01em;margin-bottom:10px}
+.section-lead{color:var(--ink-soft);max-width:56ch;margin-bottom:34px}
+
+/* documents grid */
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.doc{background:#fff;border:1px solid var(--line);border-top:4px solid var(--ink);padding:24px 22px;position:relative}
+.doc .mono{font-size:.7rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:10px}
+.doc h3{font-size:1.05rem;font-weight:700;margin-bottom:8px}
+.doc p{font-size:.92rem;color:var(--ink-soft)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px}
+.step .num{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--stamp);font-size:.85rem;letter-spacing:.1em;display:block;margin-bottom:8px}
+.step h3{font-size:1.05rem;margin-bottom:6px}
+.step p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== Form ===== */
+#pedido{padding:64px 0 80px}
+.form-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark)}
+.form-head{border-bottom:2px solid var(--ink);padding:18px 26px;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px}
+.form-head .mono{font-size:.72rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.form-head h2{font-size:1.2rem;margin:0}
+.progress{display:flex;border-bottom:1px solid var(--line)}
+.progress span{flex:1;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;padding:10px 4px;color:var(--muted);border-right:1px solid var(--line)}
+.progress span:last-child{border-right:none}
+.progress span.active{background:var(--ink);color:var(--paper);font-weight:600}
+.progress span.done{color:var(--ok)}
+.fstep{display:none;padding:28px 26px}
+.fstep.visible{display:block;animation:fadein .25s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.fstep.visible{animation:none}.btn:hover{transform:none}}
+.casilla{margin-bottom:20px}
+.casilla label{display:block;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px}
+.casilla label b{color:var(--stamp)}
+.casilla input,.casilla select,.casilla textarea{width:100%;padding:12px 14px;font-family:'Libre Franklin',sans-serif;font-size:1rem;border:1px solid var(--ink);border-radius:2px;background:var(--paper);color:var(--ink)}
+.casilla input:focus,.casilla select:focus,.casilla textarea:focus{outline:3px solid rgba(27,42,74,.25);outline-offset:1px}
+.casilla .hint{font-size:.8rem;color:var(--muted);margin-top:5px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+/* Las dos casillas de la fila comparten las pistas de label / campo / ayuda:
+   si un label salta de línea, los campos siguen alineados */
+.row2 .casilla{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-items:end}
+.row2 .casilla input,.row2 .casilla select{align-self:start}
+@media(max-width:560px){.row2{grid-template-columns:1fr}.row2 .casilla{display:block;grid-row:auto}}
+.fnav{display:flex;justify-content:space-between;gap:12px;padding:0 26px 28px}
+.err{color:var(--stamp);font-size:.85rem;margin:0 26px 14px;display:none}
+.err.show{display:block}
+
+/* summary + pay */
+.summary{background:var(--paper);border:1px dashed var(--ink);padding:18px 20px;margin-bottom:22px;font-size:.92rem}
+.summary dt{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.summary dt:first-child{margin-top:0}
+.summary dd{margin:0;color:var(--ink)}
+.total-line{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);margin-top:16px;padding-top:12px}
+.total-line .amt{font-weight:900;font-size:1.5rem}
+.guarantee{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:var(--ink-soft);margin:18px 0}
+.pay-note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:12px}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:'+';font-weight:400;color:var(--stamp)}
+details[open] summary::after{content:'–'}
+details p{margin-top:10px;color:var(--ink-soft);font-size:.95rem;max-width:60ch}
+
+/* ===== Footer ===== */
+footer{border-top:2px solid var(--ink);padding:26px 0;font-size:.8rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--muted)}
+
+/* ===== Páginas interiores (legal, gracias) ===== */
+.page{padding:56px 0 72px}
+.page .wrap{max-width:720px}
+.page h1{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:8px;max-width:none}
+.page .updated{font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:34px}
+.page h2{font-size:1.2rem;margin:32px 0 10px}
+.page p, .page li{color:var(--ink-soft);font-size:.97rem;margin-bottom:12px}
+.page ul{padding-left:22px;margin-bottom:12px}
+.page .back{margin-top:40px}
+
+/* ===== Guías (blog/cluster de contenidos) ===== */
+.guide .wrap{max-width:760px}
+.breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--ink)}
+.guide h1{max-width:24ch}
+.byline{font-size:.85rem;color:var(--muted);margin-bottom:34px}
+.answer-box{background:#fff;border:1px solid var(--ink);border-left:6px solid var(--stamp);padding:20px 24px;margin:0 0 34px;box-shadow:4px 4px 0 var(--paper-dark)}
+.answer-box p{color:var(--ink);font-size:1.02rem;margin:0}
+.answer-box .mono{display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--stamp);margin-bottom:8px}
+.guide h2{font-size:1.35rem;margin:40px 0 12px}
+.guide h3{font-size:1.05rem;margin:26px 0 8px;color:var(--ink)}
+.guide table{width:100%;border-collapse:collapse;margin:16px 0 20px;font-size:.92rem;background:#fff}
+.guide th,.guide td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;color:var(--ink-soft)}
+.guide th{background:var(--paper-dark);color:var(--ink);font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.guide .table-scroll{overflow-x:auto}
+.guide ol{padding-left:22px;margin-bottom:12px}
+.guide ol li{color:var(--ink-soft);font-size:.97rem;margin-bottom:10px}
+.checklist{list-style:none;padding-left:0!important}
+.checklist li{padding-left:28px;position:relative}
+.checklist li::before{content:'✓';position:absolute;left:0;color:var(--ok);font-weight:900}
+.note-box{background:var(--paper-dark);border:1px dashed var(--ink);padding:16px 20px;margin:20px 0;font-size:.92rem;color:var(--ink-soft)}
+.note-box strong{color:var(--ink)}
+.cta-guide{background:#fff;border:1px solid var(--ink);box-shadow:6px 6px 0 var(--paper-dark);padding:28px 26px;margin:44px 0 10px;text-align:center}
+.cta-guide h2{margin:0 0 8px;font-size:1.25rem}
+.cta-guide p{max-width:48ch;margin:0 auto 18px}
+.cta-guide .mono{display:block;font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:12px}
+.related{margin-top:44px;padding-top:24px;border-top:2px solid var(--ink)}
+.related h2{font-size:1.05rem;margin:0 0 14px}
+.related ul{list-style:none;padding-left:0}
+.related li{margin-bottom:8px}
+.related a{color:var(--ink);font-weight:600}
+
+/* ===== Página de confirmación ===== */
+.confirm-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark);padding:36px 30px;position:relative}
+.confirm-doc .stamp{position:static;display:inline-block;transform:rotate(-3deg);border-color:var(--ok);color:var(--ok);margin-bottom:24px}
+.confirm-doc h1{font-size:1.6rem;margin-bottom:12px;max-width:none}
+.confirm-doc p{color:var(--ink-soft);margin-bottom:14px}
+.confirm-doc .refbox{font-family:'IBM Plex Mono',monospace;background:var(--paper);border:1px dashed var(--ink);padding:12px 16px;margin:18px 0;font-size:.95rem}
+.confirm-doc .actions{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+
+/* ===== Modo del site: valoración (por defecto) vs pago online ===== */
+html.pago-online .solo-valoracion{display:none !important}
+html:not(.pago-online) .solo-pago{display:none !important}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='12' fill='%23C1352B'/%3E%3Ctext x='50' y='68' font-size='52' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3EAF%3C/text%3E%3C/svg%3E">
+
+<!-- SEO: canonical, social y datos estructurados -->
+<link rel="canonical" href="https://www.aduanafacilandorra.com/guias/mudanza-personas-mayores-andorra-espana/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AduanaFácil Andorra">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://www.aduanafacilandorra.com/guias/mudanza-personas-mayores-andorra-espana/">
+<meta property="og:title" content="Mudar a los padres: la mudanza de personas mayores">
+<meta property="og:description" content="La organizan los hijos, pero el expediente es de los padres: su certificado, su franquicia, su pensión y su historial. Representación bien hecha, tres frentes críticos y downsizing con respeto.">
+<meta property="og:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-24">
+<meta property="article:modified_time" content="2026-12-24">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mudar a los padres: la mudanza de personas mayores">
+<meta name="twitter:description" content="La organizan los hijos, pero el expediente es de los padres: su certificado, su franquicia, su pensión y su historial. Representación bien hecha, tres frentes críticos y downsizing con respeto.">
+<meta name="twitter:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://www.aduanafacilandorra.com/guias/mudanza-personas-mayores-andorra-espana/#article",
+   "headline": "Mudar a los padres: la mudanza de personas mayores",
+   "description": "Guía de la mudanza de personas mayores de Andorra a España, pensada para los hijos que la organizan: el principio que ordena todo es que el expediente es del que se muda — el certificado de cambio de residencia, la franquicia de traslado, la pensión y el historial médico van a nombre de los padres, y los hijos gestionan mediante representación bien hecha (autorizaciones firmadas para los trámites que las admiten y, donde haga falta, poder notarial; cada ventanilla fija sus requisitos: confírmalos) sin suplantar la titularidad —; los tres frentes que no admiten improvisación son la pensión (el aviso a la CASS del traslado, el pago transfronterizo amparado por el convenio y la coordinación con el INSS de la guía de jubilación), la sanidad (los formularios de enlace del convenio pedidos antes de salir, el historial e informes, y el alta y centro de salud de la primera semana, como detalla la guía de la CASS a la tarjeta sanitaria) y la medicación crónica (recetas y pautas con margen de meses, y la transición de recetas al médico español cuanto antes); la mudanza física es menor en volumen y mayor en significado — reducir una casa de décadas se hace con tiempo y respeto, decidiendo con los padres y no por ellos, con las salidas de la guía de vaciar el piso, los objetos de valor y documentos viajando en el coche y las ayudas técnicas (cama articulada, silla) como parte del ajuar —; la franquicia funciona igual para un jubilado — la residencia previa sobra y el ajuar reducido cabe de sobra —, el padrón (también en casa del hijo) abre sanidad y servicios sociales, y la valoración de dependencia española, si hace falta, se inicia en los servicios sociales del municipio; divulgación con remisión a cada ventanilla.",
+   "inLanguage": "es",
+   "datePublished": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "image": "https://www.aduanafacilandorra.com/assets/img/og-cover.png",
+   "mainEntityOfPage": "https://www.aduanafacilandorra.com/guias/mudanza-personas-mayores-andorra-espana/",
+   "author": {"@id": "https://www.aduanafacilandorra.com/#organization"},
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.aduanafacilandorra.com/#organization",
+    "name": "AduanaFácil Andorra",
+    "url": "https://www.aduanafacilandorra.com/",
+    "logo": {"@type": "ImageObject", "url": "https://www.aduanafacilandorra.com/assets/img/og-cover.png"}
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.aduanafacilandorra.com/guias/mudanza-personas-mayores-andorra-espana/#breadcrumb",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.aduanafacilandorra.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.aduanafacilandorra.com/guias/"},
+    {"@type": "ListItem", "position": 3, "name": "Mudar a los padres"}
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.aduanafacilandorra.com/guias/mudanza-personas-mayores-andorra-espana/#faq",
+   "inLanguage": "es",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Puedo hacer yo los trámites de la mudanza de mis padres?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Casi todos, pero con la titularidad clara: el expediente es de quien se muda. El certificado de cambio de residencia, la declaración de la franquicia, el inventario, la pensión y el alta sanitaria van a nombre de tus padres — tú organizas, acompañas y gestionas, pero no sustituyes su nombre por el tuyo en ningún papel. Para gestionar en su lugar, cada ventanilla tiene su fórmula: muchos trámites admiten una autorización firmada con copia de los documentos de identidad de ambos; otros — bancarios, notariales, algunos administrativos — piden poder notarial o la presencia del titular al menos una vez. La jugada práctica: otorgar un poder notarial general para trámites mientras tus padres están bien y con las dos manos en Andorra, porque se firma en una mañana y ahorra veinte gestiones después; y preguntar en cada ventanilla, antes de la cita, qué representación aceptan — los requisitos los fija cada organismo: confírmalos. Y una línea roja de respeto: gestionar no es decidir — las decisiones, con ellos."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa con su pensión de la CASS al mudarse a España?",
+     "acceptedAnswer": {"@type": "Answer", "text": "La pensión viaja: el convenio bilateral de seguridad social ampara el pago transfronterizo, así que la pensión andorrana se sigue cobrando residiendo en España — el detalle completo está en nuestra guía de jubilación y pensión. Los movimientos concretos del traslado: avisar a la CASS del cambio de residencia y de la cuenta de cobro (la cuenta española del nuevo día a día, recordando que el cambio bancario tiene su propia transición), pedir los certificados de pensión y de vida laboral antes de salir, y si además hay derecho a pensión española por años cotizados aquí, la coordinación CASS–INSS del convenio hace su trabajo con la solicitud en el país de residencia. Dos recordatorios del nuevo país: las pensiones se declaran en la renta española del nuevo residente — con los certificados de cada pagador, como contamos en la guía de la renta —, y la fe de vida o controles periódicos que pida la CASS se podrán atender desde España: pregunta el procedimiento al avisar del traslado."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se organiza su atención médica y su medicación en el traslado?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Es el frente que se prepara con más antelación, porque una persona mayor suele llegar con tratamientos en curso. Antes de salir: los formularios de enlace del convenio en la CASS (diciendo que se traslada la residencia a España), el historial médico e informes de cada especialista, y las recetas y pautas de toda la medicación crónica con margen de meses — las reglas de cantidad y documentación de nuestra guía de medicamentos. En la primera semana española: padrón, reconocimiento del derecho (por la vía del pensionista del convenio o la de residentes, ante el INSS) y centro de salud con el historial bajo el brazo, para que el nuevo médico de cabecera herede el caso y pase las recetas al sistema español cuanto antes. Si hay situación de dependencia o hace falta apoyo domiciliario, la puerta española son los servicios sociales del municipio, que inician la valoración con sus plazos — empieza ese trámite pronto, porque no es inmediato. Todo el mapa sanitario, en la guía de la CASS a la tarjeta sanitaria."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿La franquicia de la mudanza funciona igual para un jubilado?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Exactamente igual, y suele funcionar mejor que para nadie: la franquicia por traslado de residencia pide residencia previa fuera de la UE de al menos doce meses — que unos padres con décadas de vida andorrana cumplen de sobra — y bienes personales usados del hogar, que es justo lo que viaja. El expediente es el de siempre, a nombre del titular que se muda: certificado de cambio de residencia (la baja consular de quien lleva media vida inscrito, los certificados del comú), inventario valorado — más corto que el de una familia joven, con el valor donde de verdad está: los muebles buenos, la plata, los recuerdos — y declaración. Dos matices propios de esta mudanza: las ayudas técnicas (cama articulada, silla de ruedas, grúa) son parte del ajuar personal y viajan con él, mencionadas en el inventario con naturalidad; y los objetos de valor sentimental y los documentos de toda una vida van en el coche, no en el camión — la tercera lista de siempre, que aquí pesa más que nunca."}
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script defer src="/assets/js/analytics.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/">Aduana<span>Fácil</span> Andorra</a>
+    <div class="right">
+      <div class="mono">Guías · Aduana Andorra–España</div>
+      <a class="navlink" href="/">Inicio</a>
+    </div>
+  </div>
+</div>
+
+<section class="page guide">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Ruta"><a href="/">Inicio</a> › <a href="/guias/">Guías</a> › Mudar a los padres</nav>
+    <h1>Mudar a los padres: la mudanza de personas mayores</h1>
+    <div class="updated">Actualizado · Diciembre 2026</div>
+    <p class="byline">Escrito por el equipo de AduanaFácil Andorra, que prepara expedientes aduaneros Andorra → España para particulares cada semana.</p>
+
+    <div class="answer-box">
+      <span class="mono">Respuesta rápida</span>
+      <p>La organizan los hijos, pero <strong>el expediente es de los padres</strong>: certificado, franquicia, pensión e historial van a su nombre — tú gestionas con <strong>autorización o poder notarial</strong> (fírmalo antes de salir: ahorra veinte gestiones). Tres frentes críticos: <strong>pensión</strong> (aviso a la CASS, pago amparado por el convenio), <strong>sanidad</strong> (formularios y historial antes de salir) y <strong>medicación</strong> con margen de meses. El downsizing, <strong>con ellos, no por ellos</strong>.</p>
+    </div>
+
+    <h2>La mudanza que organizan los hijos</h2>
+    <p>Es una de las mudanzas más frecuentes de esta ruta y la menos contada: los padres que, tras décadas en Andorra, vuelven a España para envejecer cerca de los hijos. La organiza la generación de en medio — entre su trabajo y sus propios niños — y tiene una regla de oro que ordena todo lo demás: <strong>tú llevas la logística; la titularidad y las decisiones son suyas</strong>.</p>
+
+    <h2>La representación: gestionar sin suplantar</h2>
+    <p>Todos los papeles del traslado — el <a href="/guias/certificado-cambio-residencia-mudanza/">certificado de cambio de residencia</a>, la <a href="/guias/franquicia-traslado-residencia/">franquicia</a>, el inventario, las altas españolas — van <strong>a nombre de quien se muda</strong>. Para gestionarlos tú: muchos trámites aceptan <strong>autorización firmada</strong> con los DNI de ambos; otros piden <strong>poder notarial</strong> o la presencia del titular. El movimiento inteligente: <strong>poder notarial general para trámites, firmado antes de salir de Andorra</strong> — una mañana de notario que ahorra veinte ventanillas — y preguntar en cada organismo, antes de la cita, qué representación acepta: cada uno fija la suya, confírmala.</p>
+
+    <h2>Los tres frentes críticos</h2>
+    <div class="table-scroll">
+    <table>
+      <tr><th>Frente</th><th>Antes de salir</th><th>Al llegar</th></tr>
+      <tr><td><strong>Pensión</strong></td><td>Aviso a la CASS del traslado y la cuenta de cobro; certificados de pensión y vida laboral</td><td>Pago transfronterizo amparado por el convenio; coordinación CASS–INSS si hay años españoles — <a href="/guias/jubilacion-pension-cass-mudanza-espana/">guía de jubilación</a></td></tr>
+      <tr><td><strong>Sanidad</strong></td><td>Formularios de enlace del convenio + historial e informes — <a href="/guias/sanidad-cass-tarjeta-sanitaria-espana/">guía de la sanidad</a></td><td>Padrón → INSS → centro de salud <strong>la primera semana</strong>, con el historial bajo el brazo</td></tr>
+      <tr><td><strong>Medicación crónica</strong></td><td>Recetas y pautas con <strong>margen de meses</strong> — <a href="/guias/medicamentos-mudanza-andorra-espana/">guía de medicamentos</a></td><td>Transición de recetas al médico español cuanto antes</td></tr>
+    </table>
+    </div>
+    <p>Y si hay situación de <strong>dependencia</strong> o hace falta apoyo domiciliario: la puerta española son los <strong>servicios sociales del municipio</strong>, que inician la valoración con sus plazos — ese trámite se arranca pronto, porque no es inmediato.</p>
+
+    <h2>La casa de cuarenta años: reducir con respeto</h2>
+    <p>El volumen suele ser menor que el de una familia joven; el significado, mucho mayor. Tres reglas del downsizing que funciona:</p>
+    <ul class="checklist">
+      <li><strong>Con tiempo y con ellos:</strong> las decisiones sobre qué viaja se toman <em>con</em> los padres, habitación a habitación, semanas antes — nunca «ya lo decidimos nosotros». Las salidas de lo que no viaja, en la guía de <a href="/guias/vaciar-piso-andorra-vender-donar/">vaciar el piso</a>.</li>
+      <li><strong>El valor va donde está:</strong> inventario corto pero honesto — los muebles buenos, la plata, los cuadros — y los <strong>objetos sentimentales y documentos de toda una vida en el coche</strong>, no en el camión: la <a href="/guias/lista-negra-camion-mudanza/">tercera lista</a>, que aquí pesa doble.</li>
+      <li><strong>Las ayudas técnicas son ajuar:</strong> cama articulada, silla, grúa — viajan con la mudanza, con su línea en el inventario y desmontadas con fotos como cualquier <a href="/guias/inventariar-muebles-desmontados/">mueble desmontado</a>.</li>
+    </ul>
+
+    <h2>La llegada: padrón primero, también en tu casa</h2>
+    <p>El <a href="/guias/nie-nif-padron-mudanza-espana/">padrón</a> abre sanidad y servicios sociales — y <strong>empadronarse en casa del hijo es perfectamente válido</strong> mientras llega la vivienda definitiva. La franquicia aduanera, por cierto, funciona para un jubilado <strong>igual o mejor que para nadie</strong>: décadas de residencia previa que sobran, ajuar usado de manual y el mismo expediente de siempre — a su nombre, con tus gestiones.</p>
+
+    <div class="note-box">
+      <strong>El consejo que no es administrativo.</strong> Esta mudanza va de personas: un traslado a edad avanzada se vive mejor con un calendario holgado, visitas previas al nuevo entorno y la red médica atada antes del viaje. Los papeles — que para eso estamos — son la parte fácil si se empiezan pronto.
+    </div>
+
+    <div class="cta-guide">
+      <h2>El expediente de tus padres, hecho y coherente</h2>
+      <p>Preparamos el expediente aduanero completo a nombre del titular — inventario valorado, declaración jurada y dosier del transportista — por 49 € cerrados, en 24 horas.</p>
+      <a class="btn" href="/#pedido">Preparar mi expediente · 49 €</a>
+      <span class="mono">Correcciones incluidas si la aduana pide cambios</span>
+    </div>
+
+    <h2>Preguntas frecuentes</h2>
+    <details>
+      <summary>¿Puedo hacer yo los trámites de la mudanza de mis padres?</summary>
+      <p>Casi todos, pero con la titularidad clara: el expediente es de quien se muda. El certificado de cambio de residencia, la declaración de la franquicia, el inventario, la pensión y el alta sanitaria van a nombre de tus padres — tú organizas, acompañas y gestionas, pero no sustituyes su nombre por el tuyo en ningún papel. Para gestionar en su lugar, cada ventanilla tiene su fórmula: muchos trámites admiten una autorización firmada con copia de los documentos de identidad de ambos; otros — bancarios, notariales, algunos administrativos — piden poder notarial o la presencia del titular al menos una vez. La jugada práctica: otorgar un poder notarial general para trámites mientras tus padres están bien y con las dos manos en Andorra, porque se firma en una mañana y ahorra veinte gestiones después; y preguntar en cada ventanilla, antes de la cita, qué representación aceptan — los requisitos los fija cada organismo: confírmalos. Y una línea roja de respeto: gestionar no es decidir — las decisiones, con ellos.</p>
+    </details>
+    <details>
+      <summary>¿Qué pasa con su pensión de la CASS al mudarse a España?</summary>
+      <p>La pensión viaja: el convenio bilateral de seguridad social ampara el pago transfronterizo, así que la pensión andorrana se sigue cobrando residiendo en España — el detalle completo está en nuestra <a href="/guias/jubilacion-pension-cass-mudanza-espana/">guía de jubilación y pensión</a>. Los movimientos concretos del traslado: avisar a la CASS del cambio de residencia y de la cuenta de cobro (la cuenta española del nuevo día a día, recordando que el <a href="/guias/vida-digital-mudanza-andorra-espana/">cambio bancario</a> tiene su propia transición), pedir los certificados de pensión y de vida laboral antes de salir, y si además hay derecho a pensión española por años cotizados aquí, la coordinación CASS–INSS del convenio hace su trabajo con la solicitud en el país de residencia. Dos recordatorios del nuevo país: las pensiones se declaran en la renta española del nuevo residente — con los certificados de cada pagador, como contamos en la <a href="/guias/renta-ano-mudanza-andorra-espana/">guía de la renta</a> —, y la fe de vida o controles periódicos que pida la CASS se podrán atender desde España: pregunta el procedimiento al avisar del traslado.</p>
+    </details>
+    <details>
+      <summary>¿Cómo se organiza su atención médica y su medicación en el traslado?</summary>
+      <p>Es el frente que se prepara con más antelación, porque una persona mayor suele llegar con tratamientos en curso. Antes de salir: los formularios de enlace del convenio en la CASS (diciendo que se traslada la residencia a España), el historial médico e informes de cada especialista, y las recetas y pautas de toda la medicación crónica con margen de meses — las reglas de cantidad y documentación de nuestra <a href="/guias/medicamentos-mudanza-andorra-espana/">guía de medicamentos</a>. En la primera semana española: padrón, reconocimiento del derecho (por la vía del pensionista del convenio o la de residentes, ante el INSS) y centro de salud con el historial bajo el brazo, para que el nuevo médico de cabecera herede el caso y pase las recetas al sistema español cuanto antes. Si hay situación de dependencia o hace falta apoyo domiciliario, la puerta española son los servicios sociales del municipio, que inician la valoración con sus plazos — empieza ese trámite pronto, porque no es inmediato. Todo el mapa sanitario, en la <a href="/guias/sanidad-cass-tarjeta-sanitaria-espana/">guía de la CASS a la tarjeta sanitaria</a>.</p>
+    </details>
+    <details>
+      <summary>¿La franquicia de la mudanza funciona igual para un jubilado?</summary>
+      <p>Exactamente igual, y suele funcionar mejor que para nadie: la <a href="/guias/franquicia-traslado-residencia/">franquicia por traslado de residencia</a> pide residencia previa fuera de la UE de al menos doce meses — que unos padres con décadas de vida andorrana cumplen de sobra — y bienes personales usados del hogar, que es justo lo que viaja. El expediente es el de siempre, a nombre del titular que se muda: <a href="/guias/certificado-cambio-residencia-mudanza/">certificado de cambio de residencia</a> (la baja consular de quien lleva media vida inscrito, los certificados del comú), inventario valorado — más corto que el de una familia joven, con el valor donde de verdad está: los muebles buenos, la plata, los recuerdos — y declaración. Dos matices propios de esta mudanza: las ayudas técnicas (cama articulada, silla de ruedas, grúa) son parte del ajuar personal y viajan con él, mencionadas en el inventario con naturalidad; y los objetos de valor sentimental y los documentos de toda una vida van en el coche, no en el camión — la <a href="/guias/lista-negra-camion-mudanza/">tercera lista</a> de siempre, que aquí pesa más que nunca.</p>
+    </details>
+
+    <div class="related">
+      <h2>Sigue leyendo</h2>
+      <ul>
+        <li><a href="/guias/jubilacion-pension-cass-mudanza-espana/">Jubilación y pensión: el convenio, explicado</a></li>
+        <li><a href="/guias/sanidad-cass-tarjeta-sanitaria-espana/">De la CASS a la tarjeta sanitaria española</a></li>
+        <li><a href="/guias/vaciar-piso-andorra-vender-donar/">Vaciar el piso: vender, donar y reciclar</a></li>
+      </ul>
+    </div>
+
+    <p class="back"><a class="btn secondary" href="/">← Volver al inicio</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 AduanaFácil Andorra · Servicio de preparación documental aduanera. Esta guía es divulgación general: las fórmulas de representación las fija cada organismo, los trámites de pensión y sanidad la CASS, el INSS y el convenio bilateral, y la valoración de dependencia los servicios sociales de cada comunidad — confirma los requisitos de cada ventanilla antes de la cita, y las decisiones personales, siempre con los interesados.</div>
+    <div><a href="/aviso-legal.html">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
