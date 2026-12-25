@@ -109,7 +109,7 @@ buscan los clientes, después la cola larga.
 | 98 | El carné de conducir andorrano en España: el canje, paso a paso | carnet-conducir-andorra-espana | canjear carnet conducir andorrano España | publicado (2026-12-22) |
 | 99 | La sanidad al mudarse: de la CASS a la tarjeta sanitaria española | sanidad-cass-tarjeta-sanitaria-espana | tarjeta sanitaria mudanza Andorra España | publicado (2026-12-23) |
 | 100 | Mudar a los padres: la mudanza de personas mayores | mudanza-personas-mayores-andorra-espana | mudanza personas mayores Andorra España | publicado (2026-12-24) |
-| 101 | ¿Vender el coche en Andorra o matricularlo en España? La cuenta | vender-coche-o-matricular-espana | vender coche andorrano o matricular España | pendiente |
+| 101 | ¿Vender el coche en Andorra o matricularlo en España? La cuenta | vender-coche-o-matricular-espana | vender coche andorrano o matricular España | publicado (2026-12-25) |
 | 102 | El coche de renting o de empresa al mudarse: ni tuyo ni de la franquicia | coche-renting-empresa-mudanza | renting coche empresa mudanza Andorra | pendiente |
 | 103 | El autónomo que cruza: de la CASS al RETA sin perder el hilo | autonomo-cass-reta-mudanza | autónomo CASS RETA mudanza España | pendiente |
 | 104 | Vender tus cosas por Wallapop o Vinted desde Andorra: envíos y aduana | vender-wallapop-vinted-desde-andorra | vender Wallapop desde Andorra envíos | pendiente |
