@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El coche de renting o de empresa al mudarse: ni tuyo ni de la franquicia</title>
+<meta name="description" content="La franquicia de la mudanza ampara tus bienes — y el coche de renting o de empresa no es tuyo: su suerte la decide el contrato y su titular. Qué cláusulas leer antes de avisar (territorio, cancelación, recompra), por qué recomprarlo justo antes de mudarte no lo convierte en ajuar, el terreno delicado del residente español con coche de empresa andorrana, y la salida que suele ganar: cerrar allí, contratar aquí.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet"></noscript>
+<style data-inline="styles.css">
+/* ============================================================
+   AduanaFácil Andorra · Hoja de estilos del site
+   Basada en la estructura de landingaduanamuebles.html (raíz)
+   ============================================================ */
+:root{
+  --paper:#F7F5F0;
+  --paper-dark:#EFECE4;
+  --ink:#1B2A4A;
+  --ink-soft:#3D4A66;
+  --stamp:#C1352B;
+  --line:#D8D4CB;
+  --muted:#62697B;
+  --ok:#2E7D4F;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Libre Franklin',sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;font-size:17px}
+.mono{font-family:'IBM Plex Mono',monospace}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* ===== Top bar ===== */
+.topbar{border-bottom:2px solid var(--ink);background:var(--paper)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.brand{font-weight:900;font-size:1.05rem;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.brand span{color:var(--stamp)}
+.topbar .mono{font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.topbar .right{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.lang{display:flex;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.lang a{color:var(--muted);text-decoration:none}
+.lang a:hover{color:var(--ink);text-decoration:underline}
+.lang .current{color:var(--stamp);font-weight:600}
+.navlink{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--stamp);padding-bottom:2px}
+.navlink:hover{color:var(--stamp)}
+
+/* ===== Hero ===== */
+.hero{padding:64px 0 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stamp);font-weight:600;margin-bottom:18px}
+h1{font-weight:900;font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.08;letter-spacing:-.015em;max-width:15ch}
+.hero p.sub{margin:22px 0 30px;font-size:1.15rem;color:var(--ink-soft);max-width:52ch}
+.hero p.sub strong{color:var(--ink)}
+.cta-row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--stamp);color:#fff;font-weight:700;font-size:1.05rem;padding:16px 34px;border:none;border-radius:4px;cursor:pointer;text-decoration:none;transition:transform .12s ease, box-shadow .12s ease;box-shadow:0 3px 0 #8E241C}
+.btn:hover{transform:translateY(-2px);box-shadow:0 5px 0 #8E241C}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn:disabled{opacity:.7;cursor:wait;transform:none}
+.btn.secondary{background:transparent;color:var(--ink);box-shadow:none;border:2px solid var(--ink);padding:14px 28px}
+.btn.secondary:hover{background:var(--ink);color:var(--paper)}
+.price-tag{font-family:'IBM Plex Mono',monospace;font-size:.85rem;color:var(--ink-soft)}
+.price-tag b{font-size:1.15rem;color:var(--ink)}
+
+/* stamp */
+.stamp{position:absolute;top:8px;right:0;transform:rotate(8deg);border:3px solid var(--stamp);color:var(--stamp);font-family:'IBM Plex Mono',monospace;font-weight:600;text-transform:uppercase;letter-spacing:.1em;text-align:center;padding:12px 18px;border-radius:6px;font-size:.8rem;line-height:1.5;opacity:.9;user-select:none}
+.stamp b{font-size:1.05rem;display:block}
+@media(max-width:760px){.stamp{position:static;display:inline-block;margin-top:28px;transform:rotate(-3deg)}}
+
+.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.trust div{font-size:.9rem;color:var(--ink-soft);display:flex;align-items:center;gap:8px}
+.tick{color:var(--ok);font-weight:900}
+
+/* ===== Sections ===== */
+section{padding:56px 0}
+section.alt{background:var(--paper-dark);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-weight:900;font-size:clamp(1.5rem,3.4vw,2.1rem);letter-spacing:-.01em;margin-bottom:10px}
+.section-lead{color:var(--ink-soft);max-width:56ch;margin-bottom:34px}
+
+/* documents grid */
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.doc{background:#fff;border:1px solid var(--line);border-top:4px solid var(--ink);padding:24px 22px;position:relative}
+.doc .mono{font-size:.7rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:10px}
+.doc h3{font-size:1.05rem;font-weight:700;margin-bottom:8px}
+.doc p{font-size:.92rem;color:var(--ink-soft)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px}
+.step .num{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--stamp);font-size:.85rem;letter-spacing:.1em;display:block;margin-bottom:8px}
+.step h3{font-size:1.05rem;margin-bottom:6px}
+.step p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== Form ===== */
+#pedido{padding:64px 0 80px}
+.form-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark)}
+.form-head{border-bottom:2px solid var(--ink);padding:18px 26px;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px}
+.form-head .mono{font-size:.72rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.form-head h2{font-size:1.2rem;margin:0}
+.progress{display:flex;border-bottom:1px solid var(--line)}
+.progress span{flex:1;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;padding:10px 4px;color:var(--muted);border-right:1px solid var(--line)}
+.progress span:last-child{border-right:none}
+.progress span.active{background:var(--ink);color:var(--paper);font-weight:600}
+.progress span.done{color:var(--ok)}
+.fstep{display:none;padding:28px 26px}
+.fstep.visible{display:block;animation:fadein .25s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.fstep.visible{animation:none}.btn:hover{transform:none}}
+.casilla{margin-bottom:20px}
+.casilla label{display:block;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px}
+.casilla label b{color:var(--stamp)}
+.casilla input,.casilla select,.casilla textarea{width:100%;padding:12px 14px;font-family:'Libre Franklin',sans-serif;font-size:1rem;border:1px solid var(--ink);border-radius:2px;background:var(--paper);color:var(--ink)}
+.casilla input:focus,.casilla select:focus,.casilla textarea:focus{outline:3px solid rgba(27,42,74,.25);outline-offset:1px}
+.casilla .hint{font-size:.8rem;color:var(--muted);margin-top:5px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+/* Las dos casillas de la fila comparten las pistas de label / campo / ayuda:
+   si un label salta de línea, los campos siguen alineados */
+.row2 .casilla{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-items:end}
+.row2 .casilla input,.row2 .casilla select{align-self:start}
+@media(max-width:560px){.row2{grid-template-columns:1fr}.row2 .casilla{display:block;grid-row:auto}}
+.fnav{display:flex;justify-content:space-between;gap:12px;padding:0 26px 28px}
+.err{color:var(--stamp);font-size:.85rem;margin:0 26px 14px;display:none}
+.err.show{display:block}
+
+/* summary + pay */
+.summary{background:var(--paper);border:1px dashed var(--ink);padding:18px 20px;margin-bottom:22px;font-size:.92rem}
+.summary dt{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.summary dt:first-child{margin-top:0}
+.summary dd{margin:0;color:var(--ink)}
+.total-line{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);margin-top:16px;padding-top:12px}
+.total-line .amt{font-weight:900;font-size:1.5rem}
+.guarantee{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:var(--ink-soft);margin:18px 0}
+.pay-note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:12px}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:'+';font-weight:400;color:var(--stamp)}
+details[open] summary::after{content:'–'}
+details p{margin-top:10px;color:var(--ink-soft);font-size:.95rem;max-width:60ch}
+
+/* ===== Footer ===== */
+footer{border-top:2px solid var(--ink);padding:26px 0;font-size:.8rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--muted)}
+
+/* ===== Páginas interiores (legal, gracias) ===== */
+.page{padding:56px 0 72px}
+.page .wrap{max-width:720px}
+.page h1{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:8px;max-width:none}
+.page .updated{font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:34px}
+.page h2{font-size:1.2rem;margin:32px 0 10px}
+.page p, .page li{color:var(--ink-soft);font-size:.97rem;margin-bottom:12px}
+.page ul{padding-left:22px;margin-bottom:12px}
+.page .back{margin-top:40px}
+
+/* ===== Guías (blog/cluster de contenidos) ===== */
+.guide .wrap{max-width:760px}
+.breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--ink)}
+.guide h1{max-width:24ch}
+.byline{font-size:.85rem;color:var(--muted);margin-bottom:34px}
+.answer-box{background:#fff;border:1px solid var(--ink);border-left:6px solid var(--stamp);padding:20px 24px;margin:0 0 34px;box-shadow:4px 4px 0 var(--paper-dark)}
+.answer-box p{color:var(--ink);font-size:1.02rem;margin:0}
+.answer-box .mono{display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--stamp);margin-bottom:8px}
+.guide h2{font-size:1.35rem;margin:40px 0 12px}
+.guide h3{font-size:1.05rem;margin:26px 0 8px;color:var(--ink)}
+.guide table{width:100%;border-collapse:collapse;margin:16px 0 20px;font-size:.92rem;background:#fff}
+.guide th,.guide td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;color:var(--ink-soft)}
+.guide th{background:var(--paper-dark);color:var(--ink);font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.guide .table-scroll{overflow-x:auto}
+.guide ol{padding-left:22px;margin-bottom:12px}
+.guide ol li{color:var(--ink-soft);font-size:.97rem;margin-bottom:10px}
+.checklist{list-style:none;padding-left:0!important}
+.checklist li{padding-left:28px;position:relative}
+.checklist li::before{content:'✓';position:absolute;left:0;color:var(--ok);font-weight:900}
+.note-box{background:var(--paper-dark);border:1px dashed var(--ink);padding:16px 20px;margin:20px 0;font-size:.92rem;color:var(--ink-soft)}
+.note-box strong{color:var(--ink)}
+.cta-guide{background:#fff;border:1px solid var(--ink);box-shadow:6px 6px 0 var(--paper-dark);padding:28px 26px;margin:44px 0 10px;text-align:center}
+.cta-guide h2{margin:0 0 8px;font-size:1.25rem}
+.cta-guide p{max-width:48ch;margin:0 auto 18px}
+.cta-guide .mono{display:block;font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:12px}
+.related{margin-top:44px;padding-top:24px;border-top:2px solid var(--ink)}
+.related h2{font-size:1.05rem;margin:0 0 14px}
+.related ul{list-style:none;padding-left:0}
+.related li{margin-bottom:8px}
+.related a{color:var(--ink);font-weight:600}
+
+/* ===== Página de confirmación ===== */
+.confirm-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark);padding:36px 30px;position:relative}
+.confirm-doc .stamp{position:static;display:inline-block;transform:rotate(-3deg);border-color:var(--ok);color:var(--ok);margin-bottom:24px}
+.confirm-doc h1{font-size:1.6rem;margin-bottom:12px;max-width:none}
+.confirm-doc p{color:var(--ink-soft);margin-bottom:14px}
+.confirm-doc .refbox{font-family:'IBM Plex Mono',monospace;background:var(--paper);border:1px dashed var(--ink);padding:12px 16px;margin:18px 0;font-size:.95rem}
+.confirm-doc .actions{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+
+/* ===== Modo del site: valoración (por defecto) vs pago online ===== */
+html.pago-online .solo-valoracion{display:none !important}
+html:not(.pago-online) .solo-pago{display:none !important}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='12' fill='%23C1352B'/%3E%3Ctext x='50' y='68' font-size='52' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3EAF%3C/text%3E%3C/svg%3E">
+
+<!-- SEO: canonical, social y datos estructurados -->
+<link rel="canonical" href="https://www.aduanafacilandorra.com/guias/coche-renting-empresa-mudanza/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AduanaFácil Andorra">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://www.aduanafacilandorra.com/guias/coche-renting-empresa-mudanza/">
+<meta property="og:title" content="El coche de renting o de empresa al mudarse: ni tuyo ni de la franquicia">
+<meta property="og:description" content="El coche que no es tuyo no entra en tu franquicia: manda el contrato. Las cláusulas que leer, la trampa de la recompra exprés y la salida que suele ganar: cerrar allí, contratar aquí.">
+<meta property="og:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-26">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="El coche de renting o de empresa al mudarse: ni tuyo ni de la franquicia">
+<meta name="twitter:description" content="El coche que no es tuyo no entra en tu franquicia: manda el contrato. Las cláusulas que leer, la trampa de la recompra exprés y la salida que suele ganar: cerrar allí, contratar aquí.">
+<meta name="twitter:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://www.aduanafacilandorra.com/guias/coche-renting-empresa-mudanza/#article",
+   "headline": "El coche de renting o de empresa al mudarse: ni tuyo ni de la franquicia",
+   "description": "Guía del vehículo que no es propiedad de quien se muda — renting personal, leasing, coche de empresa — en el traslado Andorra → España: la franquicia por cambio de residencia ampara los bienes propios del hogar, y un coche cuyo titular es la empresa de renting o el empleador no entra en tu expediente ni puede matricularse por tu exención, así que su suerte la deciden el contrato y su titular; el orden correcto es leer antes de avisar — las cláusulas de territorio y de traslado de residencia, las condiciones y penalizaciones de la cancelación anticipada, la opción de compra si existe y la letra del seguro, cuya territorialidad y cuyo tomador no pueden quedarse en un país mientras el conductor vive en otro — y avisar antes de mudarse, porque el titular es parte de la decisión; las salidas típicas: devolver el vehículo al cerrar la etapa andorrana (documentando su estado con fotos y acta de entrega) y contratar renting o compra en España, que es la ruta limpia que suele ganar; recomprarlo si la opción existe, sabiendo que la recompra exprés no lo convierte en ajuar — un coche recién adquirido no cumple el uso previo de la franquicia y entraría por matriculación ordinaria con sus impuestos: esa cuenta se hace antes —; o, en el caso del empleado que sigue trabajando para la empresa andorrana, explorar los supuestos en que un residente puede usar un vehículo de empresa extranjero, que existen pero son terreno delicado con condiciones y documentación estrictas: confírmalos con la empresa, su asesoría y las autoridades antes de rodar así; todo en cualitativo, porque aquí mandan contratos privados.",
+   "inLanguage": "es",
+   "datePublished": "2026-12-26",
+   "dateModified": "2026-12-26",
+   "image": "https://www.aduanafacilandorra.com/assets/img/og-cover.png",
+   "mainEntityOfPage": "https://www.aduanafacilandorra.com/guias/coche-renting-empresa-mudanza/",
+   "author": {"@id": "https://www.aduanafacilandorra.com/#organization"},
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.aduanafacilandorra.com/#organization",
+    "name": "AduanaFácil Andorra",
+    "url": "https://www.aduanafacilandorra.com/",
+    "logo": {"@type": "ImageObject", "url": "https://www.aduanafacilandorra.com/assets/img/og-cover.png"}
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.aduanafacilandorra.com/guias/coche-renting-empresa-mudanza/#breadcrumb",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.aduanafacilandorra.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.aduanafacilandorra.com/guias/"},
+    {"@type": "ListItem", "position": 3, "name": "El coche de renting o de empresa"}
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.aduanafacilandorra.com/guias/coche-renting-empresa-mudanza/#faq",
+   "inLanguage": "es",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿El coche de renting entra en la franquicia de mi mudanza?",
+     "acceptedAnswer": {"@type": "Answer", "text": "No, por una razón previa a cualquier tecnicismo: no es tuyo. La franquicia por traslado de residencia ampara los bienes propios del hogar que se muda — con sus condiciones de uso previo y su compromiso de no transmisión —, y un vehículo cuyo titular es la empresa de renting (o tu empleador) no puede figurar en tu expediente ni matricularse en España mediante tu exención: no tienes ningún derecho real que trasladar, solo un contrato de uso. Eso no significa que el coche no pueda acompañarte de ninguna manera — significa que su suerte la deciden el contrato y su titular, no la aduana de tu mudanza. Por eso esta guía va de leer contratos y avisar a tiempo, no de inventarios: el renting es un capítulo del cierre administrativo de tu etapa andorrana, pariente de dar de baja los suministros, no un bulto del camión. Tu expediente aduanero, mientras tanto, viaja igual de completo sin él."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo seguir usando en España el coche de mi empresa andorrana?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Es el terreno más delicado de esta guía, y la respuesta honesta es: a veces, con condiciones, y nunca por inercia. La regla general española mira con lupa al residente que circula habitualmente con un vehículo de matrícula extranjera; existen supuestos admitidos para empleados que usan vehículos de empresa extranjeros — pensados para situaciones como la del trabajador de una empresa establecida en otro país, con condiciones sobre el uso, su carácter y la documentación que debe viajar en el coche —, pero sus requisitos exactos son estrictos y su apreciación corresponde a las autoridades: confírmalos con tu empresa, su asesoría fiscal y, en su caso, la AEAT y la DGT antes de rodar así ni una semana. Lo que no funciona es el «ya veremos»: un residente español parado en un control con un coche de empresa andorrana y sin el papel que explique el supuesto está en la conversación más incómoda de esta ruta. Si sigues trabajando para la empresa, plantéalo con ella antes de la mudanza — la solución puede ser el supuesto documentado, o puede ser tan simple como cambiar el coche al renting español del grupo."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Me conviene ejercer la opción de compra del renting antes de mudarme?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Solo si quieres ese coche de verdad y con la cuenta hecha — porque la recompra exprés tiene una trampa que conviene ver venir: comprarlo te convierte en propietario, pero no convierte al coche en ajuar de la franquicia. Las exenciones del traslado piden un uso previo del vehículo como propietario en origen, y un coche adquirido semanas antes de la mudanza no lo cumple: entraría en España por la vía ordinaria, con sus impuestos de matriculación según emisiones y el resto del circuito. Así que la cuenta real de la recompra es: precio de la opción, más los impuestos y trámites de una matriculación ordinaria española, comparado con devolver el coche y comprar o alquilar en España el equivalente. Hay casos en que sale — un coche excelente con opción de compra ventajosa — y muchos en que no. Lo que nunca sale es hacerlo sin números: pide a la financiera la liquidación exacta de la opción, a una gestoría la estimación de matricular ese modelo, y decide con la hoja delante — la misma disciplina de la cuenta del coche propio."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasos sigo con el contrato de renting al organizar la mudanza?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Tres movimientos, en este orden. Primero, leer antes de avisar: localiza en tu contrato las cláusulas de territorio (dónde puede circular y residir el vehículo — muchas limitan el traslado de residencia del conductor), las condiciones de cancelación anticipada y sus penalizaciones, la opción de compra si existe, y la letra del seguro que acompaña al renting, cuya cobertura también tiene geografía. Segundo, avisar con antelación al titular — la empresa de renting o tu empleador —, porque es parte de la decisión y porque las salidas buenas (una cancelación negociada, un traspaso, el cambio a un contrato español del mismo grupo) necesitan semanas, no días. Y tercero, documentar la devolución como documentas todo en una mudanza: fotos del vehículo por dentro y por fuera el día de la entrega, kilometraje, acta o albarán firmado — el estado del coche devuelto es la discusión clásica de los cierres de renting, y tu carpeta de la mudanza tiene sitio para una página más. El calendario ideal: contrato leído al decidir la mudanza, aviso con el preaviso que pida la letra, y entrega documentada en las últimas semanas andorranas."}
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script defer src="/assets/js/analytics.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/">Aduana<span>Fácil</span> Andorra</a>
+    <div class="right">
+      <div class="mono">Guías · Aduana Andorra–España</div>
+      <a class="navlink" href="/">Inicio</a>
+    </div>
+  </div>
+</div>
+
+<section class="page guide">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Ruta"><a href="/">Inicio</a> › <a href="/guias/">Guías</a> › El coche de renting o de empresa</nav>
+    <h1>El coche de renting o de empresa al mudarse: ni tuyo ni de la franquicia</h1>
+    <div class="updated">Actualizado · Diciembre 2026</div>
+    <p class="byline">Escrito por el equipo de AduanaFácil Andorra, que prepara expedientes aduaneros Andorra → España para particulares cada semana.</p>
+
+    <div class="answer-box">
+      <span class="mono">Respuesta rápida</span>
+      <p>La franquicia ampara <strong>tus</strong> bienes — y el coche de renting o de empresa <strong>no es tuyo</strong>: su suerte la deciden <strong>el contrato y su titular</strong>. Orden correcto: <strong>leer</strong> (territorio, cancelación, opción de compra), <strong>avisar</strong> con semanas y <strong>documentar</strong> la devolución. La recompra exprés <strong>no lo convierte en ajuar</strong>, y el residente con coche de empresa extranjero es terreno con condiciones: <strong>confírmalo antes de rodar</strong>. La salida que suele ganar: cerrar allí, contratar aquí.</p>
+    </div>
+
+    <h2>El coche que no está en tu inventario</h2>
+    <p>Las guías del <a href="/guias/llevar-coche-andorra-espana/">coche</a> y de <a href="/guias/vender-coche-o-matricular-espana/">la cuenta</a> dan por hecho algo que cada vez es menos obvio: que el coche es tuyo. El renting personal, el leasing y el coche de empresa viven fuera de ese supuesto — y por tanto <strong>fuera de tu expediente de mudanza</strong>: la franquicia por traslado ampara bienes propios del hogar, y aquí no hay propiedad sino contrato. La consecuencia práctica: este capítulo no se resuelve en la aduana — se resuelve <strong>leyendo un contrato y hablando con su titular</strong>, como las bajas de suministros del <a href="/guias/checklist-salir-de-andorra/">checklist de salida</a>.</p>
+
+    <h2>Primero, leer: las cuatro cláusulas</h2>
+    <ul class="checklist">
+      <li><strong>Territorio y residencia:</strong> dónde puede circular el vehículo y qué dice el contrato si el conductor <strong>traslada su residencia</strong> — muchas letras lo limitan expresamente.</li>
+      <li><strong>Cancelación anticipada:</strong> condiciones, preavisos y penalizaciones — el dato que decide la negociación.</li>
+      <li><strong>Opción de compra</strong>, si existe: su precio de liquidación exacto, pedido a la financiera.</li>
+      <li><strong>El seguro del renting:</strong> su cobertura también tiene geografía y su tomador no puede quedarse en un país mientras el conductor vive en otro — la misma lógica de la <a href="/guias/seguro-hogar-mudanza-andorra-espana/">guía de seguros</a>.</li>
+    </ul>
+
+    <h2>Las tres salidas</h2>
+    <div class="table-scroll">
+    <table>
+      <tr><th>Salida</th><th>Cuándo gana</th><th>El matiz</th></tr>
+      <tr><td><strong>Devolver y contratar en España</strong></td><td>Casi siempre: es la ruta limpia</td><td>Entrega <strong>documentada</strong> — fotos, kilometraje, acta firmada: el estado del coche es la discusión clásica del cierre</td></tr>
+      <tr><td><strong>Ejercer la opción de compra</strong></td><td>Coche excelente + opción ventajosa</td><td>La recompra exprés <strong>no lo hace ajuar</strong>: sin uso previo como propietario, entra por matriculación <strong>ordinaria</strong> con sus impuestos — cuenta completa antes de firmar</td></tr>
+      <tr><td><strong>Seguir con el coche de empresa</strong></td><td>Solo si el supuesto está <strong>documentado</strong></td><td>El residente con matrícula extranjera de empresa tiene supuestos admitidos <strong>con condiciones estrictas</strong>: confírmalos con empresa, asesoría y autoridades — nunca por inercia</td></tr>
+    </table>
+    </div>
+
+    <h2>El caso delicado: residente español, coche de empresa andorrana</h2>
+    <p>Si tras la mudanza sigues trabajando para tu empresa andorrana — el escenario de la <a href="/guias/mudanza-teletrabajo-material-profesional/">guía del teletrabajo</a> —, la tentación es seguir con su coche. Cuidado: la regla general mira con lupa al <strong>residente que circula habitualmente con matrícula extranjera</strong>, y aunque existen supuestos admitidos para vehículos de empresa extranjeros, llevan <strong>condiciones y documentación estrictas</strong> que deben viajar en el coche. Plantéalo con la empresa <strong>antes</strong> de la mudanza: la respuesta buena puede ser el supuesto bien documentado — o algo tan simple como pasarte al renting español del grupo. Lo que no existe es el «ya veremos»: ese control de la Farga es la conversación más incómoda de esta ruta.</p>
+
+    <h2>El calendario del cierre</h2>
+    <p>Contrato leído <strong>al decidir la mudanza</strong>; aviso al titular con el preaviso que pida la letra (las salidas buenas necesitan semanas); entrega <strong>documentada</strong> en las últimas semanas andorranas — y el coche español nuevo, de renting o de compra, esperando al otro lado para que la vida no se detenga. Mientras tanto, tu expediente de mudanza viaja completo sin él: el renting es cierre administrativo, no bulto del camión.</p>
+
+    <div class="note-box">
+      <strong>Aquí mandan contratos privados.</strong> Cada renting, leasing y política de empresa tiene su letra, y los supuestos del vehículo de empresa extranjero, sus condiciones oficiales — esta guía es el mapa de preguntas, no las respuestas de tu contrato: léelo, pregunta al titular y confirma los supuestos con las autoridades antes de decidir.
+    </div>
+
+    <div class="cta-guide">
+      <h2>Tu expediente de mudanza, completo y sin cabos sueltos</h2>
+      <p>Preparamos tu expediente aduanero — inventario valorado, declaración jurada y dosier del transportista — mientras cierras los contratos. Por 49 € cerrados, en 24 horas.</p>
+      <a class="btn" href="/#pedido">Preparar mi expediente · 49 €</a>
+      <span class="mono">Correcciones incluidas si la aduana pide cambios</span>
+    </div>
+
+    <h2>Preguntas frecuentes</h2>
+    <details>
+      <summary>¿El coche de renting entra en la franquicia de mi mudanza?</summary>
+      <p>No, por una razón previa a cualquier tecnicismo: no es tuyo. La <a href="/guias/franquicia-traslado-residencia/">franquicia por traslado de residencia</a> ampara los bienes propios del hogar que se muda — con sus condiciones de uso previo y su compromiso de no transmisión —, y un vehículo cuyo titular es la empresa de renting (o tu empleador) no puede figurar en tu expediente ni matricularse en España mediante tu exención: no tienes ningún derecho real que trasladar, solo un contrato de uso. Eso no significa que el coche no pueda acompañarte de ninguna manera — significa que su suerte la deciden el contrato y su titular, no la aduana de tu mudanza. Por eso esta guía va de leer contratos y avisar a tiempo, no de inventarios: el renting es un capítulo del cierre administrativo de tu etapa andorrana, pariente de dar de baja los suministros, no un bulto del camión. Tu expediente aduanero, mientras tanto, viaja igual de completo sin él.</p>
+    </details>
+    <details>
+      <summary>¿Puedo seguir usando en España el coche de mi empresa andorrana?</summary>
+      <p>Es el terreno más delicado de esta guía, y la respuesta honesta es: a veces, con condiciones, y nunca por inercia. La regla general española mira con lupa al residente que circula habitualmente con un vehículo de matrícula extranjera; existen supuestos admitidos para empleados que usan vehículos de empresa extranjeros — pensados para situaciones como la del trabajador de una empresa establecida en otro país, con condiciones sobre el uso, su carácter y la documentación que debe viajar en el coche —, pero sus requisitos exactos son estrictos y su apreciación corresponde a las autoridades: confírmalos con tu empresa, su asesoría fiscal y, en su caso, la AEAT y la DGT antes de rodar así ni una semana. Lo que no funciona es el «ya veremos»: un residente español parado en un control con un coche de empresa andorrana y sin el papel que explique el supuesto está en la conversación más incómoda de esta ruta. Si sigues trabajando para la empresa, plantéalo con ella antes de la mudanza — la solución puede ser el supuesto documentado, o puede ser tan simple como cambiar el coche al renting español del grupo.</p>
+    </details>
+    <details>
+      <summary>¿Me conviene ejercer la opción de compra del renting antes de mudarme?</summary>
+      <p>Solo si quieres ese coche de verdad y con la cuenta hecha — porque la recompra exprés tiene una trampa que conviene ver venir: comprarlo te convierte en propietario, pero no convierte al coche en ajuar de la franquicia. Las exenciones del traslado piden un uso previo del vehículo como propietario en origen, y un coche adquirido semanas antes de la mudanza no lo cumple: entraría en España por la vía ordinaria, con sus impuestos de matriculación según emisiones y el resto del circuito. Así que la cuenta real de la recompra es: precio de la opción, más los impuestos y trámites de una matriculación ordinaria española, comparado con devolver el coche y comprar o alquilar en España el equivalente. Hay casos en que sale — un coche excelente con opción de compra ventajosa — y muchos en que no. Lo que nunca sale es hacerlo sin números: pide a la financiera la liquidación exacta de la opción, a una gestoría la estimación de matricular ese modelo, y decide con la hoja delante — la misma disciplina de la <a href="/guias/vender-coche-o-matricular-espana/">cuenta del coche propio</a>.</p>
+    </details>
+    <details>
+      <summary>¿Qué pasos sigo con el contrato de renting al organizar la mudanza?</summary>
+      <p>Tres movimientos, en este orden. Primero, leer antes de avisar: localiza en tu contrato las cláusulas de territorio (dónde puede circular y residir el vehículo — muchas limitan el traslado de residencia del conductor), las condiciones de cancelación anticipada y sus penalizaciones, la opción de compra si existe, y la letra del seguro que acompaña al renting, cuya cobertura también tiene geografía. Segundo, avisar con antelación al titular — la empresa de renting o tu empleador —, porque es parte de la decisión y porque las salidas buenas (una cancelación negociada, un traspaso, el cambio a un contrato español del mismo grupo) necesitan semanas, no días. Y tercero, documentar la devolución como documentas todo en una mudanza: fotos del vehículo por dentro y por fuera el día de la entrega, kilometraje, acta o albarán firmado — el estado del coche devuelto es la discusión clásica de los cierres de renting, y tu carpeta de la mudanza tiene sitio para una página más. El calendario ideal: contrato leído al decidir la mudanza, aviso con el preaviso que pida la letra, y entrega documentada en las últimas semanas andorranas.</p>
+    </details>
+
+    <div class="related">
+      <h2>Sigue leyendo</h2>
+      <ul>
+        <li><a href="/guias/vender-coche-o-matricular-espana/">El coche propio: ¿vender o matricular?</a></li>
+        <li><a href="/guias/llevar-coche-andorra-espana/">Llevar el coche: el circuito completo</a></li>
+        <li><a href="/guias/mudanza-teletrabajo-material-profesional/">Teletrabajo: seguir trabajando para Andorra</a></li>
+      </ul>
+    </div>
+
+    <p class="back"><a class="btn secondary" href="/">← Volver al inicio</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 AduanaFácil Andorra · Servicio de preparación documental aduanera. Esta guía es divulgación general: las condiciones del renting, leasing o vehículo de empresa las fija cada contrato y su titular, y los supuestos de uso de vehículos de empresa extranjeros por residentes, la normativa vigente y las autoridades (AEAT, DGT) — lee tu contrato y confirma tu supuesto antes de decidir o de circular.</div>
+    <div><a href="/aviso-legal.html">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
