@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El autónomo que cruza: de la CASS al RETA sin perder el hilo</title>
+<meta name="description" content="El autónomo que se muda de Andorra a España cruza con tres mochilas: la administrativa (baja del comerç y la CASS, alta censal y RETA con una fecha de corte limpia), la aduanera (el equipo portátil viaja en tu expediente personal; los bienes de inversión, por el traslado de actividad con sus condiciones) y la de las cotizaciones — que no se traspasan: se suman al jubilarte por el convenio. El orden de los trámites, la transición de la facturación y los errores del cambio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet"></noscript>
+<style data-inline="styles.css">
+/* ============================================================
+   AduanaFácil Andorra · Hoja de estilos del site
+   Basada en la estructura de landingaduanamuebles.html (raíz)
+   ============================================================ */
+:root{
+  --paper:#F7F5F0;
+  --paper-dark:#EFECE4;
+  --ink:#1B2A4A;
+  --ink-soft:#3D4A66;
+  --stamp:#C1352B;
+  --line:#D8D4CB;
+  --muted:#62697B;
+  --ok:#2E7D4F;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Libre Franklin',sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;font-size:17px}
+.mono{font-family:'IBM Plex Mono',monospace}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* ===== Top bar ===== */
+.topbar{border-bottom:2px solid var(--ink);background:var(--paper)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.brand{font-weight:900;font-size:1.05rem;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.brand span{color:var(--stamp)}
+.topbar .mono{font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.topbar .right{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.lang{display:flex;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.lang a{color:var(--muted);text-decoration:none}
+.lang a:hover{color:var(--ink);text-decoration:underline}
+.lang .current{color:var(--stamp);font-weight:600}
+.navlink{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--stamp);padding-bottom:2px}
+.navlink:hover{color:var(--stamp)}
+
+/* ===== Hero ===== */
+.hero{padding:64px 0 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stamp);font-weight:600;margin-bottom:18px}
+h1{font-weight:900;font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.08;letter-spacing:-.015em;max-width:15ch}
+.hero p.sub{margin:22px 0 30px;font-size:1.15rem;color:var(--ink-soft);max-width:52ch}
+.hero p.sub strong{color:var(--ink)}
+.cta-row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--stamp);color:#fff;font-weight:700;font-size:1.05rem;padding:16px 34px;border:none;border-radius:4px;cursor:pointer;text-decoration:none;transition:transform .12s ease, box-shadow .12s ease;box-shadow:0 3px 0 #8E241C}
+.btn:hover{transform:translateY(-2px);box-shadow:0 5px 0 #8E241C}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn:disabled{opacity:.7;cursor:wait;transform:none}
+.btn.secondary{background:transparent;color:var(--ink);box-shadow:none;border:2px solid var(--ink);padding:14px 28px}
+.btn.secondary:hover{background:var(--ink);color:var(--paper)}
+.price-tag{font-family:'IBM Plex Mono',monospace;font-size:.85rem;color:var(--ink-soft)}
+.price-tag b{font-size:1.15rem;color:var(--ink)}
+
+/* stamp */
+.stamp{position:absolute;top:8px;right:0;transform:rotate(8deg);border:3px solid var(--stamp);color:var(--stamp);font-family:'IBM Plex Mono',monospace;font-weight:600;text-transform:uppercase;letter-spacing:.1em;text-align:center;padding:12px 18px;border-radius:6px;font-size:.8rem;line-height:1.5;opacity:.9;user-select:none}
+.stamp b{font-size:1.05rem;display:block}
+@media(max-width:760px){.stamp{position:static;display:inline-block;margin-top:28px;transform:rotate(-3deg)}}
+
+.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.trust div{font-size:.9rem;color:var(--ink-soft);display:flex;align-items:center;gap:8px}
+.tick{color:var(--ok);font-weight:900}
+
+/* ===== Sections ===== */
+section{padding:56px 0}
+section.alt{background:var(--paper-dark);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-weight:900;font-size:clamp(1.5rem,3.4vw,2.1rem);letter-spacing:-.01em;margin-bottom:10px}
+.section-lead{color:var(--ink-soft);max-width:56ch;margin-bottom:34px}
+
+/* documents grid */
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.doc{background:#fff;border:1px solid var(--line);border-top:4px solid var(--ink);padding:24px 22px;position:relative}
+.doc .mono{font-size:.7rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:10px}
+.doc h3{font-size:1.05rem;font-weight:700;margin-bottom:8px}
+.doc p{font-size:.92rem;color:var(--ink-soft)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px}
+.step .num{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--stamp);font-size:.85rem;letter-spacing:.1em;display:block;margin-bottom:8px}
+.step h3{font-size:1.05rem;margin-bottom:6px}
+.step p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== Form ===== */
+#pedido{padding:64px 0 80px}
+.form-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark)}
+.form-head{border-bottom:2px solid var(--ink);padding:18px 26px;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px}
+.form-head .mono{font-size:.72rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.form-head h2{font-size:1.2rem;margin:0}
+.progress{display:flex;border-bottom:1px solid var(--line)}
+.progress span{flex:1;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;padding:10px 4px;color:var(--muted);border-right:1px solid var(--line)}
+.progress span:last-child{border-right:none}
+.progress span.active{background:var(--ink);color:var(--paper);font-weight:600}
+.progress span.done{color:var(--ok)}
+.fstep{display:none;padding:28px 26px}
+.fstep.visible{display:block;animation:fadein .25s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.fstep.visible{animation:none}.btn:hover{transform:none}}
+.casilla{margin-bottom:20px}
+.casilla label{display:block;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px}
+.casilla label b{color:var(--stamp)}
+.casilla input,.casilla select,.casilla textarea{width:100%;padding:12px 14px;font-family:'Libre Franklin',sans-serif;font-size:1rem;border:1px solid var(--ink);border-radius:2px;background:var(--paper);color:var(--ink)}
+.casilla input:focus,.casilla select:focus,.casilla textarea:focus{outline:3px solid rgba(27,42,74,.25);outline-offset:1px}
+.casilla .hint{font-size:.8rem;color:var(--muted);margin-top:5px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+/* Las dos casillas de la fila comparten las pistas de label / campo / ayuda:
+   si un label salta de línea, los campos siguen alineados */
+.row2 .casilla{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-items:end}
+.row2 .casilla input,.row2 .casilla select{align-self:start}
+@media(max-width:560px){.row2{grid-template-columns:1fr}.row2 .casilla{display:block;grid-row:auto}}
+.fnav{display:flex;justify-content:space-between;gap:12px;padding:0 26px 28px}
+.err{color:var(--stamp);font-size:.85rem;margin:0 26px 14px;display:none}
+.err.show{display:block}
+
+/* summary + pay */
+.summary{background:var(--paper);border:1px dashed var(--ink);padding:18px 20px;margin-bottom:22px;font-size:.92rem}
+.summary dt{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.summary dt:first-child{margin-top:0}
+.summary dd{margin:0;color:var(--ink)}
+.total-line{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);margin-top:16px;padding-top:12px}
+.total-line .amt{font-weight:900;font-size:1.5rem}
+.guarantee{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:var(--ink-soft);margin:18px 0}
+.pay-note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:12px}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:'+';font-weight:400;color:var(--stamp)}
+details[open] summary::after{content:'–'}
+details p{margin-top:10px;color:var(--ink-soft);font-size:.95rem;max-width:60ch}
+
+/* ===== Footer ===== */
+footer{border-top:2px solid var(--ink);padding:26px 0;font-size:.8rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--muted)}
+
+/* ===== Páginas interiores (legal, gracias) ===== */
+.page{padding:56px 0 72px}
+.page .wrap{max-width:720px}
+.page h1{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:8px;max-width:none}
+.page .updated{font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:34px}
+.page h2{font-size:1.2rem;margin:32px 0 10px}
+.page p, .page li{color:var(--ink-soft);font-size:.97rem;margin-bottom:12px}
+.page ul{padding-left:22px;margin-bottom:12px}
+.page .back{margin-top:40px}
+
+/* ===== Guías (blog/cluster de contenidos) ===== */
+.guide .wrap{max-width:760px}
+.breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--ink)}
+.guide h1{max-width:24ch}
+.byline{font-size:.85rem;color:var(--muted);margin-bottom:34px}
+.answer-box{background:#fff;border:1px solid var(--ink);border-left:6px solid var(--stamp);padding:20px 24px;margin:0 0 34px;box-shadow:4px 4px 0 var(--paper-dark)}
+.answer-box p{color:var(--ink);font-size:1.02rem;margin:0}
+.answer-box .mono{display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--stamp);margin-bottom:8px}
+.guide h2{font-size:1.35rem;margin:40px 0 12px}
+.guide h3{font-size:1.05rem;margin:26px 0 8px;color:var(--ink)}
+.guide table{width:100%;border-collapse:collapse;margin:16px 0 20px;font-size:.92rem;background:#fff}
+.guide th,.guide td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;color:var(--ink-soft)}
+.guide th{background:var(--paper-dark);color:var(--ink);font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.guide .table-scroll{overflow-x:auto}
+.guide ol{padding-left:22px;margin-bottom:12px}
+.guide ol li{color:var(--ink-soft);font-size:.97rem;margin-bottom:10px}
+.checklist{list-style:none;padding-left:0!important}
+.checklist li{padding-left:28px;position:relative}
+.checklist li::before{content:'✓';position:absolute;left:0;color:var(--ok);font-weight:900}
+.note-box{background:var(--paper-dark);border:1px dashed var(--ink);padding:16px 20px;margin:20px 0;font-size:.92rem;color:var(--ink-soft)}
+.note-box strong{color:var(--ink)}
+.cta-guide{background:#fff;border:1px solid var(--ink);box-shadow:6px 6px 0 var(--paper-dark);padding:28px 26px;margin:44px 0 10px;text-align:center}
+.cta-guide h2{margin:0 0 8px;font-size:1.25rem}
+.cta-guide p{max-width:48ch;margin:0 auto 18px}
+.cta-guide .mono{display:block;font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:12px}
+.related{margin-top:44px;padding-top:24px;border-top:2px solid var(--ink)}
+.related h2{font-size:1.05rem;margin:0 0 14px}
+.related ul{list-style:none;padding-left:0}
+.related li{margin-bottom:8px}
+.related a{color:var(--ink);font-weight:600}
+
+/* ===== Página de confirmación ===== */
+.confirm-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark);padding:36px 30px;position:relative}
+.confirm-doc .stamp{position:static;display:inline-block;transform:rotate(-3deg);border-color:var(--ok);color:var(--ok);margin-bottom:24px}
+.confirm-doc h1{font-size:1.6rem;margin-bottom:12px;max-width:none}
+.confirm-doc p{color:var(--ink-soft);margin-bottom:14px}
+.confirm-doc .refbox{font-family:'IBM Plex Mono',monospace;background:var(--paper);border:1px dashed var(--ink);padding:12px 16px;margin:18px 0;font-size:.95rem}
+.confirm-doc .actions{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+
+/* ===== Modo del site: valoración (por defecto) vs pago online ===== */
+html.pago-online .solo-valoracion{display:none !important}
+html:not(.pago-online) .solo-pago{display:none !important}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='12' fill='%23C1352B'/%3E%3Ctext x='50' y='68' font-size='52' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3EAF%3C/text%3E%3C/svg%3E">
+
+<!-- SEO: canonical, social y datos estructurados -->
+<link rel="canonical" href="https://www.aduanafacilandorra.com/guias/autonomo-cass-reta-mudanza/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AduanaFácil Andorra">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://www.aduanafacilandorra.com/guias/autonomo-cass-reta-mudanza/">
+<meta property="og:title" content="El autónomo que cruza: de la CASS al RETA sin perder el hilo">
+<meta property="og:description" content="Baja del comerç y la CASS, alta censal y RETA con fecha de corte limpia; el equipo portátil en tu expediente y los bienes de inversión por el traslado de actividad; las cotizaciones se suman al jubilarte.">
+<meta property="og:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-27">
+<meta property="article:modified_time" content="2026-12-27">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="El autónomo que cruza: de la CASS al RETA sin perder el hilo">
+<meta name="twitter:description" content="Baja del comerç y la CASS, alta censal y RETA con fecha de corte limpia; el equipo portátil en tu expediente y los bienes de inversión por el traslado de actividad; las cotizaciones se suman al jubilarte.">
+<meta name="twitter:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://www.aduanafacilandorra.com/guias/autonomo-cass-reta-mudanza/#article",
+   "headline": "El autónomo que cruza: de la CASS al RETA sin perder el hilo",
+   "description": "Guía del trabajador por cuenta propia que traslada su vida y su actividad de Andorra a España: el cambio tiene tres planos que conviene no mezclar — el administrativo, con la baja ordenada de la etapa andorrana (el comerç o la societat ante las autoridades del Principat y la baja de cotización en la CASS, con los certificados cosechados antes de salir: vida laboral, certificados de cotización y de pensión futura) y el alta española en espejo (el alta censal en la AEAT y el alta en el RETA de la Seguridad Social, con las bonificaciones de inicio de actividad que estén vigentes: consúltalas), coordinadas con el asesor en una fecha de corte limpia que no deje ni huecos de cobertura ni dobles cotizaciones; el aduanero, donde el equipo profesional portátil del autónomo viaja dentro del expediente personal de la mudanza como detalla la guía del teletrabajo, y los bienes de inversión serios — maquinaria, mobiliario del local — pueden acogerse al régimen del traslado de actividad, con sus condiciones de cese definitivo en origen, continuidad en una actividad similar y no cesión durante los doce meses posteriores, como desarrolla la guía del negocio y el stock; y el de las cotizaciones, donde la regla que tranquiliza es la del convenio bilateral: los años de CASS no se traspasan ni se pierden — se totalizan con los españoles al jubilarte, sumando periodos sin solaparse, con cada sistema pagando su parte —; la transición de la facturación (facturar desde quien esté de alta, el cambio del IGI andorrano al IVA español, el aviso a los clientes con el nuevo NIF y cuenta) se diseña con el asesor fiscal de los dos lados; divulgación, no asesoramiento.",
+   "inLanguage": "es",
+   "datePublished": "2026-12-27",
+   "dateModified": "2026-12-27",
+   "image": "https://www.aduanafacilandorra.com/assets/img/og-cover.png",
+   "mainEntityOfPage": "https://www.aduanafacilandorra.com/guias/autonomo-cass-reta-mudanza/",
+   "author": {"@id": "https://www.aduanafacilandorra.com/#organization"},
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.aduanafacilandorra.com/#organization",
+    "name": "AduanaFácil Andorra",
+    "url": "https://www.aduanafacilandorra.com/",
+    "logo": {"@type": "ImageObject", "url": "https://www.aduanafacilandorra.com/assets/img/og-cover.png"}
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.aduanafacilandorra.com/guias/autonomo-cass-reta-mudanza/#breadcrumb",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.aduanafacilandorra.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.aduanafacilandorra.com/guias/"},
+    {"@type": "ListItem", "position": 3, "name": "El autónomo que cruza"}
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.aduanafacilandorra.com/guias/autonomo-cass-reta-mudanza/#faq",
+   "inLanguage": "es",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Mis años de autónomo en la CASS cuentan para la pensión española?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Cuentan, pero no como la gente imagina: no existe un «traspaso» de cotizaciones de la CASS a la Seguridad Social — tus años andorranos no se mueven a España al mudarte, ni falta que hace. Lo que existe es la totalización del convenio bilateral: al llegar la jubilación, los periodos cotizados en los dos países se suman (sin solaparse) para comprobar si alcanzas los requisitos de cada sistema, y después cada uno paga su parte proporcional — la CASS por tus años andorranos, el INSS por los españoles —, con la mecánica completa que desgrana nuestra guía de jubilación. La consecuencia práctica para el autónomo que cruza a mitad de carrera es puramente documental: antes de salir, cosecha en la CASS tu vida laboral y los certificados de cotización como autónomo — los papeles que dentro de veinte años sostendrán tu parte andorrana de la pensión se piden mucho mejor hoy, siendo cotizante reciente, que entonces. Y una advertencia heredada de esa guía: ojo con rescatar cotizaciones al salir, porque puede borrar periodos — pregunta antes de tocar nada."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo traerme el equipo y la maquinaria del negocio sin pagar impuestos?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Depende del tamaño del equipo, y hay dos carriles. El material profesional portátil — el ordenador, las herramientas de mano, la cámara, el instrumental que cabe en cajas — viaja con normalidad dentro de tu expediente personal de mudanza, como parte de tus bienes, con la lógica que detalla la guía del teletrabajo y el material profesional. Los bienes de inversión serios — maquinaria, mobiliario del local, equipamiento pesado — tienen su propio régimen: el traslado de actividad, que permite importarlos con franquicia cuando cesas definitivamente la actividad en origen y la continúas en una actividad similar en España, con condiciones que incluyen no ceder esos bienes durante los doce meses posteriores al despacho — el detalle, en nuestra guía de la mudanza del negocio y el stock. Lo que no ampara ningún carril es el stock comercial para revender, que va por su tratamiento ordinario. La frontera práctica entre carriles la marca el sentido común y la conversación previa con la aduana o tu agente: el fotógrafo con dos cámaras es expediente personal; el taller con torno es traslado de actividad."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo coordino la baja andorrana y el alta española sin huecos ni dobles?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Con una fecha de corte elegida a conciencia y los trámites de los dos lados apuntando a ella. Del lado andorrano: la baja de tu comerç o societat ante las autoridades del Principat y la baja de cotización en la CASS, con sus certificados pedidos antes de salir. Del lado español: el alta censal en la AEAT (el clásico modelo de inicio de actividad) y el alta en el RETA de la Seguridad Social — preguntando por las bonificaciones de inicio que estén vigentes, que las hay y cambian: consúltalas al tramitar. Los dos errores simétricos que la fecha de corte evita: el hueco (semanas sin cobertura ni cotización en ningún sistema, malas para la salud y para la pensión) y el doble (cotizar en ambos por descoordinación, dinero tirado salvo supuestos muy concretos). La herramienta es un asesor que vea los dos lados — o uno en cada país hablándose — y un calendario: la fecha de corte se decide con el traslado de residencia delante, idealmente con el corte limpio de año que contamos en la guía de mudarse en enero."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa con mis facturas y mis clientes durante la transición?",
+     "acceptedAnswer": {"@type": "Answer", "text": "La regla madre es simple: factura quien está de alta — hasta la fecha de corte, tu actividad andorrana con sus facturas andorranas (con su IGI cuando toque); desde ella, tu alta española con facturas españolas (con su IVA y tu nuevo NIF). Lo que no funciona es la zona gris: facturar «desde Andorra» trabajos hechos siendo ya residente y autónomo español, o al revés, crea exactamente el tipo de incoherencia que después duele en la renta del año del cambio. La gestión de clientes es más prosaica y conviene hacerla bien: aviso con antelación del cambio de datos fiscales — nuevo NIF, nueva cuenta bancaria española, nueva dirección —, fecha a partir de la cual facturas desde España, y para los clientes andorranos que conserves, la nueva realidad: ahora les factura un proveedor español, con lo que eso implique en sus propios papeles. Los contratos en curso que cruzan la fecha de corte — un proyecto a caballo — se cierran o se novan con asesoramiento, no por inercia. El diseño fino de todo esto es trabajo del asesor fiscal: esta guía te da el mapa y las preguntas."}
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script defer src="/assets/js/analytics.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/">Aduana<span>Fácil</span> Andorra</a>
+    <div class="right">
+      <div class="mono">Guías · Aduana Andorra–España</div>
+      <a class="navlink" href="/">Inicio</a>
+    </div>
+  </div>
+</div>
+
+<section class="page guide">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Ruta"><a href="/">Inicio</a> › <a href="/guias/">Guías</a> › El autónomo que cruza</nav>
+    <h1>El autónomo que cruza: de la CASS al RETA sin perder el hilo</h1>
+    <div class="updated">Actualizado · Diciembre 2026</div>
+    <p class="byline">Escrito por el equipo de AduanaFácil Andorra, que prepara expedientes aduaneros Andorra → España para particulares cada semana.</p>
+
+    <div class="answer-box">
+      <span class="mono">Respuesta rápida</span>
+      <p>Tres planos: <strong>administrativo</strong> — baja del comerç y la CASS, alta censal y <strong>RETA</strong>, con una <strong>fecha de corte limpia</strong> (ni huecos ni dobles) —; <strong>aduanero</strong> — el equipo portátil viaja en tu expediente personal, los bienes de inversión por el <strong>traslado de actividad</strong> —; y <strong>cotizaciones</strong>: los años CASS <strong>no se traspasan, se suman al jubilarte</strong> por el convenio. Factura siempre <strong>quien está de alta</strong>.</p>
+    </div>
+
+    <h2>Tres mochilas, un cruce</h2>
+    <p>El autónomo que se muda carga más que nadie: a la mudanza de su casa suma la de su actividad. La buena noticia es que los tres planos del cambio — el administrativo, el aduanero y el de las cotizaciones — ya tienen sus piezas contadas en este blog; esta guía las ordena en un solo itinerario, con las preguntas que llevar al asesor.</p>
+
+    <h2>Plano 1 · El administrativo: la fecha de corte</h2>
+    <div class="table-scroll">
+    <table>
+      <tr><th>Lado andorrano (baja)</th><th>Lado español (alta)</th></tr>
+      <tr><td>Baja del <strong>comerç o la societat</strong> ante las autoridades del Principat</td><td><strong>Alta censal</strong> en la AEAT (el modelo de inicio de actividad)</td></tr>
+      <tr><td>Baja de cotización en la <strong>CASS</strong></td><td>Alta en el <strong>RETA</strong> — preguntando por las <strong>bonificaciones de inicio vigentes</strong>: consúltalas</td></tr>
+      <tr><td>Certificados cosechados <strong>antes de salir</strong>: vida laboral, cotizaciones</td><td>Con el <a href="/guias/nie-nif-padron-mudanza-espana/">NIE/NIF y padrón</a> ya resueltos</td></tr>
+    </table>
+    </div>
+    <p>Todo apunta a una <strong>fecha de corte elegida a conciencia</strong> — que evita los dos errores simétricos: el <strong>hueco</strong> (semanas sin cobertura ni cotización) y el <strong>doble</strong> (cotizar en ambos por descoordinación). Idealmente, con el corte limpio de calendario de la guía de <a href="/guias/mudarse-enero-ano-fiscal/">mudarse en enero</a>.</p>
+
+    <h2>Plano 2 · El aduanero: dos carriles para el equipo</h2>
+    <ul class="checklist">
+      <li><strong>El portátil del profesional</strong> — ordenador, herramientas de mano, cámara, instrumental en cajas —: viaja en tu <strong>expediente personal</strong> de mudanza, como detalla la guía del <a href="/guias/mudanza-teletrabajo-material-profesional/">teletrabajo y el material profesional</a>.</li>
+      <li><strong>Los bienes de inversión serios</strong> — maquinaria, mobiliario del local —: el régimen del <strong>traslado de actividad</strong>, con cese definitivo en origen, continuidad en actividad similar y <strong>no cesión en 12 meses</strong> — el detalle, en la guía del <a href="/guias/mudanza-negocio-stock-comercial/">negocio y el stock</a>.</li>
+      <li><strong>El stock para revender</strong>: ningún carril de franquicia — tratamiento ordinario, también en esa guía.</li>
+    </ul>
+
+    <h2>Plano 3 · Las cotizaciones: se suman, no se traspasan</h2>
+    <p>La pregunta estrella tiene respuesta tranquilizadora: tus años de CASS <strong>no se pierden ni necesitan moverse</strong> — el convenio bilateral los <strong>totaliza</strong> con los españoles al jubilarte, sumando periodos sin solaparse y pagando cada sistema su parte, como desgrana la <a href="/guias/jubilacion-pension-cass-mudanza-espana/">guía de jubilación</a>. Tu única tarea hoy es documental: <strong>vida laboral y certificados de cotización de la CASS antes de salir</strong> — y mucho cuidado con rescatar cotizaciones al cerrar, que puede borrar periodos: pregunta antes de tocar nada.</p>
+
+    <h2>La facturación: quien está de alta, factura</h2>
+    <p>Hasta la fecha de corte, facturas andorranas (con su IGI); desde ella, españolas (con su IVA y tu nuevo NIF). La zona gris — facturar «desde Andorra» siendo ya autónomo español, o al revés — crea las incoherencias que luego duelen en la <a href="/guias/renta-ano-mudanza-andorra-espana/">renta del año del cambio</a>. Con los clientes, prosa operativa: <strong>aviso con antelación</strong> del cambio de datos (NIF, cuenta española, dirección), fecha de efecto, y para los clientes andorranos que conserves, su nueva realidad de proveedor español. Los proyectos a caballo de la fecha se cierran o se novan <strong>con asesoramiento</strong>.</p>
+
+    <div class="note-box">
+      <strong>El equipo correcto.</strong> Esta transición se diseña con un asesor que vea los dos lados — o uno por país, hablándose. Esta guía es el mapa y las preguntas; las respuestas de tu caso (fechas, bonificaciones, contratos en curso) son suyas. Y si tu plan no es cerrar sino seguir sirviendo a Andorra desde España, tu guía es la del <a href="/guias/mudanza-teletrabajo-material-profesional/">teletrabajo</a>.
+    </div>
+
+    <div class="cta-guide">
+      <h2>El expediente de tu mudanza — casa y herramientas</h2>
+      <p>Preparamos tu expediente aduanero con el material profesional bien encuadrado — inventario valorado, declaración jurada y dosier del transportista — por 49 € cerrados, en 24 horas.</p>
+      <a class="btn" href="/#pedido">Preparar mi expediente · 49 €</a>
+      <span class="mono">Correcciones incluidas si la aduana pide cambios</span>
+    </div>
+
+    <h2>Preguntas frecuentes</h2>
+    <details>
+      <summary>¿Mis años de autónomo en la CASS cuentan para la pensión española?</summary>
+      <p>Cuentan, pero no como la gente imagina: no existe un «traspaso» de cotizaciones de la CASS a la Seguridad Social — tus años andorranos no se mueven a España al mudarte, ni falta que hace. Lo que existe es la totalización del convenio bilateral: al llegar la jubilación, los periodos cotizados en los dos países se suman (sin solaparse) para comprobar si alcanzas los requisitos de cada sistema, y después cada uno paga su parte proporcional — la CASS por tus años andorranos, el INSS por los españoles —, con la mecánica completa que desgrana nuestra <a href="/guias/jubilacion-pension-cass-mudanza-espana/">guía de jubilación</a>. La consecuencia práctica para el autónomo que cruza a mitad de carrera es puramente documental: antes de salir, cosecha en la CASS tu vida laboral y los certificados de cotización como autónomo — los papeles que dentro de veinte años sostendrán tu parte andorrana de la pensión se piden mucho mejor hoy, siendo cotizante reciente, que entonces. Y una advertencia heredada de esa guía: ojo con rescatar cotizaciones al salir, porque puede borrar periodos — pregunta antes de tocar nada.</p>
+    </details>
+    <details>
+      <summary>¿Puedo traerme el equipo y la maquinaria del negocio sin pagar impuestos?</summary>
+      <p>Depende del tamaño del equipo, y hay dos carriles. El material profesional portátil — el ordenador, las herramientas de mano, la cámara, el instrumental que cabe en cajas — viaja con normalidad dentro de tu expediente personal de mudanza, como parte de tus bienes, con la lógica que detalla la <a href="/guias/mudanza-teletrabajo-material-profesional/">guía del teletrabajo y el material profesional</a>. Los bienes de inversión serios — maquinaria, mobiliario del local, equipamiento pesado — tienen su propio régimen: el traslado de actividad, que permite importarlos con franquicia cuando cesas definitivamente la actividad en origen y la continúas en una actividad similar en España, con condiciones que incluyen no ceder esos bienes durante los doce meses posteriores al despacho — el detalle, en nuestra <a href="/guias/mudanza-negocio-stock-comercial/">guía de la mudanza del negocio y el stock</a>. Lo que no ampara ningún carril es el stock comercial para revender, que va por su tratamiento ordinario. La frontera práctica entre carriles la marca el sentido común y la conversación previa con la aduana o tu agente: el fotógrafo con dos cámaras es expediente personal; el taller con torno es traslado de actividad.</p>
+    </details>
+    <details>
+      <summary>¿Cómo coordino la baja andorrana y el alta española sin huecos ni dobles?</summary>
+      <p>Con una fecha de corte elegida a conciencia y los trámites de los dos lados apuntando a ella. Del lado andorrano: la baja de tu comerç o societat ante las autoridades del Principat y la baja de cotización en la CASS, con sus certificados pedidos antes de salir. Del lado español: el alta censal en la AEAT (el clásico modelo de inicio de actividad) y el alta en el RETA de la Seguridad Social — preguntando por las bonificaciones de inicio que estén vigentes, que las hay y cambian: consúltalas al tramitar. Los dos errores simétricos que la fecha de corte evita: el hueco (semanas sin cobertura ni cotización en ningún sistema, malas para la salud y para la pensión) y el doble (cotizar en ambos por descoordinación, dinero tirado salvo supuestos muy concretos). La herramienta es un asesor que vea los dos lados — o uno en cada país hablándose — y un calendario: la fecha de corte se decide con el traslado de residencia delante, idealmente con el corte limpio de año que contamos en la <a href="/guias/mudarse-enero-ano-fiscal/">guía de mudarse en enero</a>.</p>
+    </details>
+    <details>
+      <summary>¿Qué pasa con mis facturas y mis clientes durante la transición?</summary>
+      <p>La regla madre es simple: factura quien está de alta — hasta la fecha de corte, tu actividad andorrana con sus facturas andorranas (con su IGI cuando toque); desde ella, tu alta española con facturas españolas (con su IVA y tu nuevo NIF). Lo que no funciona es la zona gris: facturar «desde Andorra» trabajos hechos siendo ya residente y autónomo español, o al revés, crea exactamente el tipo de incoherencia que después duele en la <a href="/guias/renta-ano-mudanza-andorra-espana/">renta del año del cambio</a>. La gestión de clientes es más prosaica y conviene hacerla bien: aviso con antelación del cambio de datos fiscales — nuevo NIF, nueva cuenta bancaria española, nueva dirección —, fecha a partir de la cual facturas desde España, y para los clientes andorranos que conserves, la nueva realidad: ahora les factura un proveedor español, con lo que eso implique en sus propios papeles. Los contratos en curso que cruzan la fecha de corte — un proyecto a caballo — se cierran o se novan con asesoramiento, no por inercia. El diseño fino de todo esto es trabajo del asesor fiscal: esta guía te da el mapa y las preguntas.</p>
+    </details>
+
+    <div class="related">
+      <h2>Sigue leyendo</h2>
+      <ul>
+        <li><a href="/guias/mudanza-negocio-stock-comercial/">La mudanza del negocio: equipo y stock</a></li>
+        <li><a href="/guias/mudanza-teletrabajo-material-profesional/">Teletrabajo y material profesional</a></li>
+        <li><a href="/guias/jubilacion-pension-cass-mudanza-espana/">Jubilación: la totalización del convenio</a></li>
+      </ul>
+    </div>
+
+    <p class="back"><a class="btn secondary" href="/">← Volver al inicio</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 AduanaFácil Andorra · Servicio de preparación documental aduanera. Esta guía es divulgación general y no constituye asesoramiento fiscal ni laboral: los trámites de baja y alta, las bonificaciones del RETA, el régimen del traslado de actividad y la coordinación de cotizaciones los fijan las normativas andorrana y española vigentes — diseña tu transición con un asesor que vea los dos lados.</div>
+    <div><a href="/aviso-legal.html">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
