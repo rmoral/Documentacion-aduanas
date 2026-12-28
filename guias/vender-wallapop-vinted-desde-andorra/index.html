@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vender tus cosas por Wallapop o Vinted desde Andorra: envíos y aduana</title>
+<meta name="description" content="Las plataformas de segunda mano y sus envíos integrados están pensados para operar dentro de España y la UE — y Andorra queda fuera del circuito: tu paquete hacia un comprador español es una exportación que llega con IVA y cargos por artículo, capaces de matar la venta. Las cuatro salidas reales: el mercado local andorrano, la entrega en mano puntual, esperar a la mudanza — y la honestidad en el anuncio cuando el envío cruza.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=optional" rel="stylesheet"></noscript>
+<style data-inline="styles.css">
+/* ============================================================
+   AduanaFácil Andorra · Hoja de estilos del site
+   Basada en la estructura de landingaduanamuebles.html (raíz)
+   ============================================================ */
+:root{
+  --paper:#F7F5F0;
+  --paper-dark:#EFECE4;
+  --ink:#1B2A4A;
+  --ink-soft:#3D4A66;
+  --stamp:#C1352B;
+  --line:#D8D4CB;
+  --muted:#62697B;
+  --ok:#2E7D4F;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Libre Franklin',sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;font-size:17px}
+.mono{font-family:'IBM Plex Mono',monospace}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* ===== Top bar ===== */
+.topbar{border-bottom:2px solid var(--ink);background:var(--paper)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.brand{font-weight:900;font-size:1.05rem;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.brand span{color:var(--stamp)}
+.topbar .mono{font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.topbar .right{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.lang{display:flex;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.lang a{color:var(--muted);text-decoration:none}
+.lang a:hover{color:var(--ink);text-decoration:underline}
+.lang .current{color:var(--stamp);font-weight:600}
+.navlink{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--stamp);padding-bottom:2px}
+.navlink:hover{color:var(--stamp)}
+
+/* ===== Hero ===== */
+.hero{padding:64px 0 56px;position:relative;overflow:hidden}
+.hero .wrap{position:relative}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stamp);font-weight:600;margin-bottom:18px}
+h1{font-weight:900;font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.08;letter-spacing:-.015em;max-width:15ch}
+.hero p.sub{margin:22px 0 30px;font-size:1.15rem;color:var(--ink-soft);max-width:52ch}
+.hero p.sub strong{color:var(--ink)}
+.cta-row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--stamp);color:#fff;font-weight:700;font-size:1.05rem;padding:16px 34px;border:none;border-radius:4px;cursor:pointer;text-decoration:none;transition:transform .12s ease, box-shadow .12s ease;box-shadow:0 3px 0 #8E241C}
+.btn:hover{transform:translateY(-2px);box-shadow:0 5px 0 #8E241C}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.btn:disabled{opacity:.7;cursor:wait;transform:none}
+.btn.secondary{background:transparent;color:var(--ink);box-shadow:none;border:2px solid var(--ink);padding:14px 28px}
+.btn.secondary:hover{background:var(--ink);color:var(--paper)}
+.price-tag{font-family:'IBM Plex Mono',monospace;font-size:.85rem;color:var(--ink-soft)}
+.price-tag b{font-size:1.15rem;color:var(--ink)}
+
+/* stamp */
+.stamp{position:absolute;top:8px;right:0;transform:rotate(8deg);border:3px solid var(--stamp);color:var(--stamp);font-family:'IBM Plex Mono',monospace;font-weight:600;text-transform:uppercase;letter-spacing:.1em;text-align:center;padding:12px 18px;border-radius:6px;font-size:.8rem;line-height:1.5;opacity:.9;user-select:none}
+.stamp b{font-size:1.05rem;display:block}
+@media(max-width:760px){.stamp{position:static;display:inline-block;margin-top:28px;transform:rotate(-3deg)}}
+
+.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.trust div{font-size:.9rem;color:var(--ink-soft);display:flex;align-items:center;gap:8px}
+.tick{color:var(--ok);font-weight:900}
+
+/* ===== Sections ===== */
+section{padding:56px 0}
+section.alt{background:var(--paper-dark);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-weight:900;font-size:clamp(1.5rem,3.4vw,2.1rem);letter-spacing:-.01em;margin-bottom:10px}
+.section-lead{color:var(--ink-soft);max-width:56ch;margin-bottom:34px}
+
+/* documents grid */
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.doc{background:#fff;border:1px solid var(--line);border-top:4px solid var(--ink);padding:24px 22px;position:relative}
+.doc .mono{font-size:.7rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:10px}
+.doc h3{font-size:1.05rem;font-weight:700;margin-bottom:8px}
+.doc p{font-size:.92rem;color:var(--ink-soft)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px}
+.step .num{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--stamp);font-size:.85rem;letter-spacing:.1em;display:block;margin-bottom:8px}
+.step h3{font-size:1.05rem;margin-bottom:6px}
+.step p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== Form ===== */
+#pedido{padding:64px 0 80px}
+.form-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark)}
+.form-head{border-bottom:2px solid var(--ink);padding:18px 26px;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px}
+.form-head .mono{font-size:.72rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.form-head h2{font-size:1.2rem;margin:0}
+.progress{display:flex;border-bottom:1px solid var(--line)}
+.progress span{flex:1;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;padding:10px 4px;color:var(--muted);border-right:1px solid var(--line)}
+.progress span:last-child{border-right:none}
+.progress span.active{background:var(--ink);color:var(--paper);font-weight:600}
+.progress span.done{color:var(--ok)}
+.fstep{display:none;padding:28px 26px}
+.fstep.visible{display:block;animation:fadein .25s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.fstep.visible{animation:none}.btn:hover{transform:none}}
+.casilla{margin-bottom:20px}
+.casilla label{display:block;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px}
+.casilla label b{color:var(--stamp)}
+.casilla input,.casilla select,.casilla textarea{width:100%;padding:12px 14px;font-family:'Libre Franklin',sans-serif;font-size:1rem;border:1px solid var(--ink);border-radius:2px;background:var(--paper);color:var(--ink)}
+.casilla input:focus,.casilla select:focus,.casilla textarea:focus{outline:3px solid rgba(27,42,74,.25);outline-offset:1px}
+.casilla .hint{font-size:.8rem;color:var(--muted);margin-top:5px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+/* Las dos casillas de la fila comparten las pistas de label / campo / ayuda:
+   si un label salta de línea, los campos siguen alineados */
+.row2 .casilla{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-items:end}
+.row2 .casilla input,.row2 .casilla select{align-self:start}
+@media(max-width:560px){.row2{grid-template-columns:1fr}.row2 .casilla{display:block;grid-row:auto}}
+.fnav{display:flex;justify-content:space-between;gap:12px;padding:0 26px 28px}
+.err{color:var(--stamp);font-size:.85rem;margin:0 26px 14px;display:none}
+.err.show{display:block}
+
+/* summary + pay */
+.summary{background:var(--paper);border:1px dashed var(--ink);padding:18px 20px;margin-bottom:22px;font-size:.92rem}
+.summary dt{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.summary dt:first-child{margin-top:0}
+.summary dd{margin:0;color:var(--ink)}
+.total-line{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);margin-top:16px;padding-top:12px}
+.total-line .amt{font-weight:900;font-size:1.5rem}
+.guarantee{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:var(--ink-soft);margin:18px 0}
+.pay-note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:12px}
+
+/* FAQ */
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:'+';font-weight:400;color:var(--stamp)}
+details[open] summary::after{content:'–'}
+details p{margin-top:10px;color:var(--ink-soft);font-size:.95rem;max-width:60ch}
+
+/* ===== Footer ===== */
+footer{border-top:2px solid var(--ink);padding:26px 0;font-size:.8rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--muted)}
+
+/* ===== Páginas interiores (legal, gracias) ===== */
+.page{padding:56px 0 72px}
+.page .wrap{max-width:720px}
+.page h1{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:8px;max-width:none}
+.page .updated{font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:34px}
+.page h2{font-size:1.2rem;margin:32px 0 10px}
+.page p, .page li{color:var(--ink-soft);font-size:.97rem;margin-bottom:12px}
+.page ul{padding-left:22px;margin-bottom:12px}
+.page .back{margin-top:40px}
+
+/* ===== Guías (blog/cluster de contenidos) ===== */
+.guide .wrap{max-width:760px}
+.breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--ink)}
+.guide h1{max-width:24ch}
+.byline{font-size:.85rem;color:var(--muted);margin-bottom:34px}
+.answer-box{background:#fff;border:1px solid var(--ink);border-left:6px solid var(--stamp);padding:20px 24px;margin:0 0 34px;box-shadow:4px 4px 0 var(--paper-dark)}
+.answer-box p{color:var(--ink);font-size:1.02rem;margin:0}
+.answer-box .mono{display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--stamp);margin-bottom:8px}
+.guide h2{font-size:1.35rem;margin:40px 0 12px}
+.guide h3{font-size:1.05rem;margin:26px 0 8px;color:var(--ink)}
+.guide table{width:100%;border-collapse:collapse;margin:16px 0 20px;font-size:.92rem;background:#fff}
+.guide th,.guide td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;color:var(--ink-soft)}
+.guide th{background:var(--paper-dark);color:var(--ink);font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.guide .table-scroll{overflow-x:auto}
+.guide ol{padding-left:22px;margin-bottom:12px}
+.guide ol li{color:var(--ink-soft);font-size:.97rem;margin-bottom:10px}
+.checklist{list-style:none;padding-left:0!important}
+.checklist li{padding-left:28px;position:relative}
+.checklist li::before{content:'✓';position:absolute;left:0;color:var(--ok);font-weight:900}
+.note-box{background:var(--paper-dark);border:1px dashed var(--ink);padding:16px 20px;margin:20px 0;font-size:.92rem;color:var(--ink-soft)}
+.note-box strong{color:var(--ink)}
+.cta-guide{background:#fff;border:1px solid var(--ink);box-shadow:6px 6px 0 var(--paper-dark);padding:28px 26px;margin:44px 0 10px;text-align:center}
+.cta-guide h2{margin:0 0 8px;font-size:1.25rem}
+.cta-guide p{max-width:48ch;margin:0 auto 18px}
+.cta-guide .mono{display:block;font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:12px}
+.related{margin-top:44px;padding-top:24px;border-top:2px solid var(--ink)}
+.related h2{font-size:1.05rem;margin:0 0 14px}
+.related ul{list-style:none;padding-left:0}
+.related li{margin-bottom:8px}
+.related a{color:var(--ink);font-weight:600}
+
+/* ===== Página de confirmación ===== */
+.confirm-doc{background:#fff;border:1px solid var(--ink);max-width:680px;margin:0 auto;box-shadow:6px 6px 0 var(--paper-dark);padding:36px 30px;position:relative}
+.confirm-doc .stamp{position:static;display:inline-block;transform:rotate(-3deg);border-color:var(--ok);color:var(--ok);margin-bottom:24px}
+.confirm-doc h1{font-size:1.6rem;margin-bottom:12px;max-width:none}
+.confirm-doc p{color:var(--ink-soft);margin-bottom:14px}
+.confirm-doc .refbox{font-family:'IBM Plex Mono',monospace;background:var(--paper);border:1px dashed var(--ink);padding:12px 16px;margin:18px 0;font-size:.95rem}
+.confirm-doc .actions{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+
+/* ===== Modo del site: valoración (por defecto) vs pago online ===== */
+html.pago-online .solo-valoracion{display:none !important}
+html:not(.pago-online) .solo-pago{display:none !important}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='12' fill='%23C1352B'/%3E%3Ctext x='50' y='68' font-size='52' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3EAF%3C/text%3E%3C/svg%3E">
+
+<!-- SEO: canonical, social y datos estructurados -->
+<link rel="canonical" href="https://www.aduanafacilandorra.com/guias/vender-wallapop-vinted-desde-andorra/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AduanaFácil Andorra">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://www.aduanafacilandorra.com/guias/vender-wallapop-vinted-desde-andorra/">
+<meta property="og:title" content="Vender tus cosas por Wallapop o Vinted desde Andorra: envíos y aduana">
+<meta property="og:description" content="Andorra queda fuera del circuito estándar de las plataformas: tu paquete a España es una exportación con IVA y cargos que pueden matar la venta. Las cuatro salidas reales, contadas.">
+<meta property="og:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-28">
+<meta property="article:modified_time" content="2026-12-28">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vender tus cosas por Wallapop o Vinted desde Andorra: envíos y aduana">
+<meta name="twitter:description" content="Andorra queda fuera del circuito estándar de las plataformas: tu paquete a España es una exportación con IVA y cargos que pueden matar la venta. Las cuatro salidas reales, contadas.">
+<meta name="twitter:image" content="https://www.aduanafacilandorra.com/assets/img/og-cover.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://www.aduanafacilandorra.com/guias/vender-wallapop-vinted-desde-andorra/#article",
+   "headline": "Vender tus cosas por Wallapop o Vinted desde Andorra: envíos y aduana",
+   "description": "Guía realista de la venta de segunda mano online desde Andorra: las plataformas españolas y europeas — Wallapop, Vinted y compañía — y sobre todo sus sistemas de envío integrados con etiqueta están diseñados para operar dentro de España y de la UE, y una dirección andorrana suele quedar fuera de ese circuito estándar (cada plataforma tiene su política: compruébala antes de publicar); cuando la venta cruza de todos modos, el paquete del vendedor andorrano hacia un comprador español no es un envío doméstico sino una exportación andorrana que entra en la UE como importación — con el IVA que corresponda y los cargos por artículo de la paquetería reciente que detallan las guías del fin de la franquicia de los 150 euros y de la tasa de tramitación —, costes que recaen en la práctica sobre el comprador o sobre el precio y que en artículos de poco valor matan la operación, además del deber de honestidad en el anuncio: el comprador español debe saber que compra a Andorra; las salidas que funcionan son cuatro — vender en el mercado local andorrano (la ruta natural de la guía de vaciar el piso), la entrega en mano al otro lado en ventas puntuales de poco valor entre particulares, sabiendo que las ventas repetidas o de valor son una exportación con sus papeles y que el efectivo serio tiene su regla de los 10.000 euros, esperar a la mudanza y vender ya desde España con las plataformas funcionando con normalidad, o asumir el envío transfronterizo con los ojos abiertos y el coste contado —; y el recordatorio de carácter: la venta ocasional de tus cosas usadas es de particular, pero la actividad repetida de comprar y revender es comercio, con su propio régimen a ambos lados de la frontera.",
+   "inLanguage": "es",
+   "datePublished": "2026-12-28",
+   "dateModified": "2026-12-28",
+   "image": "https://www.aduanafacilandorra.com/assets/img/og-cover.png",
+   "mainEntityOfPage": "https://www.aduanafacilandorra.com/guias/vender-wallapop-vinted-desde-andorra/",
+   "author": {"@id": "https://www.aduanafacilandorra.com/#organization"},
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.aduanafacilandorra.com/#organization",
+    "name": "AduanaFácil Andorra",
+    "url": "https://www.aduanafacilandorra.com/",
+    "logo": {"@type": "ImageObject", "url": "https://www.aduanafacilandorra.com/assets/img/og-cover.png"}
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.aduanafacilandorra.com/guias/vender-wallapop-vinted-desde-andorra/#breadcrumb",
+   "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.aduanafacilandorra.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://www.aduanafacilandorra.com/guias/"},
+    {"@type": "ListItem", "position": 3, "name": "Vender por Wallapop desde Andorra"}
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.aduanafacilandorra.com/guias/vender-wallapop-vinted-desde-andorra/#faq",
+   "inLanguage": "es",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Puedo usar Wallapop o Vinted viviendo en Andorra?",
+     "acceptedAnswer": {"@type": "Answer", "text": "A medias, y con la letra pequeña en contra: estas plataformas y — sobre todo — sus sistemas de envío integrados con etiqueta prepagada están diseñados para operar dentro de España y de la Unión Europea, y una dirección andorrana suele quedar fuera de ese circuito estándar: puntos de recogida que no existen en el Principat, etiquetas que no cubren el tramo internacional, protecciones al comprador pensadas para envíos domésticos. Cada plataforma tiene su política concreta y las políticas cambian — compruébala en su ayuda antes de publicar nada —, pero el patrón general es ese: el anuncio puede dejarte publicarlo; el envío integrado, no acompañarte. La consecuencia práctica no es «imposible» sino «a pulmón»: si vendes a un comprador del otro lado, el envío lo organizas tú por tu cuenta, como un paquete internacional de los de nuestra guía de mensajería — con todo lo que eso implica en costes y aduana, que es exactamente de lo que va el resto de esta guía."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué le pasa al paquete que vendo desde Andorra a un comprador español?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Que no es un envío doméstico sino una exportación andorrana que entra en la UE como importación — y la paquetería reciente no perdona: al valor del artículo se le puede sumar el IVA de importación y los cargos por artículo que detallamos en las guías del fin de la franquicia de los 150 euros y de la tasa de tramitación. En un artículo de segunda mano de 15 o 20 euros, esos costes — que en la práctica recaen sobre el comprador en la entrega, o sobre tu precio si los absorbes — se comen el sentido de la operación: es el motivo por el que la venta transfronteriza de poco valor desde Andorra rara vez funciona. A eso se suma el deber de honestidad con el comprador: debe saber antes de pagar que compra a Andorra, que su paquete pasará aduana y que puede recibirlo con cargos — la sorpresa en la entrega es la reseña negativa garantizada y la disputa abierta. Para artículos de valor medio-alto donde los cargos pesan poco en proporción, la venta puede seguir compensando: con el envío declarado con su valor real y el anuncio claro."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Y quedar con el comprador y entregárselo en mano al otro lado?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Es la práctica común en las ventas puntuales de poco valor entre particulares de esta frontera — el libro, la chaqueta, el juguete que cruzan en tu próximo viaje a la Seu o a Lleida y cambian de manos en una cafetería —, y en esa escala doméstica nadie la convierte en un expediente. Pero conviene tener claro el mapa para no deslizarse: lo que cruzas para entregar a un comprador es mercancía vendida, no tu equipaje personal, así que las ventas repetidas, las quedadas semanales con el maletero lleno o los artículos de valor serio son otra cosa — una exportación con sus papeles y, llegado el caso, una actividad comercial con su régimen. Las reglas prácticas de la versión honesta: operaciones puntuales y de poco valor, el artículo documentado por si preguntan (el anuncio y la conversación de la venta en el móvil valen), recibo sencillo si la cifra lo merece — la disciplina de la guía de vender muebles — y, si el pago llega en efectivo y se acumula con otros, la regla de los 10.000 euros siempre presente."}
+    },
+    {
+     "@type": "Question",
+     "name": "¿Me conviene vender antes de mudarme o esperar a estar en España?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Cualquiera de las dos, evitando el limbo de en medio. Vender antes, en el mercado local andorrano, es la ruta natural del que aligera para la mudanza: compradores locales, entrega en mano sin fronteras, y la disciplina documental de la guía de vaciar el piso — contrato o recibo en las ventas serias, rastro del dinero. Vender después, ya como residente español, devuelve las plataformas a su hábitat: dirección española, envíos integrados funcionando, protecciones completas — y lo que no se vendió en Andorra viaja en la mudanza con su valor residual honesto y se vende tranquilamente desde el piso nuevo. Lo que no compensa es el limbo transfronterizo: anunciar desde Andorra a compradores españoles con envíos que cruzan aduana, cargos que matan los precios y plataformas que no te cubren. La decisión, por tanto, es de calendario más que de técnica: lo voluminoso y lo difícil de transportar se vende antes; lo pequeño y lo que da pereza, después — y la frontera la cruza solo lo que de verdad quieres conservar."}
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script defer src="/assets/js/analytics.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/">Aduana<span>Fácil</span> Andorra</a>
+    <div class="right">
+      <div class="mono">Guías · Aduana Andorra–España</div>
+      <a class="navlink" href="/">Inicio</a>
+    </div>
+  </div>
+</div>
+
+<section class="page guide">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Ruta"><a href="/">Inicio</a> › <a href="/guias/">Guías</a> › Vender por Wallapop desde Andorra</nav>
+    <h1>Vender tus cosas por Wallapop o Vinted desde Andorra: envíos y aduana</h1>
+    <div class="updated">Actualizado · Diciembre 2026</div>
+    <p class="byline">Escrito por el equipo de AduanaFácil Andorra, que prepara expedientes aduaneros Andorra → España para particulares cada semana.</p>
+
+    <div class="answer-box">
+      <span class="mono">Respuesta rápida</span>
+      <p>Las plataformas y sus <strong>envíos integrados</strong> operan dentro de España/UE — una dirección andorrana suele quedar <strong>fuera del circuito</strong> (compruébalo en cada una). Tu paquete a un comprador español es una <strong>exportación</strong>: llega con <strong>IVA y cargos por artículo</strong> que matan las ventas pequeñas. Salidas reales: <strong>mercado local</strong>, <strong>entrega en mano puntual</strong>, o <strong>esperar a vender desde España</strong> — y honestidad en el anuncio si el envío cruza.</p>
+    </div>
+
+    <h2>El anuncio se publica; el envío, no tanto</h2>
+    <p>La escena se repite: alguien en Andorra quiere vender su ropa en Vinted o sus trastos en Wallapop, publica sin problema — y descubre en la primera venta que el <strong>sistema de envíos con etiqueta no cubre el Principat</strong>: puntos de recogida inexistentes, etiquetas solo domésticas, protecciones pensadas para España. Cada plataforma tiene su política y cambian — <strong>compruébala antes de publicar</strong> —, pero el patrón es ese: Andorra queda fuera del circuito estándar, y el envío que cruza lo organizas tú, como un paquete internacional de la <a href="/guias/enviar-cajas-mensajeria-andorra-espana/">guía de mensajería</a>.</p>
+
+    <h2>El paquete que cruza: la cuenta que mata la venta</h2>
+    <p>Tu envío a un comprador español es una <strong>importación en la UE</strong>: al valor del artículo pueden sumarse el IVA y los <strong>cargos por artículo</strong> de la paquetería reciente — los de las guías del <a href="/guias/fin-franquicia-150-euros-paqueteria/">fin de la franquicia de 150 €</a> y la <a href="/guias/tasa-tramitacion-paqueteria-2026/">tasa de tramitación</a>. En la chaqueta de 15 €, esos costes <strong>se comen la operación</strong>; en el artículo de valor medio-alto, pesan poco y la venta puede compensar — con dos condiciones:</p>
+    <ul class="checklist">
+      <li><strong>Honestidad en el anuncio:</strong> el comprador debe saber <em>antes de pagar</em> que compra a Andorra, que el paquete pasa aduana y que puede llegar con cargos — la sorpresa en la entrega es la disputa garantizada.</li>
+      <li><strong>Declaración con el valor real</strong> de la venta — ni inflada ni «regalo»: el precio pactado, que para algo existe.</li>
+    </ul>
+
+    <h2>Las cuatro salidas, ordenadas</h2>
+    <div class="table-scroll">
+    <table>
+      <tr><th>Salida</th><th>Cuándo gana</th></tr>
+      <tr><td><strong>1 · Mercado local andorrano</strong></td><td>Siempre que haya comprador: entrega en mano sin frontera — la ruta de la <a href="/guias/vaciar-piso-andorra-vender-donar/">guía de vaciar el piso</a></td></tr>
+      <tr><td><strong>2 · Entrega en mano al otro lado</strong></td><td>Ventas <strong>puntuales y de poco valor</strong> entre particulares, en tu próximo viaje — con el mapa claro (abajo)</td></tr>
+      <tr><td><strong>3 · Esperar a la mudanza</strong></td><td>Lo pequeño y lo que da pereza: viaja en el camión con su valor residual y se vende desde España, con las plataformas en su hábitat</td></tr>
+      <tr><td><strong>4 · El envío transfronterizo asumido</strong></td><td>Artículos de valor medio-alto, con el coste contado y el anuncio honesto</td></tr>
+    </table>
+    </div>
+
+    <h2>La entrega en mano: práctica común, mapa claro</h2>
+    <p>El libro o la chaqueta que cruzan contigo y cambian de manos en una cafetería de la Seu son la práctica común de esta frontera en escala doméstica. El mapa para no deslizarse: lo que cruzas para entregar es <strong>mercancía vendida, no equipaje personal</strong> — así que las <strong>ventas repetidas</strong>, el maletero semanal lleno o los artículos de valor serio son una exportación con papeles y, llegado el caso, <strong>actividad comercial</strong> con su régimen. La versión honesta: operaciones puntuales, el artículo documentado (el anuncio y el chat de la venta en el móvil valen), <strong>recibo sencillo</strong> si la cifra lo merece — la disciplina de <a href="/guias/vender-muebles-comprador-espana/">vender con papeles</a> — y el <a href="/guias/cruzar-efectivo-10000-euros/">efectivo acumulado</a> con su regla de siempre.</p>
+
+    <h2>El calendario del que se muda</h2>
+    <p>Para el lector clásico de este blog — el que está aligerando antes del camión —, la decisión es de calendario: <strong>lo voluminoso se vende antes</strong>, en el mercado local; <strong>lo pequeño se vende después</strong>, desde España, con las plataformas funcionando con normalidad; y el limbo transfronterizo de en medio — anunciar desde Andorra a España con envíos que cruzan — se evita, porque es la peor combinación de costes, fricción y desprotección. La frontera la cruza solo <strong>lo que quieres conservar</strong>.</p>
+
+    <div class="note-box">
+      <strong>Particular vs comercio.</strong> Vender ocasionalmente tus cosas usadas es de particular; comprar para revender, o vender con volumen y recurrencia, es comercio — con su régimen fiscal y aduanero a ambos lados. Las plataformas, además, reportan la actividad de los vendedores a las haciendas europeas: una razón más para que el carácter de tus ventas sea el que dices que es.
+    </div>
+
+    <div class="cta-guide">
+      <h2>¿Vaciando la casa para la mudanza?</h2>
+      <p>Preparamos tu expediente aduanero — inventario valorado, declaración jurada y dosier del transportista — para lo que sí cruza contigo. Por 49 € cerrados, en 24 horas.</p>
+      <a class="btn" href="/#pedido">Preparar mi expediente · 49 €</a>
+      <span class="mono">Correcciones incluidas si la aduana pide cambios</span>
+    </div>
+
+    <h2>Preguntas frecuentes</h2>
+    <details>
+      <summary>¿Puedo usar Wallapop o Vinted viviendo en Andorra?</summary>
+      <p>A medias, y con la letra pequeña en contra: estas plataformas y — sobre todo — sus sistemas de envío integrados con etiqueta prepagada están diseñados para operar dentro de España y de la Unión Europea, y una dirección andorrana suele quedar fuera de ese circuito estándar: puntos de recogida que no existen en el Principat, etiquetas que no cubren el tramo internacional, protecciones al comprador pensadas para envíos domésticos. Cada plataforma tiene su política concreta y las políticas cambian — compruébala en su ayuda antes de publicar nada —, pero el patrón general es ese: el anuncio puede dejarte publicarlo; el envío integrado, no acompañarte. La consecuencia práctica no es «imposible» sino «a pulmón»: si vendes a un comprador del otro lado, el envío lo organizas tú por tu cuenta, como un paquete internacional de los de nuestra <a href="/guias/enviar-cajas-mensajeria-andorra-espana/">guía de mensajería</a> — con todo lo que eso implica en costes y aduana, que es exactamente de lo que va el resto de esta guía.</p>
+    </details>
+    <details>
+      <summary>¿Qué le pasa al paquete que vendo desde Andorra a un comprador español?</summary>
+      <p>Que no es un envío doméstico sino una exportación andorrana que entra en la UE como importación — y la paquetería reciente no perdona: al valor del artículo se le puede sumar el IVA de importación y los cargos por artículo que detallamos en las guías del <a href="/guias/fin-franquicia-150-euros-paqueteria/">fin de la franquicia de los 150 euros</a> y de la <a href="/guias/tasa-tramitacion-paqueteria-2026/">tasa de tramitación</a>. En un artículo de segunda mano de 15 o 20 euros, esos costes — que en la práctica recaen sobre el comprador en la entrega, o sobre tu precio si los absorbes — se comen el sentido de la operación: es el motivo por el que la venta transfronteriza de poco valor desde Andorra rara vez funciona. A eso se suma el deber de honestidad con el comprador: debe saber antes de pagar que compra a Andorra, que su paquete pasará aduana y que puede recibirlo con cargos — la sorpresa en la entrega es la reseña negativa garantizada y la disputa abierta. Para artículos de valor medio-alto donde los cargos pesan poco en proporción, la venta puede seguir compensando: con el envío declarado con su valor real y el anuncio claro.</p>
+    </details>
+    <details>
+      <summary>¿Y quedar con el comprador y entregárselo en mano al otro lado?</summary>
+      <p>Es la práctica común en las ventas puntuales de poco valor entre particulares de esta frontera — el libro, la chaqueta, el juguete que cruzan en tu próximo viaje a la Seu o a Lleida y cambian de manos en una cafetería —, y en esa escala doméstica nadie la convierte en un expediente. Pero conviene tener claro el mapa para no deslizarse: lo que cruzas para entregar a un comprador es mercancía vendida, no tu equipaje personal, así que las ventas repetidas, las quedadas semanales con el maletero lleno o los artículos de valor serio son otra cosa — una exportación con sus papeles y, llegado el caso, una actividad comercial con su régimen. Las reglas prácticas de la versión honesta: operaciones puntuales y de poco valor, el artículo documentado por si preguntan (el anuncio y la conversación de la venta en el móvil valen), recibo sencillo si la cifra lo merece — la disciplina de la <a href="/guias/vender-muebles-comprador-espana/">guía de vender muebles</a> — y, si el pago llega en efectivo y se acumula con otros, la regla de los <a href="/guias/cruzar-efectivo-10000-euros/">10.000 euros</a> siempre presente.</p>
+    </details>
+    <details>
+      <summary>¿Me conviene vender antes de mudarme o esperar a estar en España?</summary>
+      <p>Cualquiera de las dos, evitando el limbo de en medio. Vender antes, en el mercado local andorrano, es la ruta natural del que aligera para la mudanza: compradores locales, entrega en mano sin fronteras, y la disciplina documental de la <a href="/guias/vaciar-piso-andorra-vender-donar/">guía de vaciar el piso</a> — contrato o recibo en las ventas serias, rastro del dinero. Vender después, ya como residente español, devuelve las plataformas a su hábitat: dirección española, envíos integrados funcionando, protecciones completas — y lo que no se vendió en Andorra viaja en la mudanza con su valor residual honesto y se vende tranquilamente desde el piso nuevo. Lo que no compensa es el limbo transfronterizo: anunciar desde Andorra a compradores españoles con envíos que cruzan aduana, cargos que matan los precios y plataformas que no te cubren. La decisión, por tanto, es de calendario más que de técnica: lo voluminoso y lo difícil de transportar se vende antes; lo pequeño y lo que da pereza, después — y la frontera la cruza solo lo que de verdad quieres conservar.</p>
+    </details>
+
+    <div class="related">
+      <h2>Sigue leyendo</h2>
+      <ul>
+        <li><a href="/guias/vaciar-piso-andorra-vender-donar/">Vaciar el piso: vender en el mercado local</a></li>
+        <li><a href="/guias/fin-franquicia-150-euros-paqueteria/">El fin de la franquicia de 150 € en paquetería</a></li>
+        <li><a href="/guias/comprar-muebles-espana-desde-andorra/">El viaje inverso: comprar en España desde Andorra</a></li>
+      </ul>
+    </div>
+
+    <p class="back"><a class="btn secondary" href="/">← Volver al inicio</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 AduanaFácil Andorra · Servicio de preparación documental aduanera. Esta guía es divulgación general: las políticas de envío de cada plataforma las fija la plataforma (compruébalas antes de publicar), los cargos de la paquetería la normativa de la UE vigente, y la frontera entre venta particular y actividad comercial, la normativa fiscal de cada lado — ante ventas con volumen, consulta a un asesor.</div>
+    <div><a href="/aviso-legal.html">Aviso legal</a> · <a href="/privacidad.html">Privacidad</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
