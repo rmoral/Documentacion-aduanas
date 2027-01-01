@@ -116,7 +116,7 @@ buscan los clientes, después la cola larga.
 | 105 | La mudanza exprés: de Andorra a España en una semana | mudanza-expres-una-semana | mudanza urgente Andorra España una semana | publicado (2026-12-29) |
 | 106 | La casa de Andorra que no vendes: mantenerla desde España | casa-andorra-no-vendida-mantener | mantener casa Andorra viviendo España | publicado (2026-12-30) |
 | 107 | El buzón que se queda: el correo postal después de la mudanza | redireccion-correo-postal-mudanza | redirección correo postal mudanza Andorra | publicado (2026-12-31) |
-| 108 | Cuando la aduana pide cambios: el ciclo de subsanación del expediente | subsanacion-expediente-aduana | aduana pide cambios expediente mudanza | pendiente |
+| 108 | Cuando la aduana pide cambios: el ciclo de subsanación del expediente | subsanacion-expediente-aduana | aduana pide cambios expediente mudanza | publicado (2027-01-01) |
 | 109 | Escopetas y armas de caza en la mudanza: permisos y pasos | armas-caza-mudanza-andorra-espana | llevar escopeta caza Andorra España | pendiente |
 | 110 | Cruzar en bus: la aduana cuando no conduces tú | cruzar-en-bus-equipaje-aduana | aduana autobús Andorra España equipaje | pendiente |
 | 111 | El remolque y la caravana: matricular lo que rueda detrás del coche | remolque-caravana-mudanza-espana | matricular remolque caravana Andorra España | pendiente |
